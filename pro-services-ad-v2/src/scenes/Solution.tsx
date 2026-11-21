@@ -8,11 +8,11 @@ const S = cues.solution;
 const NODE_X = 220;
 const NODE_Y = [800, 1090, 1380];
 const NODE_R = 75;
-const STEPS: [string, string][] = [['doc', 'Document preparation'], ['gov', 'Government applications'], ['follow', 'Regular follow-ups']];
+const STEPS: [string, string[]][] = [['doc', ['Document', 'preparation']], ['gov', ['Government', 'applications']], ['follow', ['Regular', 'follow-ups']]];
 
 const Brand: React.FC<{ t: number; color: string; sub: string; bar: string; morph: number }> = ({ t, color, sub, bar, morph }) => (
   <Abs style={{ left: 0, right: 0, top: 960 - 170, height: 340, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
-    transform: `translateY(${lerp(0, 395 - 960, morph)}px) scale(${lerp(1, 0.46, morph)})`, fontFamily: FONT, color }}>
+    transform: `translateY(${lerp(0, 400 - 960, morph)}px) scale(${lerp(1, 0.62, morph)})`, fontFamily: FONT, color }}>
     <div style={{ fontWeight: 700, fontSize: 190, lineHeight: 1, letterSpacing: '-0.045em' }}>
       <MaskLine t={t} tin={S.brand + 0.05} dur={0.8}>Meem</MaskLine>
     </div>
@@ -83,12 +83,12 @@ export const Solution: React.FC<{ t: number }> = ({ t }) => {
                   )}
                 </Abs>
               )}
-              <Abs style={{ left: NODE_X + NODE_R + 40, top: y - 62, fontFamily: FONT }}>
+              <Abs style={{ left: NODE_X + NODE_R + 40, top: y - 104, fontFamily: FONT }}>
                 <div style={{ fontWeight: 500, fontSize: 30, letterSpacing: '0.08em', color: C.muted }}>
                   <MaskLine t={t} tin={(i === 0 ? S.nodes[0] : tn) + 0.05} align="left">{`0${i + 1}`}</MaskLine>
                 </div>
-                <div style={{ fontWeight: 500, fontSize: 50, letterSpacing: '-0.015em', color: C.navy, marginTop: 4, whiteSpace: 'nowrap' }}>
-                  <MaskLine t={t} tin={(i === 0 ? S.nodes[0] : tn) + 0.12} align="left">{label}</MaskLine>
+                <div style={{ fontWeight: 700, fontSize: 70, lineHeight: 1.02, letterSpacing: '-0.03em', color: C.navy, marginTop: 2, whiteSpace: 'nowrap' }}>
+                  {label.map((ln, k) => <MaskLine key={k} t={t} tin={(i === 0 ? S.nodes[0] : tn) + 0.12 + k * 0.07} align="left">{ln}</MaskLine>)}
                 </div>
               </Abs>
             </React.Fragment>

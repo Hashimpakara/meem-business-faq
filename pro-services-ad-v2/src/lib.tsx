@@ -86,3 +86,21 @@ export const MaskWords: React.FC<{
 export const Abs: React.FC<{ style?: React.CSSProperties; children?: React.ReactNode }> = ({ style, children }) => (
   <div style={{ position: 'absolute', ...style }}>{children}</div>
 );
+
+/** Key-word emphasis: a tint bar sweeps in behind the word while it turns accent blue. */
+export const Highlight: React.FC<{ p: number; children: React.ReactNode; from?: string; to?: string; bar?: string }> = ({
+  p, children, from = '#0B1F3A', to = '#2F6FDE', bar = '#DCE7FB',
+}) => {
+  const mix = (a: string, b: string) => {
+    const pa = [1, 3, 5].map((i) => parseInt(a.slice(i, i + 2), 16));
+    const pb = [1, 3, 5].map((i) => parseInt(b.slice(i, i + 2), 16));
+    return `rgb(${pa.map((v, k) => Math.round(v + (pb[k] - v) * p)).join(',')})`;
+  };
+  return (
+    <span style={{ position: 'relative', display: 'inline-block', color: mix(from, to), isolation: 'isolate' }}>
+      <span style={{ position: 'absolute', left: '-0.06em', right: '-0.06em', bottom: '0.1em', height: '0.34em', background: bar,
+        borderRadius: '0.08em', transform: `scaleX(${p})`, transformOrigin: 'left', zIndex: -1 }} />
+      {children}
+    </span>
+  );
+};

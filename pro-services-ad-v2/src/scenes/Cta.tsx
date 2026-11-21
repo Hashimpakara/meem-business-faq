@@ -24,22 +24,22 @@ export const Cta: React.FC<{ t: number }> = ({ t }) => {
   // typing bubble → pill morph
   const bubbleIn = prog(t, K.typing, 0.5, BACK_OUT);
   const morph = prog(t, K.pill - 0.1, 0.55, EXPO_IN_OUT);
-  const w = lerp(190, 780, morph);
-  const h = lerp(110, 144, morph);
+  const w = lerp(190, 880, morph);
+  const h = lerp(110, 164, morph);
   const bg = interpolateColors(morph, [0, 1], [C.paper, C.navy]);
   const cardIn = prog(t, K.card, 0.8, EXPO_OUT);
 
   return (
     <AbsoluteFill style={{ transform: `scale(${cam * settle})` }}>
       {/* headline */}
-      <Abs style={{ left: 0, right: 0, top: 400, textAlign: 'center', fontFamily: FONT, fontWeight: 700, fontSize: 128, lineHeight: 1.02, letterSpacing: '-0.04em', color: C.navy }}>
+      <Abs style={{ left: 0, right: 0, top: 330, textAlign: 'center', fontFamily: FONT, fontWeight: 700, fontSize: 164, lineHeight: 1.0, letterSpacing: '-0.045em', color: C.navy }}>
         <div><Word t={t} tin={K.words[0]}>Need</Word>{' '}<Word t={t} tin={K.words[1]} color={C.accent}>PRO</Word></div>
         <div><Word t={t} tin={K.words[2]}>support?</Word></div>
       </Abs>
 
       {/* bubble / pill */}
       {t > K.typing - 0.05 && (
-        <Abs style={{ left: 540 - w / 2, top: 790 - h / 2, width: w, height: h, borderRadius: h / 2, background: bg,
+        <Abs style={{ left: 540 - w / 2, top: 790 - h / 2 + 10, width: w, height: h, borderRadius: h / 2, background: bg,
           transform: `scale(${bubbleIn})`, boxShadow: `0 ${lerp(20, 40, morph)}px ${lerp(40, 80, morph)}px -24px rgba(11,31,58,${lerp(0.22, 0.45, morph)})`,
           border: morph < 0.5 ? `2px solid ${C.line}` : 'none', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 22 }}>
           {/* typing dots */}
@@ -49,8 +49,8 @@ export const Cta: React.FC<{ t: number }> = ({ t }) => {
           })}
           {morph > 0.4 && (
             <div style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 22,
-              fontFamily: FONT, fontWeight: 700, fontSize: 58, letterSpacing: '-0.015em', color: '#fff', opacity: clamp01((morph - 0.4) * 3) }}>
-              <div style={{ transform: `scale(${prog(t, K.pill + 0.15, 0.5, BACK_OUT)})` }}><WhatsAppGlyph size={62} bg="#fff" fg={C.navy} /></div>
+              fontFamily: FONT, fontWeight: 700, fontSize: 66, letterSpacing: '-0.02em', color: '#fff', opacity: clamp01((morph - 0.4) * 3) }}>
+              <div style={{ transform: `scale(${prog(t, K.pill + 0.15, 0.5, BACK_OUT)})` }}><WhatsAppGlyph size={70} bg="#fff" fg={C.navy} /></div>
               <MaskLine t={t} tin={K.pill + 0.1} align="left">WhatsApp us today</MaskLine>
             </div>
           )}
@@ -65,19 +65,19 @@ export const Cta: React.FC<{ t: number }> = ({ t }) => {
 
       {/* contact card */}
       {t > K.card - 0.05 && (
-        <Abs style={{ left: 120, right: 120, top: 1010, height: 400, borderRadius: 40, background: C.paper, border: `2px solid ${C.line}`,
+        <Abs style={{ left: 90, right: 90, top: 990, height: 450, borderRadius: 44, background: C.paper, border: `2px solid ${C.line}`,
           boxShadow: '0 50px 100px -40px rgba(11,31,58,0.30)', transform: `translateY(${(1 - cardIn) * 160}px)`, opacity: clamp01(cardIn * 2.5),
           display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', fontFamily: FONT }}>
-          <div style={{ fontWeight: 700, fontSize: 54, letterSpacing: '-0.02em', color: C.navy }}>
+          <div style={{ fontWeight: 700, fontSize: 56, letterSpacing: '-0.02em', color: C.navy }}>
             <MaskLine t={t} tin={K.rows[0]}>Meem Business Services</MaskLine>
           </div>
           <div style={{ width: 560 * prog(t, K.rows[0] + 0.15, 0.7, EXPO_OUT), height: 2, background: C.line, margin: '30px 0 28px' }} />
-          <div style={{ display: 'flex', alignItems: 'center', gap: 20, fontWeight: 500, fontSize: 56, color: C.ink, letterSpacing: '0.005em' }}>
-            <div style={{ transform: `scale(${prog(t, K.rows[1], 0.55, BACK_OUT)})` }}><WhatsAppGlyph size={58} /></div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 22, fontWeight: 700, fontSize: 74, color: C.navy, letterSpacing: '-0.01em' }}>
+            <div style={{ transform: `scale(${prog(t, K.rows[1], 0.55, BACK_OUT)})` }}><WhatsAppGlyph size={74} /></div>
             <MaskLine t={t} tin={K.rows[1] + 0.05} align="left">+974 7178 1944</MaskLine>
           </div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 18, marginTop: 22, fontWeight: 400, fontSize: 44, color: C.grey }}>
-            <Icon name="globe" size={44} color={C.grey} p={prog(t, K.rows[2], 0.8)} stroke={2.6} />
+          <div style={{ display: 'flex', alignItems: 'center', gap: 18, marginTop: 24, fontWeight: 500, fontSize: 48, color: C.grey }}>
+            <Icon name="globe" size={46} color={C.grey} p={prog(t, K.rows[2], 0.8)} stroke={2.6} />
             <MaskLine t={t} tin={K.rows[2] + 0.05} align="left">meembusiness.com</MaskLine>
           </div>
         </Abs>

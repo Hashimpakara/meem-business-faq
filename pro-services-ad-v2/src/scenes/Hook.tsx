@@ -1,7 +1,7 @@
 import React from 'react';
 import { AbsoluteFill, interpolateColors } from 'remotion';
 import cues from '../cues.json';
-import { Abs, BACK_OUT, C, EXPO_IN, EXPO_IN_OUT, EXPO_OUT, FONT, IN_OUT, MaskLine, clamp01, lerp, prog } from '../lib';
+import { Abs, BACK_OUT, C, EXPO_IN, EXPO_IN_OUT, EXPO_OUT, FONT, Highlight, IN_OUT, MaskLine, clamp01, lerp, prog } from '../lib';
 import { Icon } from '../icons';
 
 const H = cues.hook;
@@ -98,7 +98,7 @@ export const Hook: React.FC<{ t: number }> = ({ t }) => {
       {/* Q1 */}
       {t < H.q2 + 0.45 && (
         <AbsoluteFill style={{ transform: `translateX(${q1X}px) scale(${1 + t * 0.015})` }}>
-          <Abs style={{ left: 0, right: 0, top: 360, height: 520, perspective: 1400, display: 'flex', justifyContent: 'center' }}>
+          <Abs style={{ left: 0, right: 0, top: 330, height: 520, perspective: 1400, display: 'flex', justifyContent: 'center' }}>
             <div style={{ position: 'relative', transform: `translateY(${(1 - q1In) * 380}px) rotateX(${(1 - q1In) * 40}deg) rotateZ(${lerp(-12, -4, q1In)}deg)`, opacity: clamp01(q1In * 3) }}>
               <DocCard kind="cert" scale={1.45} draw={prog(t, 0.0, 1.0, IN_OUT)} />
               {/* deadline badge */}
@@ -113,9 +113,13 @@ export const Hook: React.FC<{ t: number }> = ({ t }) => {
               </div>
             </div>
           </Abs>
-          <Abs style={{ left: 0, right: 0, top: 1000, ...headline }}>
-            <MaskLine t={t} tin={-0.2}>CR renewal</MaskLine>
-            <MaskLine t={t} tin={-0.12}>coming up?</MaskLine>
+          <Abs style={{ left: 0, right: 0, top: 950, ...headline }}>
+            <div style={{ fontSize: 164, lineHeight: 1.0 }}>
+              <MaskLine t={t} tin={-0.2}><Highlight p={prog(t, 0.35, 0.6, EXPO_OUT)}>CR renewal</Highlight></MaskLine>
+            </div>
+            <div style={{ fontSize: 110, marginTop: 8 }}>
+              <MaskLine t={t} tin={-0.1}>coming up?</MaskLine>
+            </div>
           </Abs>
         </AbsoluteFill>
       )}
@@ -123,7 +127,7 @@ export const Hook: React.FC<{ t: number }> = ({ t }) => {
       {/* Q2 */}
       {t > H.q2 - 0.1 && t < H.q3 + 0.45 && (
         <AbsoluteFill style={{ transform: `translateX(${q2X}px) scale(${q2Scale})`, opacity: q2Op, transformOrigin: '50% 40%' }}>
-          <Abs style={{ left: 0, right: 0, top: 380, height: 520 }}>
+          <Abs style={{ left: 0, right: 0, top: 330, height: 520 }}>
             {[-1, 0, 1].map((k, i) => {
               const p = prog(t, H.q2 + 0.05 + i * 0.13, 0.7, BACK_OUT);
               return (
@@ -134,9 +138,14 @@ export const Hook: React.FC<{ t: number }> = ({ t }) => {
               );
             })}
           </Abs>
-          <Abs style={{ left: 0, right: 0, top: 1000, ...headline }}>
-            <MaskLine t={t} tin={H.q2 + 0.08}>Employee visas</MaskLine>
-            <MaskLine t={t} tin={H.q2 + 0.16}>to process?</MaskLine>
+          <Abs style={{ left: 0, right: 0, top: 930, ...headline }}>
+            <div style={{ fontSize: 164, lineHeight: 0.98 }}>
+              <MaskLine t={t} tin={H.q2 + 0.06}>Employee</MaskLine>
+              <MaskLine t={t} tin={H.q2 + 0.13}><Highlight p={prog(t, H.q2 + 0.45, 0.55, EXPO_OUT)}>visas</Highlight></MaskLine>
+            </div>
+            <div style={{ fontSize: 104, marginTop: 10 }}>
+              <MaskLine t={t} tin={H.q2 + 0.2}>to process?</MaskLine>
+            </div>
           </Abs>
         </AbsoluteFill>
       )}
@@ -163,20 +172,15 @@ export const Hook: React.FC<{ t: number }> = ({ t }) => {
         </AbsoluteFill>
       )}
       {q3 && (
-        <Abs style={{ left: 0, right: 0, top: 860, ...headline, fontSize: 120,
+        <Abs style={{ left: 0, right: 0, top: 840, ...headline,
           transform: `scale(${1 + textOut * 0.5})`, opacity: 1 - textOut }}>
           <div style={{ position: 'absolute', inset: '-120px -60px', background: `radial-gradient(closest-side, ${C.bg} 62%, rgba(244,246,249,0))`, opacity: prog(t, H.q3, 0.6) }} />
-          <MaskLine t={t} tin={H.q3text}>Who’s handling</MaskLine>
-          <MaskLine t={t} tin={H.q3text + 0.1}>
-            <span style={{ position: 'relative', display: 'inline-block' }}>
-              your{' '}
-              <span style={{ position: 'relative', display: 'inline-block', color: interpolateColors(marker, [0, 1], [C.navy, C.accent]) }}>
-                <span style={{ position: 'absolute', left: -10, right: -10, bottom: 8, height: 36, background: C.tint, borderRadius: 8,
-                  transform: `scaleX(${marker})`, transformOrigin: 'left', zIndex: -1 }} />
-                PRO work?
-              </span>
-            </span>
-          </MaskLine>
+          <div style={{ fontSize: 96 }}>
+            <MaskLine t={t} tin={H.q3text}>Who’s handling your</MaskLine>
+          </div>
+          <div style={{ fontSize: 172, lineHeight: 1.0, marginTop: 6 }}>
+            <MaskLine t={t} tin={H.q3text + 0.1}><Highlight p={marker}>PRO work?</Highlight></MaskLine>
+          </div>
         </Abs>
       )}
 

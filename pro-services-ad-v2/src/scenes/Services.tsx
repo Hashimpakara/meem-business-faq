@@ -5,14 +5,23 @@ import { Abs, BACK_OUT, C, EXPO_IN, EXPO_IN_OUT, EXPO_OUT, FONT, IN_OUT, MaskLin
 import { Icon } from '../icons';
 
 const S = cues.services;
-const ITEMS: [string, string][] = [
-  ['cert', 'CR & trade license renewals'],
-  ['card', 'Computer cards'],
-  ['qid', 'QIDs'],
-  ['clip', 'Labour approvals'],
+const ITEMS: [string, string[]][] = [
+  ['cert', ['CR & trade license', 'renewals']],
+  ['card', ['Computer cards']],
+  ['qid', ['QIDs']],
+  ['clip', ['Labour approvals']],
 ];
-const PITCH = 196; // row height + gap
-const ROW_H = 170;
+const PITCH = 196; // ghost-page row pitch
+const ROW_H = 170; // ghost-page row height
+const HEIGHTS = [262, 196, 196, 196];
+const GAP = 26;
+const TOPS = HEIGHTS.map((_, i) => HEIGHTS.slice(0, i).reduce((a, b) => a + b + GAP, 0));
+const TOTAL = TOPS[3] + HEIGHTS[3];
+const stackH = (k: number) => {
+  const i = Math.floor(k), f = k - i;
+  const h = (n: number) => (n <= 0 ? 0 : TOPS[n - 1] + HEIGHTS[n - 1]);
+  return i >= 4 ? TOTAL : lerp(h(i), h(i + 1), f);
+};
 
 const Check: React.FC<{ p: number; size?: number }> = ({ p, size = 68 }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" style={{ flex: 'none' }}>
@@ -55,7 +64,7 @@ export const Services: React.FC<{ t: number }> = ({ t }) => {
 
   // feed: list re-centres as items arrive
   const arrived = S.rows.reduce((acc, r) => acc + prog(t, r - 0.05, 0.75, EXPO_OUT), 0);
-  const listShift = (4 - arrived) * (PITCH / 2);
+  const listTop = 960 - TOTAL / 2 + (TOTAL - stackH(arrived)) / 2;
   const bar = S.rows.reduce((acc, r) => acc + prog(t, r + S.checkDelay, 0.6, EXPO_OUT), 0) / 4;
 
   const ghosts: [number, number][] = [];
@@ -81,27 +90,27 @@ export const Services: React.FC<{ t: number }> = ({ t }) => {
         <div style={{ position: 'absolute', inset: 0, background: C.paper, borderRadius: pageRadius, overflow: 'hidden',
           boxShadow: pull > 0 ? '0 80px 160px -60px rgba(11,31,58,0.45)' : undefined }}>
           {/* progress rail */}
-          <Abs style={{ left: 110, right: 110, top: 420, height: 8, borderRadius: 4, background: C.tint, opacity: prog(t, S.rows[0] - 0.2, 0.5) }}>
+          <Abs style={{ left: 100, right: 100, top: 400, height: 8, borderRadius: 4, background: C.tint, opacity: prog(t, S.rows[0] - 0.2, 0.5) }}>
             <div style={{ width: `${bar * 100}%`, height: '100%', borderRadius: 4, background: C.accent }} />
           </Abs>
-          <Abs style={{ left: 110, right: 110, top: 547 + listShift }}>
+          <Abs style={{ left: 100, right: 100, top: listTop }}>
             {ITEMS.map(([icon, label], i) => {
               const tin = S.rows[i];
               const pin = prog(t, tin, 0.8, EXPO_OUT);
               const chk = prog(t, tin + S.checkDelay, 0.5, IN_OUT);
               if (t < tin - 0.05) return null;
               return (
-                <div key={i} style={{ position: 'absolute', left: 0, right: 0, top: i * PITCH, height: ROW_H,
+                <div key={i} style={{ position: 'absolute', left: 0, right: 0, top: TOPS[i], height: HEIGHTS[i],
                   transform: `translateY(${(1 - pin) * 140}px) scale(${lerp(0.94, 1, pin)})`, opacity: clamp01(pin * 2.5),
                   background: C.paper, borderRadius: 32, border: `2px solid ${C.line}`,
                   boxShadow: `0 ${lerp(40, 18, pin)}px ${lerp(80, 40, pin)}px -24px rgba(11,31,58,${lerp(0.25, 0.1, pin)})`,
-                  display: 'flex', alignItems: 'center', padding: '0 40px 0 28px' }}>
-                  <div style={{ width: 116, height: 116, borderRadius: 30, background: C.tint, display: 'flex', alignItems: 'center', justifyContent: 'center', flex: 'none',
+                  display: 'flex', alignItems: 'center', padding: '0 34px 0 26px' }}>
+                  <div style={{ width: 120, height: 120, borderRadius: 32, background: C.tint, display: 'flex', alignItems: 'center', justifyContent: 'center', flex: 'none',
                     transform: `scale(${prog(t, tin, 0.6, BACK_OUT)})` }}>
                     <Icon name={icon} size={68} color={C.navy} p={prog(t, tin + 0.05, 0.9, IN_OUT)} />
                   </div>
-                  <div style={{ flex: 1, paddingLeft: 34, fontFamily: FONT, fontWeight: 500, fontSize: label.length > 20 ? 46 : 52, letterSpacing: '-0.015em', color: C.navy }}>
-                    <MaskLine t={t} tin={tin + 0.08} align="left">{label}</MaskLine>
+                  <div style={{ flex: 1, paddingLeft: 32, fontFamily: FONT, fontWeight: 700, fontSize: 62, lineHeight: 1.08, letterSpacing: '-0.025em', color: C.navy }}>
+                    {label.map((ln, k) => <MaskLine key={k} t={t} tin={tin + 0.08 + k * 0.08} align="left">{ln}</MaskLine>)}
                   </div>
                   <Check p={chk} />
                 </div>
