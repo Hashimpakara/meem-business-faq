@@ -1,0 +1,6 @@
+models/
+vo/
+*.onnx
+voices-*.bin
+video_silent.mp4
+mix*.wav

@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Meem PRO Services Ad</title>
+<style>
+  @font-face {
+    font-family: 'DM Sans';
+    src: url('assets/DMSans-latin.woff2') format('woff2');
+    font-weight: 100 1000;
+    font-style: normal;
+  }
+  :root {
+    --bg: #F7F8FA;
+    --navy: #0B1F3A;
+    --ink: #2B3340;
+    --grey: #6B7280;
+    --muted: #9AA3B2;
+    --line: #E1E6EE;
+    --accent: #2F6FDE;
+    --tint: #EAF0FB;
+    --card: #FFFFFF;
+    --wa: #25D366;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--bg); }
+  body { font-family: 'DM Sans', sans-serif; color: var(--navy); -webkit-font-smoothing: antialiased; }
+  #stage { position: relative; width: 1080px; height: 1920px; background: var(--bg); }
+  .scene { position: absolute; inset: 0; }
+  .a { opacity: 0; will-change: transform, opacity; }
+  .center { position: absolute; left: 0; right: 0; text-align: center; }
+  svg.ic { fill: none; stroke: var(--navy); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* Scene 1 */
+  .s1-tile { position: absolute; left: 450px; top: 520px; width: 180px; height: 180px; border-radius: 44px; background: var(--tint); }
+  .s1-icon { position: absolute; left: 0; top: 0; width: 180px; height: 180px; display: flex; align-items: center; justify-content: center; }
+  .s1-icon svg { width: 104px; height: 104px; }
+  .s1-q { top: 790px; padding: 0 110px; font-weight: 700; font-size: 88px; line-height: 1.12; letter-spacing: -0.02em; }
+  .s1-q em { font-style: normal; color: var(--accent); }
+  .dots { position: absolute; top: 1110px; left: 0; right: 0; display: flex; justify-content: center; gap: 18px; }
+  .dot { width: 14px; height: 14px; border-radius: 7px; background: #CDD5E1; position: relative; overflow: hidden; }
+  .dot i { position: absolute; inset: 0; background: var(--navy); opacity: 0; }
+
+  /* Scene 2 */
+  .list { position: absolute; left: 110px; right: 110px; top: 560px; }
+  .row { height: 150px; margin-bottom: 28px; background: var(--card); border: 2px solid var(--line); border-radius: 30px; display: flex; align-items: center; padding: 0 36px 0 30px; }
+  .row .tile { width: 92px; height: 92px; border-radius: 24px; background: var(--tint); display: flex; align-items: center; justify-content: center; flex: none; }
+  .row .tile svg { width: 56px; height: 56px; }
+  .row .label { flex: 1; padding-left: 30px; font-weight: 500; font-size: 44px; letter-spacing: -0.01em; color: var(--navy); }
+  .check { width: 58px; height: 58px; flex: none; }
+  .check circle.ring { fill: none; stroke: #CDD5E1; stroke-width: 1.6; }
+  .check circle.fill { fill: var(--navy); }
+  .check path { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* Scene 3 */
+  .s3-bar { position: absolute; left: 508px; top: 420px; width: 64px; height: 6px; border-radius: 3px; background: var(--accent); }
+  .s3-name { top: 456px; font-weight: 700; font-size: 70px; letter-spacing: -0.02em; }
+  .flow { position: absolute; left: 190px; top: 660px; width: 760px; }
+  .step { position: absolute; left: 0; height: 132px; display: flex; align-items: center; }
+  .step .circ { width: 132px; height: 132px; border-radius: 66px; background: var(--card); border: 2px solid var(--line); display: flex; align-items: center; justify-content: center; flex: none; }
+  .step .circ svg { width: 64px; height: 64px; }
+  .step .txt { padding-left: 40px; }
+  .step .num { font-weight: 500; font-size: 28px; color: var(--muted); letter-spacing: 0.04em; margin-bottom: 6px; }
+  .step .lab { font-weight: 500; font-size: 46px; letter-spacing: -0.01em; color: var(--navy); }
+  .conn { position: absolute; left: 64px; width: 4px; border-radius: 2px; background: #D3DDEE; overflow: hidden; }
+  .conn i { position: absolute; left: 0; top: 0; width: 100%; height: 100%; background: var(--accent); transform-origin: top; transform: scaleY(0); }
+
+  /* Scene 4 */
+  .s4-stat { top: 560px; font-weight: 700; font-size: 300px; line-height: 1; letter-spacing: -0.04em; }
+  .s4-bar { position: absolute; left: 500px; top: 920px; width: 80px; height: 6px; border-radius: 3px; background: var(--accent); }
+  .s4-l1 { top: 990px; font-weight: 500; font-size: 56px; letter-spacing: -0.01em; color: var(--ink); }
+  .s4-l2 { top: 1078px; font-weight: 400; font-size: 42px; color: var(--grey); }
+
+  /* Scene 5 */
+  .s5-q { top: 470px; font-weight: 700; font-size: 96px; letter-spacing: -0.025em; }
+  .s5-pill-wrap { top: 650px; }
+  .pill { display: inline-block; background: var(--navy); color: #fff; font-weight: 700; font-size: 54px; letter-spacing: -0.01em; padding: 34px 68px 38px; border-radius: 999px; }
+  .s5-div { position: absolute; left: 240px; width: 600px; top: 900px; height: 2px; background: var(--line); }
+  .s5-co { top: 960px; font-weight: 700; font-size: 50px; letter-spacing: -0.01em; }
+  .s5-ph { top: 1046px; display: flex; justify-content: center; align-items: center; gap: 18px; font-weight: 500; font-size: 50px; color: var(--ink); letter-spacing: 0.005em; }
+  .s5-ph svg { width: 52px; height: 52px; }
+  .s5-web { top: 1130px; font-weight: 400; font-size: 42px; color: var(--grey); }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- SVG icon library -->
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <g id="i-cert"><rect x="9" y="5" width="30" height="38" rx="3"/><path d="M15 13h18M15 19h18"/><circle cx="24" cy="29" r="5"/><path d="M21 33.5 20 40l4-2 4 2-1-6.5"/></g>
+      <g id="i-passport"><rect x="11" y="5" width="26" height="38" rx="3"/><circle cx="24" cy="20" r="7"/><path d="M17 20h14M24 13c-2.6 2.2-2.6 11.8 0 14M24 13c2.6 2.2 2.6 11.8 0 14"/><path d="M18 35h12"/></g>
+      <g id="i-brief"><rect x="6" y="14" width="36" height="26" rx="3"/><path d="M18 14v-4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4"/><path d="M6 25h36"/><path d="M21 25v3.5h6V25"/></g>
+      <g id="i-card"><rect x="5" y="11" width="38" height="26" rx="3"/><rect x="10" y="17" width="9" height="7" rx="1.5"/><path d="M24 19h13M24 25h9M10 31h27"/></g>
+      <g id="i-qid"><rect x="5" y="11" width="38" height="26" rx="3"/><circle cx="16" cy="21" r="3.5"/><path d="M10 31c1-3.5 3.4-5 6-5s5 1.5 6 5"/><path d="M27 19h10M27 25h10M27 31h6"/></g>
+      <g id="i-clip"><path d="M18 8h-5a3 3 0 0 0-3 3v28a3 3 0 0 0 3 3h22a3 3 0 0 0 3-3V11a3 3 0 0 0-3-3h-5"/><rect x="18" y="5" width="12" height="6" rx="2"/><path d="M17 26l5 5 9-10"/></g>
+      <g id="i-doc"><path d="M13 5h15l9 9v27a2 2 0 0 1-2 2H13a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M28 5v9h9"/><path d="M17 22h14M17 28h14M17 34h9"/></g>
+      <g id="i-gov"><path d="M6 17 24 7l18 10"/><path d="M8 18h32"/><path d="M12.5 22v13M20.5 22v13M27.5 22v13M35.5 22v13"/><path d="M6 39h36"/></g>
+      <g id="i-follow"><path d="M37.5 19A14.5 14.5 0 0 0 11 16"/><path d="M11 8.5V16h7.5"/><path d="M10.5 29A14.5 14.5 0 0 0 37 32"/><path d="M37 39.5V32h-7.5"/></g>
+    </defs>
+  </svg>
+
+  <!-- SCENE 1: HOOK -->
+  <section class="scene" id="s1">
+    <div class="s1-tile a" data-in="0.05" data-out="6.75">
+      <div class="s1-icon a" data-in="0.15" data-out="1.62" data-dy="0"><svg class="ic" viewBox="0 0 48 48"><use href="#i-cert"/></svg></div>
+      <div class="s1-icon a" data-in="1.98" data-out="3.62" data-dy="0"><svg class="ic" viewBox="0 0 48 48"><use href="#i-passport"/></svg></div>
+      <div class="s1-icon a" data-in="3.98" data-out="6.75" data-dy="0"><svg class="ic" viewBox="0 0 48 48"><use href="#i-brief"/></svg></div>
+    </div>
+    <div class="center s1-q a" data-in="0.15" data-out="1.62">CR renewal<br>coming up?</div>
+    <div class="center s1-q a" data-in="1.98" data-out="3.62">Employee visas<br>to process?</div>
+    <div class="center s1-q a" data-in="3.98" data-out="6.75">Who’s handling<br>your <em>PRO work?</em></div>
+    <div class="dots a" data-in="0.15" data-out="6.75" data-dy="0">
+      <div class="dot"><i data-on="0.15"></i></div>
+      <div class="dot"><i data-on="1.98"></i></div>
+      <div class="dot"><i data-on="3.98"></i></div>
+    </div>
+  </section>
+
+  <!-- SCENE 2: SERVICES -->
+  <section class="scene" id="s2">
+    <div class="list">
+      <div class="row a" data-in="7.20" data-out="14.00">
+        <div class="tile"><svg class="ic" viewBox="0 0 48 48"><use href="#i-cert"/></svg></div>
+        <div class="label">CR &amp; trade license renewals</div>
+        <svg class="check" viewBox="0 0 24 24" data-check="7.75"><circle class="ring" cx="12" cy="12" r="11"/><circle class="fill" cx="12" cy="12" r="11.2"/><path d="M7 12.4l3.3 3.3L17 9"/></svg>
+      </div>
+      <div class="row a" data-in="9.25" data-out="14.00">
+        <div class="tile"><svg class="ic" viewBox="0 0 48 48"><use href="#i-card"/></svg></div>
+        <div class="label">Computer cards</div>
+        <svg class="check" viewBox="0 0 24 24" data-check="9.80"><circle class="ring" cx="12" cy="12" r="11"/><circle class="fill" cx="12" cy="12" r="11.2"/><path d="M7 12.4l3.3 3.3L17 9"/></svg>
+      </div>
+      <div class="row a" data-in="10.25" data-out="14.00">
+        <div class="tile"><svg class="ic" viewBox="0 0 48 48"><use href="#i-qid"/></svg></div>
+        <div class="label">QIDs</div>
+        <svg class="check" viewBox="0 0 24 24" data-check="10.80"><circle class="ring" cx="12" cy="12" r="11"/><circle class="fill" cx="12" cy="12" r="11.2"/><path d="M7 12.4l3.3 3.3L17 9"/></svg>
+      </div>
+      <div class="row a" data-in="11.10" data-out="14.00">
+        <div class="tile"><svg class="ic" viewBox="0 0 48 48"><use href="#i-clip"/></svg></div>
+        <div class="label">Labour approvals</div>
+        <svg class="check" viewBox="0 0 24 24" data-check="11.65"><circle class="ring" cx="12" cy="12" r="11"/><circle class="fill" cx="12" cy="12" r="11.2"/><path d="M7 12.4l3.3 3.3L17 9"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE 3: SOLUTION -->
+  <section class="scene" id="s3">
+    <div class="s3-bar a" data-in="14.40" data-out="20.70" data-dy="0"></div>
+    <div class="center s3-name a" data-in="14.40" data-out="20.70">Meem Business Services</div>
+    <div class="flow">
+      <div class="conn a" data-in="16.75" data-out="20.70" data-dy="0" style="top:132px;height:118px"><i data-draw="17.25" data-dur="0.45"></i></div>
+      <div class="conn a" data-in="17.70" data-out="20.70" data-dy="0" style="top:382px;height:118px"><i data-draw="18.70" data-dur="0.45"></i></div>
+      <div class="step a" style="top:0" data-in="16.75" data-out="20.70">
+        <div class="circ"><svg class="ic" viewBox="0 0 48 48"><use href="#i-doc"/></svg></div>
+        <div class="txt"><div class="num">01</div><div class="lab">Document preparation</div></div>
+      </div>
+      <div class="step a" style="top:250px" data-in="17.70" data-out="20.70">
+        <div class="circ"><svg class="ic" viewBox="0 0 48 48"><use href="#i-gov"/></svg></div>
+        <div class="txt"><div class="num">02</div><div class="lab">Government applications</div></div>
+      </div>
+      <div class="step a" style="top:500px" data-in="19.10" data-out="20.70">
+        <div class="circ"><svg class="ic" viewBox="0 0 48 48"><use href="#i-follow"/></svg></div>
+        <div class="txt"><div class="num">03</div><div class="lab">Regular follow-ups</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE 4: TRUST -->
+  <section class="scene" id="s4">
+    <div class="center s4-stat a" data-in="21.05" data-out="26.10" data-dur="0.8">500+</div>
+    <div class="s4-bar a" data-in="21.60" data-out="26.10" data-dy="0"></div>
+    <div class="center s4-l1 a" data-in="22.35" data-out="26.10">Businesses supported in Qatar</div>
+    <div class="center s4-l2 a" data-in="23.95" data-out="26.10">Across our corporate services</div>
+  </section>
+
+  <!-- SCENE 5: CTA -->
+  <section class="scene" id="s5">
+    <div class="center s5-q a" data-in="26.40" data-out="99">Need PRO support?</div>
+    <div class="center s5-pill-wrap a" data-in="28.75" data-out="99"><span class="pill">WhatsApp us today</span></div>
+    <div class="s5-div a" data-in="30.10" data-out="99" data-dy="0"></div>
+    <div class="center s5-co a" data-in="30.15" data-out="99">Meem Business Services</div>
+    <div class="center s5-ph a" data-in="30.35" data-out="99">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M24 4.5A19.5 19.5 0 0 0 7.2 33.9L4.5 43.5l9.9-2.6A19.5 19.5 0 1 0 24 4.5z" fill="#25D366"/>
+        <path d="M17.6 14.2c.6-.6 1.6-.5 2.1.2l2 3.3c.4.6.2 1.4-.3 1.9l-1.3 1.2c1.1 2.6 3.2 4.7 5.8 5.8l1.2-1.3c.5-.5 1.3-.7 1.9-.3l3.3 2c.7.4.8 1.5.2 2.1l-1.5 1.5c-1 1-2.5 1.4-3.9.9-5.2-1.8-9.3-5.9-11.1-11.1-.5-1.4-.1-2.9.9-3.9z" fill="#fff"/>
+      </svg>
+      <span>+974 7178 1944</span>
+    </div>
+    <div class="center s5-web a" data-in="30.55" data-out="99">meembusiness.com</div>
+  </section>
+</div>
+
+<script>
+  const IN_DUR = 0.55, OUT_DUR = 0.35;
+  const clamp = (x) => Math.max(0, Math.min(1, x));
+  const easeOut = (x) => 1 - Math.pow(1 - x, 3);
+  const easeInOut = (x) => x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+  const els = [...document.querySelectorAll('.a')].map(el => ({
+    el,
+    tin: parseFloat(el.dataset.in),
+    tout: parseFloat(el.dataset.out),
+    dy: el.dataset.dy !== undefined ? parseFloat(el.dataset.dy) : 30,
+    dur: el.dataset.dur ? parseFloat(el.dataset.dur) : IN_DUR,
+  }));
+  const dots = [...document.querySelectorAll('.dot i')].map(el => ({ el, t: parseFloat(el.dataset.on) }));
+  const checks = [...document.querySelectorAll('svg.check')].map(el => {
+    const p = el.querySelector('path'); const len = p.getTotalLength();
+    p.style.strokeDasharray = len;
+    return { el, fill: el.querySelector('circle.fill'), p, len, t: parseFloat(el.dataset.check) };
+  });
+  const draws = [...document.querySelectorAll('[data-draw]')].map(el => ({ el, t: parseFloat(el.dataset.draw), d: parseFloat(el.dataset.dur) }));
+
+  window.render = function (t) {
+    for (const o of els) {
+      const ei = easeOut(clamp((t - o.tin) / o.dur));
+      const eo = easeInOut(clamp((t - o.tout) / OUT_DUR));
+      const op = ei * (1 - eo);
+      o.el.style.opacity = op.toFixed(4);
+      const y = (1 - ei) * o.dy - eo * (o.dy ? 14 : 0);
+      o.el.style.transform = y ? `translateY(${y.toFixed(2)}px)` : 'none';
+    }
+    for (const d of dots) d.el.style.opacity = easeOut(clamp((t - d.t) / 0.4)).toFixed(3);
+    for (const c of checks) {
+      const f = easeOut(clamp((t - c.t) / 0.3));
+      c.fill.style.opacity = f.toFixed(3);
+      const k = easeOut(clamp((t - c.t - 0.12) / 0.35));
+      c.p.style.strokeDashoffset = (c.len * (1 - k)).toFixed(2);
+    }
+    for (const d of draws) d.el.style.transform = `scaleY(${easeInOut(clamp((t - d.t) / d.d)).toFixed(4)})`;
+  };
+  window.render(0);
+</script>
+</body>
+</html>
