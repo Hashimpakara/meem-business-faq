@@ -35,7 +35,7 @@ const url = "file://" + path.join(dir, "index.html");
     fs.mkdirSync(out, { recursive: true });
     const total = Math.round(DURATION * FPS);
     for (let i = 0; i < total; i++) {
-      await page.evaluate(t => window.render(t), i / FPS);
+      await page.evaluate(t => window.renderReal(t), i / FPS);
       await page.screenshot({ path: path.join(out, String(i).padStart(5, "0") + ".png"), omitBackground: true });
       if (i % 150 === 0) console.log(`frame ${i}/${total}`);
     }
