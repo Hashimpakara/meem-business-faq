@@ -214,7 +214,7 @@
     e.preventDefault(); dateUI(); var d=read(); $('e').textContent=d.err||''; if(d.err){out.hidden=true;return}
     var r=render(d);
     try{localStorage.setItem(KEY,JSON.stringify({p:d.p,w:d.w,d:$('d').value,a:$('a').value,b:$('b').value,y:$('y').value}))}catch(x){}
-    track({event:'cpd_result',cpd_status:r.status,cpd_profession:d.p,cpd_sector:d.w});
+    track({event:'cpd_result',cpd_status:r.status,cpd_profession:d.p,cpd_sector:d.w,cpd_lang:'en'});
     out.focus({preventScroll:true}); out.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
   });
   root.addEventListener('click',function(e){var a=e.target.closest('a[data-c]');if(a)track({event:'cpd_contact',cpd_button:a.getAttribute('data-c')})});
