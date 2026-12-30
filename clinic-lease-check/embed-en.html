@@ -1,0 +1,194 @@
+<style>
+#mclc{--ink:#241038;--brand:#632B9F;--tint:#FAF8FD;--line:#E3D8EE;--mute:#574A63;--go:#0B7A3B;--ask:#A33F00;--bad:#A31515;--act:#C74A05;font-family:"DM Sans","Segoe UI",Arial,sans-serif;color:var(--ink);font-size:17px;line-height:1.6;background:#fff}
+#mclc *{box-sizing:border-box;font-family:inherit}
+#mclc [hidden]{display:none!important}
+#mclc .in{max-width:820px;margin:0 auto;padding:0 20px}
+#mclc h1,#mclc h2,#mclc h3{font-weight:800;margin:0;color:var(--ink);text-wrap:balance;letter-spacing:0}
+#mclc h1{color:#fff;font-size:clamp(30px,4.4vw,46px);line-height:1.15;margin-bottom:14px}
+#mclc h2{font-size:clamp(23px,3vw,30px);line-height:1.35}
+#mclc h3{font-size:19px;line-height:1.45}
+#mclc p{margin:0 0 10px}
+#mclc a{color:var(--brand)}
+#mclc :focus-visible{outline:3px solid #F6BB06;outline-offset:2px}
+#mclc .hero{background:radial-gradient(800px 520px at 74% 42%,rgba(99,43,159,.38),rgba(99,43,159,0)),#241038;text-align:center;padding:52px 0 118px}
+#mclc .hero p{color:#EFE7F8;font-size:18px;max-width:34em;margin:0 auto}
+#mclc .form{background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(44,18,72,.16);padding:34px;margin-top:-78px;position:relative;min-height:330px;scroll-margin-top:90px}
+#mclc .prog{height:6px;border-radius:9px;background:#EDE5F5;overflow:hidden;margin:8px 0 24px}
+#mclc .prog i{display:block;height:100%;background:var(--brand);border-radius:9px}
+#mclc .q:focus,#mclc .res:focus{outline:none}
+#mclc .hint{color:var(--mute);margin:8px 0 0;font-size:16px}
+#mclc .opts{display:grid;gap:10px;margin:20px 0 14px}
+#mclc button{letter-spacing:0;text-transform:none;cursor:pointer}
+#mclc .opts button{text-align:start;min-height:54px;padding:13px 16px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font-size:17px;line-height:1.4;font-weight:500;white-space:normal}
+#mclc .opts button:hover{border-color:var(--brand);background:var(--tint)}
+#mclc .opts button[aria-pressed=true]{background:var(--tint);border-color:var(--brand);box-shadow:inset 0 0 0 1px var(--brand);font-weight:700}
+#mclc button.txt{background:none;border:0;color:var(--brand);font-size:16px;font-weight:700;text-decoration:underline;padding:8px 0}
+#mclc .res{padding-top:44px;scroll-margin-top:90px}
+#mclc .res>p{font-size:18px}
+#mclc .st-go{color:var(--go)}#mclc .st-ask{color:var(--ask)}#mclc .st-bad{color:var(--bad)}
+#mclc .find{list-style:none;margin:22px 0;padding:0;border:1px solid var(--line);border-radius:16px}
+#mclc .find li{margin:0;padding:20px 24px;border-top:1px solid var(--line)}
+#mclc .find li:first-child{border-top:0}
+#mclc .find b.tag{display:block;font-size:15px;font-weight:700}
+#mclc .find p{margin:6px 0 0}
+#mclc .card{border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:18px 0;background:var(--tint)}
+#mclc .card p{margin:6px 0 12px}
+#mclc textarea{width:100%;min-height:250px;font-size:16px;line-height:1.6;padding:14px 16px;border:1.5px solid #9C86B5;border-radius:10px;background:#fff;color:var(--ink);resize:vertical;margin:0}
+#mclc .bar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:10px}
+#mclc button.copy{background:var(--brand);color:#fff;border:0;border-radius:999px;font-size:16px;font-weight:700;padding:12px 22px}
+#mclc label.lab{font-weight:700;display:block;margin:0 0 8px}
+#mclc input[type=number]{width:100%;max-width:280px;font-size:17px;height:54px;padding:12px 16px;border:1.5px solid #9C86B5;border-radius:10px;background:#fff;color:var(--ink);margin:0}
+#mclc .cost{font-weight:700;margin:12px 0 0!important}
+#mclc .cost:empty{display:none}
+#mclc .end{background:linear-gradient(180deg,#3B1760,#241038);border-radius:16px;padding:28px 30px;margin:22px 0 18px}
+#mclc .end h3{color:#fff;font-size:23px}
+#mclc .end p{color:#EFE7F8;margin:8px 0 18px}
+#mclc a.cta{display:inline-block;background:var(--act);color:#fff;font-size:17px;line-height:1.3;font-weight:700;border-radius:999px;padding:16px 28px;text-align:center;text-decoration:none}
+#mclc a.cta:hover{background:#A33C03;color:#fff}
+#mclc .small{font-size:15px;color:var(--mute);margin-top:14px}
+#mclc .guide{padding:52px 0 56px}
+#mclc .guide h2{margin:34px 0 14px}
+#mclc .guide h2:first-child{margin-top:0}
+#mclc table{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:16px}
+#mclc th,#mclc td{text-align:start;padding:12px 10px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);vertical-align:top}
+#mclc details{border:1px solid var(--line);border-radius:12px;margin:0 0 10px}
+#mclc summary{cursor:pointer;padding:16px 20px;font-weight:700}
+#mclc details p{padding:0 20px 14px;margin:0}
+@media(max-width:600px){#mclc .form{padding:24px 18px}#mclc .end{padding:24px 20px}#mclc .find li,#mclc .card{padding:18px}#mclc a.cta{width:100%}}
+</style>
+<div id="mclc" lang="en" dir="ltr">
+  <div class="hero"><div class="in"><h1>Can You Open a Clinic Here?</h1><p>Check the space before you sign the lease or pay a deposit. It takes about 2 minutes.</p></div></div>
+  <div class="in">
+    <div class="form" id="mclc-f"></div>
+    <section class="res" id="mclc-r" tabindex="-1" hidden></section>
+  </div>
+  <div class="guide"><div class="in">
+    <h2>When Does MOPH Ask for Your Lease?</h2>
+    <table><thead><tr><th scope="col">Step</th><th scope="col">Clinic</th><th scope="col">Pharmacy</th></tr></thead><tbody>
+      <tr><th scope="row">First</th><td>Lease, title deed, land ownership papers and municipality approval</td><td>Application form and the owner’s ID</td></tr>
+      <tr><th scope="row">Second</th><td>Floor plans and good conduct certificate</td><td>Lease, site plan and good conduct certificate</td></tr>
+      <tr><th scope="row">Last</th><td>Civil Defence, security system, staff licenses, equipment and price approvals</td><td>Pharmacist’s license, Civil Defence and waste contract</td></tr>
+    </tbody></table>
+    <p class="small">Sources: <a href="https://www.sharek.gov.qa/en/articles/ministry-of-public-health/issuance-of-a-healthcare-facility-license/679b21c322938a05a01e557d" target="_blank" rel="noopener">clinic license service</a>, <a href="https://www.sharek.gov.qa/en/articles/ministry-of-public-health/issuance-of-license-for-a-pharmaceutical-establishment/679b43736798e422f45ac679" target="_blank" rel="noopener">pharmacy license service</a> and <a href="https://qna.org.qa/en/news/news-details?id=ministry-of-public-health-integrates-health-facility-licensing-with-ministry-of-municipality&amp;date=14/04/2026" target="_blank" rel="noopener">the April 2026 change to clinic drawings</a>.</p>
+    <h2>Common Questions</h2>
+    <details><summary>Can I open a clinic in a villa in Qatar?</summary><p>Possibly. The municipality must allow healthcare use for that villa, and the plan has to pass MOPH and Civil Defence.</p></details>
+    <details><summary>Does the last clinic’s license pass to me?</summary><p>No. You need your own approval, even if the rooms are ready. Read <a href="https://meembusiness.com/buying-a-clinic-in-qatar/">what changes when you buy a clinic</a>.</p></details>
+    <details><summary>Can I start the fit-out while I wait?</summary><p>It is a risk. Clinic drawings are reviewed after MOPH’s first approval letter, and changes would be at your cost.</p></details>
+  </div></div>
+</div>
+<script>
+(function(){
+  var T={"step":"Question","back":"Back","edit":"Change Your Answers","again":"Check Another Space","q":{"type":{"t":"What do you want to open?","o":[["clinic","Medical clinic or medical center"],["dental","Dental clinic"],["physio","Physiotherapy center"],["lab","Laboratory or imaging center"],["pharm","Pharmacy open to the public"]]},"owner":{"t":"Who will own it?","o":[["qatari","Qatari owners only"],["mixed","Qatari and foreign partners"],["foreign","Foreign owners only"]]},"stage":{"t":"Where are you with the lease?","o":[["look","Still looking for a space"],["talk","Found a space, nothing paid or signed"],["paid","Paid a deposit or reservation"],["signed","Already signed the lease"]]},"space":{"t":"What is the space now?","o":[["clinic","A clinic, or it was one before"],["shop","A shop or office"],["villa","A villa"],["new","A new or empty unit"]]},"use":{"t":"Has the municipality approved the building for healthcare use?","h":"Ask to see the paper. MOPH asks for this approval at the first step.","o":[["yes","Yes, I have seen the paper"],["said","The landlord says yes, but I have no paper"],["no","No, or it was refused"],["ask","I have not asked"]]},"deed":{"t":"Will the landlord give you the title deed and ownership papers?","o":[["yes","Yes, I have copies"],["soon","Promised, but not received"],["no","No, they refused"],["ask","I have not asked"]]},"door":{"t":"Does the shop have its own door to the street?","h":"It should not connect to a home or another shop.","o":[["yes","Yes"],["no","No"],["unsure","Not sure"]]},"exit":{"t":"Can you leave the lease and get your deposit back if the ministry refuses the space?","o":[["yes","Yes, it is written in the lease"],["no","No"],["unsure","Not sure, or no lease yet"]]},"plan":{"t":"Has a healthcare designer checked the floor plan for your type of clinic?","o":[["yes","Yes"],["no","No, or not yet"]]},"director":{"t":"Who will be your medical director?","o":[["spec","A doctor with a specialist license in Qatar"],["gp","A general practitioner"],["other","A dentist, physiotherapist or other professional"],["none","I have not found one"]]},"pharmacist":{"t":"Do you have a pharmacist with a valid DHP license to run it?","o":[["yes","Yes"],["no","Not yet"]]}},"short":{"type":"Type","owner":"Owners","stage":"Lease","space":"Space now","use":"Municipality approval","deed":"Title deed","door":"Own street door","exit":"Exit if refused","plan":"Floor plan checked","director":"Medical director","pharmacist":"Licensed pharmacist"},"tag":{"3":"Stop","2":"Fix first","1":"Good to know"},"v":{"owner":["bad","You can’t own this pharmacy","The space is not the problem. The license is only for Qatari owners, so don’t sign a lease for it."],"stop":["bad","Don’t sign this lease yet","Your answers show a problem that could leave you paying rent on a place you can’t open."],"fix":["ask","Fix these before you sign","Nothing here rules the space out, but you would be signing with open questions."],"signed":["ask","You have signed, so act on these now","Start with the first point. Don’t spend on the fit-out until it is clear."],"look":["ask","Check these before you choose a space","Use the message below for every landlord, so you can drop a bad space early."],"clear":["go","Your answers show no problem","That is a good sign, not an approval. Have the papers and the floor plan checked against each other before you commit."]},"f":{"pharmOwner":["A pharmacy needs a Qatari owner","The official pharmacy license service says the applicant must be a Qatari national aged 21 or over. Don’t put it in someone else’s name to get around this. Hiding the real owner is against the law."],"doorNo":["The shop needs its own street door","A pharmacy can’t open into a home or another shop. Look for a different unit, or ask us whether this one can be changed."],"doorAsk":["Check the shop’s entrance","Visit the unit and confirm it has its own door to the street and no opening into a home or another shop."],"pharmFirst":["Get the first approval before you sign","The first step asks for the application form and the owner’s ID. The lease is only asked for at the second step, so apply first and commit after."],"useNo":["The building is not approved for healthcare","MOPH asks for the municipality’s approval of the building at the first step. Without it, your file can’t move. Don’t spend more on this space until the approval is issued."],"useSaid":["Ask for the municipality approval in writing","The landlord’s word is not enough. MOPH needs a copy of the approval, so get it before you spend more."],"useAsk":["Ask whether healthcare use is approved","A space that works as a shop, office or home may still be refused as a clinic. MOPH needs a copy of the municipality’s approval at the first step."],"deedNo":["The landlord won’t share the title deed","MOPH asks for the ownership papers and the title deed or sales contract at the first step. If the landlord won’t give them, you can’t apply with this space."],"deedAsk":["Get the title deed now","MOPH asks for the ownership papers and the title deed or sales contract at the first step. Check that the name matches the landlord on your lease."],"plan":["Have the floor plan checked first","Rooms, sinks, access and patient flow depend on your type of clinic. If walls or plumbing have to move later, you pay for it."],"exitNo":["The lease has no way out","A clinic in a rented space has to send its lease with the first MOPH application, before the ministry has approved the place. A refusal would leave you with the rent. Ask for the exit clause below."],"exitSigned":["Your lease has no way out","Ask the landlord for a signed addition to the lease that lets you leave if the space is refused. It is easier to agree now than after a refusal."],"exitAsk":["Get an exit clause in writing","You can sign and still be refused. The lease should let you leave and get your deposit back if the space is not approved."],"owner":["Confirm the ownership rule first","Foreign ownership depends on your exact business activity. Have the activity confirmed with the ministries first. MOPH also asks for a copy of the owner’s Qatar ID at the first step, so plan for this if you live abroad."],"gp":["A general practitioner may not be accepted","MOPH’s published condition for a new medical director is a specialist license and a degree in medicine. Find a specialist, or get MOPH’s answer in writing."],"other":["Check the medical director with MOPH","The published condition is a specialist license and a degree in medicine. Ask MOPH what it accepts for your type of clinic before you name this person."],"none":["Start looking for your medical director","You need a doctor with a specialist license and a degree in medicine. If you hire from abroad, licensing can take months while you pay rent."],"pharmacist":["Find your pharmacist early","The final step needs the pharmacist’s license. If you hire from abroad, licensing can take months while you pay rent."],"oldClinic":["The old license does not pass to you","A former clinic can save fit-out work, but you still need your own approval. Ask why the last one closed."],"villa":["A villa needs extra care","The healthcare approval must cover that villa, and the plan still has to pass MOPH and Civil Defence."],"xray":["X-ray needs its own papers","If you plan to use radiation equipment, MOPH asks for a radiation license. The room also needs protection, so include it in the floor plan."],"drawings":["Wait for the drawings approval before you build","Since April 2026, clinic drawings can be submitted through the Ministry of Municipality’s Building Permit System, once you have MOPH’s first approval letter. Don’t start the fit-out before that."]},"end":{"owner":["Look at What You Can Own","Tell us your budget and background. We will tell you which healthcare businesses are worth checking for you.","Ask About Your Options"],"stop":["Get Your Space Checked Before You Sign","Send us the location, the floor plan and the landlord’s papers. We will tell you whether to fix it or walk away.","Get Your Space Checked"],"fix":["Get Your Space Checked Before You Sign","Send us the location, the floor plan and the landlord’s papers. We will check them together and tell you what is missing.","Get Your Space Checked"],"signed":["Get Your File Checked Now","Send us the signed lease, the floor plan and the landlord’s papers. We will tell you what to fix first.","Get Your File Checked"],"look":["Get Your Space Checked Before You Pay","When you find a space, send us the location and the floor plan. We will check it before you pay a deposit.","Send Your Requirements"],"clear":["Get Your Papers Checked","Send us the lease, the floor plan and the landlord’s papers. We will look for what these questions can’t show.","Get Your Papers Checked"]},"msg":{"t":"Send This to Your Landlord","tSigned":"Send This to Your Landlord Today","p":"It asks only for what is still missing in your answers.","copy":"Copy the Message","ar":"Show it in Arabic","en":"Show it in English","done":"Copied","fail":"Select the text and copy it","law":"The exit clause is a starting point. Have a lawyer check the final lease."},"rent":{"t":"What Waiting Could Cost You","p":"MOPH’s own work takes about 39 days for a clinic file. Fit-out, equipment and staff licenses usually add months.","l":"Monthly rent in QAR","r":"3 months of rent is QAR {a}. 6 months is QAR {b}. That is before your first patient.","pp":"MOPH’s own work takes about 6 days for a pharmacy file. Fit-out, stock and the pharmacist’s license usually add months.","rp":"3 months of rent is QAR {a}. 6 months is QAR {b}. That is before your first sale."},"note":"This check uses your answers and published rules. It is not an approval. MOPH, the municipality and Civil Defence make the final decision.","wa":{"hi":"Hi Meem, I used the clinic lease check.","owner":"I want to know which healthcare business I can own.","stop":"It says I should not sign yet.","fix":"I have points to fix before I sign.","signed":"I have already signed and need help.","look":"I am looking for a space.","clear":"I want my papers checked.","area":"Area or location:"}}, MSG={"en":{"signed":"Hello, I need your help with the property I rented for a {t}. I need these points for the license file:","open":"Hello, I am interested in your property for a {t}. Before we go further, please help me with these points:","types":{"clinic":"medical clinic","dental":"dental clinic","physio":"physiotherapy center","lab":"laboratory or imaging center","pharm":"pharmacy"},"use":"Please send a copy of the municipality approval that allows healthcare use of this building.","deed":"Please send the title deed and the land ownership papers.","old":"Was there a clinic here before? If so, why did it close?","door":"Does the unit have its own door to the street, with no opening into a home or another shop?","change":"Please confirm in writing which changes I can make to walls, plumbing and electricity.","exit":"Please add this to the lease: “If the Ministry of Public Health, the municipality or Civil Defence refuses this property for use as a {t}, the tenant may end the lease without penalty, and the landlord will return the deposit and any rent paid for the unused period.”","close":"Thank you."},"ar":{"signed":"السلام عليكم، أحتاج إلى مساعدتكم بخصوص العقار الذي استأجرته لافتتاح {t}. أحتاج إلى هذه النقاط لملف الترخيص:","open":"السلام عليكم، أنا مهتم بعقاركم لافتتاح {t}. قبل أن نكمل، أرجو مساعدتي في النقاط التالية:","types":{"clinic":"عيادة طبية","dental":"عيادة أسنان","physio":"مركز علاج طبيعي","lab":"مختبر أو مركز أشعة","pharm":"صيدلية"},"use":"أرجو إرسال نسخة من موافقة البلدية التي تسمح باستخدام هذا المبنى للرعاية الصحية.","deed":"أرجو إرسال سند الملكية وأوراق ملكية الأرض.","old":"هل كانت هنا عيادة من قبل؟ وإن كانت، فلماذا أُغلقت؟","door":"هل للوحدة باب مستقل على الشارع، من دون اتصال بمنزل أو محل آخر؟","change":"أرجو تأكيد التعديلات المسموح بها في الجدران والسباكة والكهرباء كتابةً.","exit":"أرجو إضافة هذا الشرط إلى العقد: «إذا رفضت وزارة الصحة العامة أو البلدية أو الدفاع المدني استخدام العقار بصفته {t}، يحق للمستأجر إنهاء العقد من دون غرامة، ويعيد المؤجر التأمين وأي إيجار مدفوع عن المدة غير المستخدمة».","close":"شكراً لكم."}}, LANG='en', WA='97472121944';
+  var $=function(i){return document.getElementById('mclc-'+i)}, form=$('f'), out=$('r');
+  if(!form||form.getAttribute('data-on'))return; form.setAttribute('data-on','1');
+  var a={}, at=0, ml=LANG;
+  function track(o){(window.dataLayer=window.dataLayer||[]).push(o)}
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  // Which questions apply. A foreign owner cannot get a pharmacy licence, so stop there.
+  function steps(){
+    var ph=a.type==='pharm';
+    if(ph&&a.owner&&a.owner!=='qatari')return ['type','owner'];
+    var s=['type','owner','stage'], look=a.stage==='look';
+    if(ph){if(!look)s.push('door','exit');s.push('pharmacist')}
+    else{if(!look)s.push('space','use','deed','exit','plan');s.push('director')}
+    return s;
+  }
+  // All rules. Each finding is [level, key]: 3 stops the lease, 2 needs fixing, 1 is good to know.
+  function rules(){
+    var f=[], ph=a.type==='pharm', look=a.stage==='look', add=function(l,k){f.push([l,k])};
+    if(ph&&a.owner!=='qatari'){add(3,'pharmOwner');return f}
+    if(ph){
+      if(!look){
+        if(a.door==='no')add(3,'doorNo'); if(a.door==='unsure')add(2,'doorAsk');
+      }
+      if(a.stage!=='signed')add(look?1:2,'pharmFirst');
+    }else if(!look){
+      if(a.use==='no')add(3,'useNo'); if(a.use==='said')add(2,'useSaid'); if(a.use==='ask')add(2,'useAsk');
+      if(a.deed==='no')add(3,'deedNo'); if(a.deed==='soon'||a.deed==='ask')add(2,'deedAsk');
+      if(a.plan!=='yes')add(2,'plan');
+    }
+    if(!look){
+      if(a.exit==='no')add(a.stage==='signed'?2:3,a.stage==='signed'?'exitSigned':'exitNo');
+      if(a.exit==='unsure')add(2,'exitAsk');
+    }
+    if(!ph&&a.owner!=='qatari')add(2,'owner');
+    if(ph){if(a.pharmacist!=='yes')add(2,'pharmacist')}
+    else{if(a.director==='gp')add(2,'gp'); if(a.director==='other')add(2,'other'); if(a.director==='none')add(2,'none')}
+    if(!ph&&!look){if(a.space==='clinic')add(1,'oldClinic'); if(a.space==='villa')add(1,'villa')}
+    if(a.type==='dental'||a.type==='lab')add(1,'xray');
+    if(!ph)add(1,'drawings');
+    return f.sort(function(x,y){return y[0]-x[0]});
+  }
+  function verdict(f){
+    if(f[0]&&f[0][1]==='pharmOwner')return 'owner';
+    if(a.stage==='look')return 'look';
+    var top=f.length?f[0][0]:0;
+    if(a.stage==='signed')return top>1?'signed':'clear';
+    return top===3?'stop':top===2?'fix':'clear';
+  }
+  function message(l,f){
+    var M=MSG[l], has={}; f.forEach(function(x){has[x[1]]=1});
+    var ph=a.type==='pharm', look=a.stage==='look', q=[];
+    if(ph){if(look||has.doorAsk)q.push(M.door)}
+    else{
+      if(look||has.useSaid||has.useAsk||has.useNo)q.push(M.use);
+      if(look||has.deedAsk||has.deedNo)q.push(M.deed);
+      if(look||a.space==='clinic')q.push(M.old);
+    }
+    q.push(M.change);
+    if(look||a.exit!=='yes')q.push(M.exit.replace('{t}',M.types[a.type]));
+    return (a.stage==='signed'?M.signed:M.open).replace('{t}',M.types[a.type])+'\n\n'+q.map(function(x,i){return (i+1)+'. '+x}).join('\n')+'\n\n'+M.close;
+  }
+  function draw(focus){
+    var s=steps(); if(at>=s.length){finish();return}
+    var k=s[at], Q=T.q[k], pct=Math.round(at/s.length*100);
+    out.hidden=true; form.hidden=false;
+    form.innerHTML='<div class="small" style="margin:0">'+T.step+' '+(at+1)+'</div><div class="prog"><i style="width:'+Math.max(4,pct)+'%"></i></div>'+
+      '<h2 class="q" tabindex="-1">'+Q.t+'</h2>'+(Q.h?'<p class="hint">'+Q.h+'</p>':'')+
+      '<div class="opts">'+Q.o.map(function(o){return '<button type="button" data-v="'+o[0]+'" aria-pressed="'+(a[k]===o[0])+'">'+o[1]+'</button>'}).join('')+'</div>'+
+      (at?'<button type="button" class="txt" data-back="1">'+T.back+'</button>':'');
+    if(focus){form.querySelector('.q').focus({preventScroll:true}); if(form.getBoundingClientRect().top<0)form.scrollIntoView({block:'start'})}
+  }
+  function label(k){var r='';T.q[k].o.forEach(function(o){if(o[0]===a[k])r=o[1]});return r}
+  function finish(){
+    var f=rules(), v=verdict(f), V=T.v[v], own=v==='owner';
+    var bad=f.filter(function(x){return x[0]===3}).length, fix=f.filter(function(x){return x[0]===2}).length;
+    var text=T.wa.hi+' '+T.wa[v]+'\n'+steps().map(function(k){return T.short[k]+': '+label(k)}).join('\n')+(own?'':'\n'+T.wa.area+' ');
+    form.hidden=true;
+    out.innerHTML='<h2 class="st-'+V[0]+'">'+V[1]+'</h2><p>'+V[2]+'</p>'+
+      (f.length?'<ul class="find">'+f.map(function(x){var F=T.f[x[1]];return '<li><b class="tag st-'+(x[0]===3?'bad':x[0]===2?'ask':'go')+'">'+T.tag[x[0]]+'</b><h3>'+F[0]+'</h3><p>'+F[1]+'</p></li>'}).join('')+'</ul>':'')+
+      '<div class="end"><h3>'+T.end[v][0]+'</h3><p>'+T.end[v][1]+'</p><a class="cta" data-c="'+v+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(text)+'">'+T.end[v][2]+'</a></div>'+
+      (own?'':'<div class="card"><h3>'+(a.stage==='signed'?T.msg.tSigned:T.msg.t)+'</h3><p>'+T.msg.p+'</p><textarea id="mclc-m" readonly aria-label="'+T.msg.t+'"></textarea><div class="bar"><button type="button" class="copy" data-copy="1">'+T.msg.copy+'</button><button type="button" class="txt" data-lang="1"></button><span role="status" id="mclc-s"></span></div><p class="small">'+T.msg.law+'</p></div>'+
+      '<div class="card"><h3>'+T.rent.t+'</h3><p>'+(a.type==='pharm'?T.rent.pp:T.rent.p)+'</p><label class="lab" for="mclc-n">'+T.rent.l+'</label><input type="number" id="mclc-n" min="0" max="10000000" inputmode="numeric"><p class="cost" id="mclc-c" aria-live="polite"></p></div>')+
+      '<button type="button" class="txt" data-edit="1">'+T.edit+'</button> &nbsp; <button type="button" class="txt" data-new="1">'+T.again+'</button>'+
+      '<p class="small">'+T.note+'</p>';
+    out.hidden=false; if(!own){ml=LANG;fill(f)}
+    out.focus({preventScroll:true}); out.scrollIntoView({block:'start'});
+    track({event:'lease_result',lease_status:v,lease_type:a.type,lease_owner:a.owner,lease_stage:a.stage||'',lease_stops:bad,lease_fixes:fix,lease_lang:LANG});
+  }
+  function fill(f){var m=$('m');m.value=message(ml,f||rules());m.dir=ml==='ar'?'rtl':'ltr';m.lang=ml;out.querySelector('[data-lang]').textContent=ml==='ar'?T.msg.en:T.msg.ar;$('s').textContent=''}
+  form.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b)return;
+    if(b.hasAttribute('data-back')){at--;draw(true);return}
+    var k=steps()[at]; a[k]=b.getAttribute('data-v'); at++;
+    var s=steps(); Object.keys(a).forEach(function(x){if(s.indexOf(x)<0)delete a[x]});
+    draw(true);
+  });
+  out.addEventListener('click',function(e){
+    var c=e.target.closest('[data-c]'); if(c){track({event:'lease_contact',lease_button:c.getAttribute('data-c'),lease_lang:LANG});return}
+    var b=e.target.closest('button'); if(!b)return;
+    if(b.hasAttribute('data-lang')){ml=ml==='ar'?'en':'ar';fill();return}
+    if(b.hasAttribute('data-edit')){at=steps().length-1;draw(true);return}
+    if(b.hasAttribute('data-new')){a={};at=0;draw(true);return}
+    if(b.hasAttribute('data-copy')){
+      var m=$('m'), ok=function(){$('s').textContent=T.msg.done}, no=function(){m.focus();m.select();var y=false;try{y=document.execCommand('copy')}catch(x){} $('s').textContent=y?T.msg.done:T.msg.fail};
+      if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(m.value).then(ok,no);else no();
+    }
+  });
+  out.addEventListener('input',function(e){
+    if(e.target.id!=='mclc-n')return; var n=Number(e.target.value);
+    $('c').textContent=n>0&&n<=10000000?(a.type==='pharm'?T.rent.rp:T.rent.r).replace('{a}',(n*3).toLocaleString('en-US')).replace('{b}',(n*6).toLocaleString('en-US')):'';
+  });
+  draw(false);
+})();
+</script>
