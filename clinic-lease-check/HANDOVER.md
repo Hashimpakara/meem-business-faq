@@ -32,11 +32,17 @@ Use the attached files, or read them from the public GitHub repository:
 
 ## Checks on each draft, desktop and mobile
 - Pharmacy, Foreign owners only. Expected: "You can't own this pharmacy" after two questions.
-- Medical clinic, Qatari owners only, Found a space, A shop or office, municipality approval No, title deed Yes, exit Yes, floor plan Yes, specialist doctor. Expected: "Don't sign this lease yet", with "The building is not approved for healthcare".
+- Hospital with inpatient beds, Foreign owners only. Expected: "A hospital needs a Qatari partner" after two questions.
+- Specialist clinic, Foreign owners only, Found a space, A shop or office, municipality approval No, title deed Yes, exit Yes, floor plan Yes, specialist doctor. Expected: "Don't sign this lease yet", with "The building is not approved for healthcare".
 - The same answers with municipality approval Yes. Expected: "Your answers show no problem".
 - The landlord message copies, and switches between English and Arabic.
 - The main button opens WhatsApp to +974 7212 1944 with the answers filled in. Do not send it.
 - No sideways scrolling on mobile and no browser console errors from this tool.
+
+## Ownership rule in the tool (from our healthcare team, do not change)
+- Outpatient (specialist clinic, dental, physiotherapy, laboratory, general medical center without beds): no Qatari partner needed.
+- Inpatient (hospital with beds): Qatari partner needed.
+- Pharmacy: Qatari owners only.
 
 ## Ask me before publishing
 1. Has our healthcare team approved every warning, especially the ones on medical directors and the pharmacy street door?

@@ -5,10 +5,12 @@
   var a={}, at=0, ml=LANG;
   function track(o){(window.dataLayer=window.dataLayer||[]).push(o)}
   function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
-  // Which questions apply. A foreign owner cannot get a pharmacy licence, so stop there.
+  // Which questions apply. Stop early where the owner cannot get the licence:
+  // pharmacy = Qatari owners only, hospital with inpatient beds = Qatari partner needed.
   function steps(){
     var ph=a.type==='pharm';
     if(ph&&a.owner&&a.owner!=='qatari')return ['type','owner'];
+    if(a.type==='hosp'&&a.owner==='foreign')return ['type','owner'];
     var s=['type','owner','stage'], look=a.stage==='look';
     if(ph){if(!look)s.push('door','exit');s.push('pharmacist')}
     else{if(!look)s.push('space','use','deed','exit','plan');s.push('director')}
@@ -18,6 +20,7 @@
   function rules(){
     var f=[], ph=a.type==='pharm', look=a.stage==='look', add=function(l,k){f.push([l,k])};
     if(ph&&a.owner!=='qatari'){add(3,'pharmOwner');return f}
+    if(a.type==='hosp'&&a.owner==='foreign'){add(3,'hospForeign');return f}
     if(ph){
       if(!look){
         if(a.door==='no')add(3,'doorNo'); if(a.door==='unsure')add(2,'doorAsk');
@@ -32,16 +35,17 @@
       if(a.exit==='no')add(a.stage==='signed'?2:3,a.stage==='signed'?'exitSigned':'exitNo');
       if(a.exit==='unsure')add(2,'exitAsk');
     }
-    if(!ph&&a.owner!=='qatari')add(2,'owner');
+    if(a.type==='hosp'){if(a.owner==='mixed')add(2,'hospMixed')}else if(!ph&&a.owner!=='qatari')add(1,'owner');
     if(ph){if(a.pharmacist!=='yes')add(2,'pharmacist')}
     else{if(a.director==='gp')add(2,'gp'); if(a.director==='other')add(2,'other'); if(a.director==='none')add(2,'none')}
     if(!ph&&!look){if(a.space==='clinic')add(1,'oldClinic'); if(a.space==='villa')add(1,'villa')}
-    if(a.type==='dental'||a.type==='lab')add(1,'xray');
+    if(a.type==='dental'||a.type==='lab'||a.type==='hosp')add(1,'xray');
     if(!ph)add(1,'drawings');
     return f.sort(function(x,y){return y[0]-x[0]});
   }
   function verdict(f){
     if(f[0]&&f[0][1]==='pharmOwner')return 'owner';
+    if(f[0]&&f[0][1]==='hospForeign')return 'hosp';
     if(a.stage==='look')return 'look';
     var top=f.length?f[0][0]:0;
     if(a.stage==='signed')return top>1?'signed':'clear';
@@ -72,7 +76,7 @@
   }
   function label(k){var r='';T.q[k].o.forEach(function(o){if(o[0]===a[k])r=o[1]});return r}
   function finish(){
-    var f=rules(), v=verdict(f), V=T.v[v], own=v==='owner';
+    var f=rules(), v=verdict(f), V=T.v[v], own=v==='owner'||v==='hosp';
     var bad=f.filter(function(x){return x[0]===3}).length, fix=f.filter(function(x){return x[0]===2}).length;
     var text=T.wa.hi+' '+T.wa[v]+'\n'+steps().map(function(k){return T.short[k]+': '+label(k)}).join('\n')+(own?'':'\n'+T.wa.area+' ');
     form.hidden=true;
