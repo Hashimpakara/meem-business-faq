@@ -4,15 +4,15 @@
 #mclc [hidden]{display:none!important}
 #mclc .in{max-width:820px;margin:0 auto;padding:0 20px}
 #mclc h1,#mclc h2,#mclc h3{font-weight:800;margin:0;color:var(--ink);text-wrap:balance;letter-spacing:0}
-#mclc h1{color:#fff;font-size:clamp(30px,4.4vw,46px);line-height:1.15;margin-bottom:14px}
+#mclc h1{color:#fff;font-size:clamp(26px,3.6vw,40px);line-height:1.15;margin-bottom:8px}
 #mclc h2{font-size:clamp(23px,3vw,30px);line-height:1.35}
 #mclc h3{font-size:19px;line-height:1.45}
 #mclc p{margin:0 0 10px}
 #mclc a{color:var(--brand)}
 #mclc :focus-visible{outline:3px solid #F6BB06;outline-offset:2px}
-#mclc .hero{background:radial-gradient(800px 520px at 74% 42%,rgba(99,43,159,.38),rgba(99,43,159,0)),#241038;text-align:center;padding:52px 0 118px}
+#mclc .hero{background:radial-gradient(800px 520px at 74% 42%,rgba(99,43,159,.38),rgba(99,43,159,0)),#241038;text-align:center;padding:30px 0 88px}
 #mclc .hero p{color:#EFE7F8;font-size:18px;max-width:34em;margin:0 auto}
-#mclc .form{background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(44,18,72,.16);padding:34px;margin-top:-78px;position:relative;min-height:330px;scroll-margin-top:90px}
+#mclc .form{background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(44,18,72,.16);padding:26px 34px;margin-top:-62px;position:relative;min-height:330px;scroll-margin-top:90px}
 #mclc .prog{height:6px;border-radius:9px;background:#EDE5F5;overflow:hidden;margin:8px 0 24px}
 #mclc .prog i{display:block;height:100%;background:var(--brand);border-radius:9px}
 #mclc .q:focus,#mclc .res:focus{outline:none}
@@ -54,27 +54,97 @@
 #mclc details{border:1px solid var(--line);border-radius:12px;margin:0 0 10px}
 #mclc summary{cursor:pointer;padding:16px 20px;font-weight:700}
 #mclc details p{padding:0 20px 14px;margin:0}
+#mclc .guide p{max-width:44em}
+#mclc .guide ol,#mclc .guide ul{margin:0 0 16px;padding:0;padding-inline-start:24px}
+#mclc .guide ul{list-style:disc}#mclc .guide ol{list-style:decimal}
+#mclc .guide li{margin:0 0 9px}
+#mclc .guide b{font-weight:700}
+#mclc .guide .end{margin-top:36px}
+#mclc .scroll{overflow-x:auto}
+@media(min-width:700px){#mclc .opts.many{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){#mclc .form{padding:24px 18px}#mclc .end{padding:24px 20px}#mclc .find li,#mclc .card{padding:18px}#mclc a.cta{width:100%}}
 </style>
 <div id="mclc" lang="en" dir="ltr">
-  <div class="hero"><div class="in"><h1>Can You Open a Clinic Here?</h1><p>Check the space before you sign the lease or pay a deposit. It takes about 2 minutes.</p></div></div>
+  <div class="hero"><div class="in"><h1>Open a Clinic in Qatar: Check Your Space First</h1><p>Answer up to 9 questions before you sign the lease or pay a deposit.</p></div></div>
   <div class="in">
     <div class="form" id="mclc-f"></div>
     <section class="res" id="mclc-r" tabindex="-1" hidden></section>
   </div>
   <div class="guide"><div class="in">
-    <h2>When Does MOPH Ask for Your Lease?</h2>
-    <table><thead><tr><th scope="col">Step</th><th scope="col">Clinic</th><th scope="col">Pharmacy</th></tr></thead><tbody>
-      <tr><th scope="row">First</th><td>Lease, title deed, land ownership papers and municipality approval</td><td>Application form and the owner’s ID</td></tr>
-      <tr><th scope="row">Second</th><td>Floor plans and good conduct certificate</td><td>Lease, site plan and good conduct certificate</td></tr>
-      <tr><th scope="row">Last</th><td>Civil Defence, security system, staff licenses, equipment and price approvals</td><td>Pharmacist’s license, Civil Defence and waste contract</td></tr>
-    </tbody></table>
-    <p class="small">Sources: <a href="https://www.sharek.gov.qa/en/articles/ministry-of-public-health/issuance-of-a-healthcare-facility-license/679b21c322938a05a01e557d" target="_blank" rel="noopener">clinic license service</a>, <a href="https://www.sharek.gov.qa/en/articles/ministry-of-public-health/issuance-of-license-for-a-pharmaceutical-establishment/679b43736798e422f45ac679" target="_blank" rel="noopener">pharmacy license service</a> and <a href="https://qna.org.qa/en/news/news-details?id=ministry-of-public-health-integrates-health-facility-licensing-with-ministry-of-municipality&amp;date=14/04/2026" target="_blank" rel="noopener">the April 2026 change to clinic drawings</a>.</p>
-    <h2>Common Questions</h2>
-    <details><summary>Do I need a Qatari partner to open a clinic?</summary><p>Not for outpatient care, such as a dermatology, dental or orthopedic clinic, or a general medical center without beds. A hospital with inpatient beds needs a Qatari partner with at least 51%. A pharmacy also needs a Qatari partner.</p></details>
-    <details><summary>Can I open a clinic in a villa in Qatar?</summary><p>Possibly. The municipality must allow healthcare use for that villa, and the plan has to pass MOPH and Civil Defence.</p></details>
-    <details><summary>Does the last clinic’s license pass to me?</summary><p>No. You need your own approval, even if the rooms are ready. Read <a href="https://meembusiness.com/buying-a-clinic-in-qatar/">what changes when you buy a clinic</a>.</p></details>
-    <details><summary>Can I start the fit-out while I wait?</summary><p>It is a risk. Clinic drawings are reviewed after MOPH’s first approval letter, and changes would be at your cost.</p></details>
+    <h2>How to Open a Clinic in Qatar</h2>
+<p>To open a clinic in Qatar, you need a company with a healthcare activity, an approved space, a medical director, licensed staff and a facility license from the Ministry of Public Health (MOPH). MOPH reviews the file in three stages. You can see patients only after the last one.</p>
+<ol>
+<li><b>List your services.</b> They decide your facility type, rooms, equipment and staff.</li>
+<li><b>Settle the ownership.</b> Check whether you need a Qatari partner before you look for a space.</li>
+<li><b>Check the space.</b> Ask for the municipality approval and the title deed, and get an exit clause in the lease.</li>
+<li><b>Register the company.</b> MOPH asks for the commercial license in the first stage and the Commercial Registration in the last.</li>
+<li><b>Apply for MOPH registration.</b> Submit the property papers and your list of services.</li>
+<li><b>Get the drawings approved.</b> Submit the floor plans after the first approval letter, and before any building work.</li>
+<li><b>Fit out, equip and hire.</b> License your staff and get your equipment and prices approved while the work goes on.</li>
+<li><b>Pass the final evaluation.</b> MOPH then issues the facility license.</li>
+</ol>
+
+<h2>Can a Foreigner Own a Clinic in Qatar?</h2>
+<p>Yes, if the clinic treats outpatients only. A facility with inpatient beds needs a Qatari partner with at least 51%.</p>
+<div class="scroll"><table><thead><tr><th scope="col">What you open</th><th scope="col">Qatari partner</th></tr></thead><tbody>
+<tr><td>Specialist clinic, such as dermatology or orthopedics</td><td>Not needed</td></tr>
+<tr><td>Dental clinic</td><td>Not needed</td></tr>
+<tr><td>General medical center without beds</td><td>Not needed</td></tr>
+<tr><td>Physiotherapy center, laboratory or imaging center</td><td>Not needed</td></tr>
+<tr><td>Hospital with inpatient beds</td><td>At least 51%</td></tr>
+<tr><td>Pharmacy</td><td>Needed. The applicant must be a Qatari national aged 21 or over.</td></tr>
+</tbody></table></div>
+<p>Have your exact business activity confirmed before you register, because the activity on your Commercial Registration decides the rule.</p>
+
+<h2>What Documents Does MOPH Need for a Clinic License?</h2>
+<div class="scroll"><table><thead><tr><th scope="col">Stage</th><th scope="col">Documents</th></tr></thead><tbody>
+<tr><th scope="row">1. Registration</th><td>Owner’s Qatar ID, commercial license, list of medical services, land ownership papers, lease if you rent, title deed or sales contract, municipality approval for the building</td></tr>
+<tr><th scope="row">2. Initial evaluation</th><td>Good conduct certificate and the facility’s floor plans</td></tr>
+<tr><th scope="row">3. Final evaluation</th><td>Commercial Registration and license, Civil Defence certificate, security systems certificate, waste contract, staff licenses, equipment approval, price approval, and radiation papers if they apply</td></tr>
+</tbody></table></div>
+<p class="small">Source: <a href="https://www.sharek.gov.qa/en/articles/ministry-of-public-health/issuance-of-a-healthcare-facility-license/679b21c322938a05a01e557d" target="_blank" rel="noopener">MOPH healthcare facility license service</a>. Since April 2026, drawings can be submitted <a href="https://qna.org.qa/en/news/news-details?id=ministry-of-public-health-integrates-health-facility-licensing-with-ministry-of-municipality&amp;date=14/04/2026" target="_blank" rel="noopener">through the Building Permit System</a>.</p>
+
+<h2>Why Check the Space Before You Sign the Lease?</h2>
+<p>MOPH asks for your lease in the first stage, before it approves the place. If the municipality, MOPH or Civil Defence refuses it later, you may still owe the rent unless the lease lets you leave. At QAR 25,000 a month, six months of waiting costs QAR 150,000.</p>
+<p>A pharmacy works differently. Its first stage needs only the application form and the owner’s ID, so you can get the first approval before you commit to a shop.</p>
+<p>For the full list of points to check on a visit, read <a href="https://meembusiness.com/clinic-premises-before-lease-qatar/">what to check before renting a clinic</a>.</p>
+
+<h2>How Long Does a Clinic License Take in Qatar?</h2>
+<p>MOPH lists about 39 days for the facility license. That covers the ministry’s own work on a complete file. Most of your time goes on the fit-out, equipment and staff, so plan in months, not weeks. A pharmacy license is listed at about 6 days.</p>
+
+<h2>How Much Does It Cost to Open a Clinic in Qatar?</h2>
+<p>There is no single price. The MOPH facility license fee depends on the type of facility, and the fit-out and equipment are usually larger costs.</p>
+<div class="scroll"><table><thead><tr><th scope="col">Cost</th><th scope="col">What to expect</th></tr></thead><tbody>
+<tr><td>MOPH facility license</td><td>Depends on the facility type</td></tr>
+<tr><td>Pharmacy license</td><td>QAR 2,000</td></tr>
+<tr><td>DHP license for a doctor, 2 years</td><td>QAR 1,000 to 1,200</td></tr>
+<tr><td>DHP license for a nurse, pharmacist or allied health professional, 2 years</td><td>QAR 600</td></tr>
+<tr><td>Rent, deposit and fit-out</td><td>Get quotes on your approved plan</td></tr>
+<tr><td>Medical equipment</td><td>Depends on your services. Check <a href="https://meembusiness.com/medical-equipment-approval-qatar/">the MOPH equipment approval</a> before you order.</td></tr>
+</tbody></table></div>
+
+<h2>Who Can Be the Medical Director?</h2>
+<p>MOPH’s published condition for a new medical director is a specialist license and a degree in medicine. A general practitioner may not be accepted. If you plan to appoint a dentist or physiotherapist, ask MOPH what it accepts for your type of facility. Read more about <a href="https://meembusiness.com/change-medical-director-healthcare-facility-qatar/">medical director requirements</a>.</p>
+
+<h2>What Delays a Clinic License?</h2>
+<ul>
+<li>The lease was signed before anyone checked the building’s approved use.</li>
+<li>The name on the title deed does not match the landlord on the lease.</li>
+<li>The fit-out started before the drawings were approved.</li>
+<li>The medical director or staff licenses are not ready for the final stage.</li>
+<li>Equipment was ordered without the certificates MOPH asks for.</li>
+</ul>
+
+<h2>Questions About Opening a Clinic in Qatar</h2>
+<details><summary>Can I open a clinic in a villa in Qatar?</summary><p>Possibly. The municipality must allow healthcare use for that villa, and the plan has to pass MOPH and Civil Defence.</p></details>
+<details><summary>Can I own a clinic if I am not a doctor?</summary><p>The published conditions do not ask the owner to be a doctor. The clinic must have a qualified medical director and licensed staff.</p></details>
+<details><summary>Does the last clinic’s license pass to me?</summary><p>No. You need your own approval, even if the rooms are ready. Read <a href="https://meembusiness.com/buying-a-clinic-in-qatar/">what changes when you buy a clinic</a>.</p></details>
+<details><summary>Can I start the fit-out while I wait?</summary><p>It is a risk. Drawings are reviewed after MOPH’s first approval letter, and any changes would be at your cost.</p></details>
+<details><summary>Can I see patients after the first approval?</summary><p>No. Wait for the final evaluation and the facility license.</p></details>
+<details><summary>What is the difference between a medical center and a hospital?</summary><p>For ownership, the question is beds. A medical center without inpatient beds does not need a Qatari partner. A hospital with inpatient beds does.</p></details>
+<p>Opening a dental clinic? Use the <a href="https://meembusiness.com/dental-clinic-setup-planner-qatar/">dental clinic setup planner</a>. For a pharmacy, read <a href="https://meembusiness.com/how-to-open-a-pharmacy-in-qatar/">how to open a pharmacy</a>.</p>
+
+<div class="end"><h3>Open Your Clinic With One Team</h3><p>We check the space, register the company, prepare the MOPH stages and license your staff. Send us your services and area to start.</p><a class="cta" target="_blank" rel="noopener" href="https://wa.me/97472121944?text=Hi%20Meem%2C%20I%20want%20to%20open%20a%20clinic%20in%20Qatar.%0AType%3A%20%0AArea%3A%20">Start Your Clinic Plan</a></div>
   </div></div>
 </div>
 <script>
@@ -151,7 +221,7 @@
     out.hidden=true; form.hidden=false;
     form.innerHTML='<div class="small" style="margin:0">'+T.step+' '+(at+1)+'</div><div class="prog"><i style="width:'+Math.max(4,pct)+'%"></i></div>'+
       '<h2 class="q" tabindex="-1">'+Q.t+'</h2>'+(Q.h?'<p class="hint">'+Q.h+'</p>':'')+
-      '<div class="opts">'+Q.o.map(function(o){return '<button type="button" data-v="'+o[0]+'" aria-pressed="'+(a[k]===o[0])+'">'+o[1]+'</button>'}).join('')+'</div>'+
+      '<div class="opts'+(Q.o.length>4?' many':'')+'">'+Q.o.map(function(o){return '<button type="button" data-v="'+o[0]+'" aria-pressed="'+(a[k]===o[0])+'">'+o[1]+'</button>'}).join('')+'</div>'+
       (at?'<button type="button" class="txt" data-back="1">'+T.back+'</button>':'');
     if(focus){form.querySelector('.q').focus({preventScroll:true}); if(form.getBoundingClientRect().top<0)form.scrollIntoView({block:'start'})}
   }

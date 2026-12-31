@@ -4,7 +4,7 @@ from text import S, M, H
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 css, js = open('tool.css').read(), open('tool.js').read()
 for l, out, font, lh, gf in (('en','index','"DM Sans","Segoe UI",Arial,sans-serif','1.15','DM+Sans'), ('ar','ar','"Tajawal","DM Sans","Segoe UI",Arial,sans-serif','1.45','Tajawal')):
-    d = 'rtl' if l == 'ar' else 'ltr'; h1, sub, guide = H[l]; J = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
+    d = 'rtl' if l == 'ar' else 'ltr'; (h1, sub), guide = H[l], open(f'content-{l}.html').read().strip(); J = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
     e = f'''<style>
 {css.replace('%FONT%', font).replace('%LH%', lh)}</style>
 <div id="mclc" lang="{l}" dir="{d}">

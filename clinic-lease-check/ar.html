@@ -1,20 +1,20 @@
 <!doctype html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>هل يمكنك فتح عيادة هنا؟ (draft)</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap"><style>body{margin:0}</style></head><body>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>فتح عيادة في قطر: افحص المكان قبل التوقيع (draft)</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap"><style>body{margin:0}</style></head><body>
 <style>
 #mclc{--ink:#241038;--brand:#632B9F;--tint:#FAF8FD;--line:#E3D8EE;--mute:#574A63;--go:#0B7A3B;--ask:#A33F00;--bad:#A31515;--act:#C74A05;font-family:"Tajawal","DM Sans","Segoe UI",Arial,sans-serif;color:var(--ink);font-size:17px;line-height:1.6;background:#fff}
 #mclc *{box-sizing:border-box;font-family:inherit}
 #mclc [hidden]{display:none!important}
 #mclc .in{max-width:820px;margin:0 auto;padding:0 20px}
 #mclc h1,#mclc h2,#mclc h3{font-weight:800;margin:0;color:var(--ink);text-wrap:balance;letter-spacing:0}
-#mclc h1{color:#fff;font-size:clamp(30px,4.4vw,46px);line-height:1.45;margin-bottom:14px}
+#mclc h1{color:#fff;font-size:clamp(26px,3.6vw,40px);line-height:1.45;margin-bottom:8px}
 #mclc h2{font-size:clamp(23px,3vw,30px);line-height:1.35}
 #mclc h3{font-size:19px;line-height:1.45}
 #mclc p{margin:0 0 10px}
 #mclc a{color:var(--brand)}
 #mclc :focus-visible{outline:3px solid #F6BB06;outline-offset:2px}
-#mclc .hero{background:radial-gradient(800px 520px at 74% 42%,rgba(99,43,159,.38),rgba(99,43,159,0)),#241038;text-align:center;padding:52px 0 118px}
+#mclc .hero{background:radial-gradient(800px 520px at 74% 42%,rgba(99,43,159,.38),rgba(99,43,159,0)),#241038;text-align:center;padding:30px 0 88px}
 #mclc .hero p{color:#EFE7F8;font-size:18px;max-width:34em;margin:0 auto}
-#mclc .form{background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(44,18,72,.16);padding:34px;margin-top:-78px;position:relative;min-height:330px;scroll-margin-top:90px}
+#mclc .form{background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(44,18,72,.16);padding:26px 34px;margin-top:-62px;position:relative;min-height:330px;scroll-margin-top:90px}
 #mclc .prog{height:6px;border-radius:9px;background:#EDE5F5;overflow:hidden;margin:8px 0 24px}
 #mclc .prog i{display:block;height:100%;background:var(--brand);border-radius:9px}
 #mclc .q:focus,#mclc .res:focus{outline:none}
@@ -56,27 +56,97 @@
 #mclc details{border:1px solid var(--line);border-radius:12px;margin:0 0 10px}
 #mclc summary{cursor:pointer;padding:16px 20px;font-weight:700}
 #mclc details p{padding:0 20px 14px;margin:0}
+#mclc .guide p{max-width:44em}
+#mclc .guide ol,#mclc .guide ul{margin:0 0 16px;padding:0;padding-inline-start:24px}
+#mclc .guide ul{list-style:disc}#mclc .guide ol{list-style:decimal}
+#mclc .guide li{margin:0 0 9px}
+#mclc .guide b{font-weight:700}
+#mclc .guide .end{margin-top:36px}
+#mclc .scroll{overflow-x:auto}
+@media(min-width:700px){#mclc .opts.many{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){#mclc .form{padding:24px 18px}#mclc .end{padding:24px 20px}#mclc .find li,#mclc .card{padding:18px}#mclc a.cta{width:100%}}
 </style>
 <div id="mclc" lang="ar" dir="rtl">
-  <div class="hero"><div class="in"><h1>هل يمكنك فتح عيادة هنا؟</h1><p>افحص المكان قبل توقيع العقد أو دفع التأمين. يستغرق ذلك نحو دقيقتين.</p></div></div>
+  <div class="hero"><div class="in"><h1>فتح عيادة في قطر: افحص المكان قبل التوقيع</h1><p>أجب عن 9 أسئلة أو أقل قبل توقيع عقد الإيجار أو دفع التأمين.</p></div></div>
   <div class="in">
     <div class="form" id="mclc-f"></div>
     <section class="res" id="mclc-r" tabindex="-1" hidden></section>
   </div>
   <div class="guide"><div class="in">
-    <h2>متى تطلب وزارة الصحة العامة عقد الإيجار؟</h2>
-    <table><thead><tr><th scope="col">المرحلة</th><th scope="col">العيادة</th><th scope="col">الصيدلية</th></tr></thead><tbody>
-      <tr><th scope="row">الأولى</th><td>عقد الإيجار وسند الملكية وأوراق الأرض وموافقة البلدية</td><td>نموذج التسجيل وبطاقة المالك</td></tr>
-      <tr><th scope="row">الثانية</th><td>المخططات وشهادة حسن السيرة والسلوك</td><td>عقد الإيجار ومخطط الموقع وشهادة حسن السيرة والسلوك</td></tr>
-      <tr><th scope="row">الأخيرة</th><td>الدفاع المدني والنظام الأمني وتراخيص العاملين واعتماد الأجهزة والأسعار</td><td>ترخيص الصيدلي والدفاع المدني وعقد النفايات</td></tr>
-    </tbody></table>
-    <p class="small">المصادر: <a href="https://www.sharek.gov.qa/en/articles/ministry-of-public-health/issuance-of-a-healthcare-facility-license/679b21c322938a05a01e557d" target="_blank" rel="noopener">خدمة ترخيص المنشآت الصحية</a>، و<a href="https://www.sharek.gov.qa/en/articles/ministry-of-public-health/issuance-of-license-for-a-pharmaceutical-establishment/679b43736798e422f45ac679" target="_blank" rel="noopener">خدمة ترخيص الصيدليات</a>، و<a href="https://qna.org.qa/en/news/news-details?id=ministry-of-public-health-integrates-health-facility-licensing-with-ministry-of-municipality&amp;date=14/04/2026" target="_blank" rel="noopener">تغيير تقديم المخططات في أبريل 2026</a> (بالإنجليزية).</p>
-    <h2>أسئلة شائعة</h2>
-    <details><summary>هل أحتاج إلى شريك قطري لفتح عيادة؟</summary><p>لا تحتاج إليه في العيادات الخارجية، مثل عيادات الجلدية والأسنان والعظام، أو المركز الطبي العام من دون أسرّة. أما المستشفى بأسرّة تنويم فيحتاج إلى شريك قطري بحصة لا تقل عن 51%، وتحتاج الصيدلية أيضاً إلى شريك قطري.</p></details>
-    <details><summary>هل يمكنني فتح عيادة في فيلا في قطر؟</summary><p>ربما. يجب أن تسمح البلدية بالاستخدام الصحي لتلك الفيلا، وأن يجتاز المخطط متطلبات وزارة الصحة العامة والدفاع المدني.</p></details>
-    <details><summary>هل ينتقل إليّ ترخيص العيادة السابقة؟</summary><p>لا. تحتاج إلى موافقة خاصة بك حتى لو كانت الغرف جاهزة. اقرأ <a href="https://meembusiness.com/ar/buying-a-clinic-in-qatar/">ما الذي يتغير عند شراء عيادة</a>.</p></details>
-    <details><summary>هل يمكنني بدء التجهيز أثناء الانتظار؟</summary><p>في ذلك مخاطرة. تُراجع المخططات بعد خطاب الموافقة المبدئية من الوزارة، وستتحمل أنت تكلفة أي تعديل.</p></details>
+    <h2>كيف تفتح عيادة في قطر؟</h2>
+<p>لفتح عيادة في قطر تحتاج إلى شركة بنشاط صحي، ومكان معتمد، ومدير طبي، وعاملين مرخّصين، وترخيص منشأة صحية من وزارة الصحة العامة. تراجع الوزارة الملف في ثلاث مراحل، ولا يمكنك استقبال المرضى إلا بعد المرحلة الأخيرة.</p>
+<ol>
+<li><b>حدد خدماتك.</b> فهي تحدد نوع المنشأة والغرف والأجهزة والعاملين.</li>
+<li><b>احسم الملكية.</b> اعرف هل تحتاج إلى شريك قطري قبل أن تبحث عن مكان.</li>
+<li><b>افحص المكان.</b> اطلب موافقة البلدية وسند الملكية، وأضف شرط الخروج إلى عقد الإيجار.</li>
+<li><b>سجّل الشركة.</b> تطلب الوزارة الرخصة التجارية في المرحلة الأولى والسجل التجاري في المرحلة الأخيرة.</li>
+<li><b>قدّم طلب التسجيل لدى الوزارة.</b> أرفق أوراق العقار وقائمة الخدمات.</li>
+<li><b>احصل على اعتماد المخططات.</b> قدّمها بعد خطاب الموافقة المبدئية وقبل أي أعمال بناء.</li>
+<li><b>جهّز المكان ووظّف الفريق.</b> أنجز تراخيص العاملين واعتماد الأجهزة والأسعار أثناء التجهيز.</li>
+<li><b>اجتز التقييم النهائي.</b> بعد ذلك تصدر الوزارة ترخيص المنشأة.</li>
+</ol>
+
+<h2>هل يمكن للأجنبي امتلاك عيادة في قطر؟</h2>
+<p>نعم، إذا كانت العيادة تستقبل مرضى العيادات الخارجية فقط. أما المنشأة التي فيها أسرّة تنويم فتحتاج إلى شريك قطري بحصة لا تقل عن 51%.</p>
+<div class="scroll"><table><thead><tr><th scope="col">نوع المنشأة</th><th scope="col">الشريك القطري</th></tr></thead><tbody>
+<tr><td>عيادة تخصصية، مثل الجلدية أو العظام</td><td>غير مطلوب</td></tr>
+<tr><td>عيادة أسنان</td><td>غير مطلوب</td></tr>
+<tr><td>مركز طبي عام من دون أسرّة</td><td>غير مطلوب</td></tr>
+<tr><td>مركز علاج طبيعي أو مختبر أو مركز أشعة</td><td>غير مطلوب</td></tr>
+<tr><td>مستشفى بأسرّة تنويم</td><td>51% على الأقل</td></tr>
+<tr><td>صيدلية</td><td>مطلوب. ويجب أن يكون مقدّم الطلب قطرياً وألا يقل عمره عن 21 سنة.</td></tr>
+</tbody></table></div>
+<p>تأكد من النشاط التجاري المحدد قبل التسجيل، لأن النشاط المذكور في السجل التجاري هو الذي يحدد الشرط.</p>
+
+<h2>ما المستندات المطلوبة لترخيص عيادة؟</h2>
+<div class="scroll"><table><thead><tr><th scope="col">المرحلة</th><th scope="col">المستندات</th></tr></thead><tbody>
+<tr><th scope="row">1. التسجيل</th><td>بطاقة المالك القطرية، والرخصة التجارية، وقائمة الخدمات الطبية، وأوراق ملكية الأرض، وعقد الإيجار إن وُجد، وسند الملكية أو عقد البيع، وموافقة البلدية على المبنى</td></tr>
+<tr><th scope="row">2. التقييم المبدئي</th><td>شهادة حسن السيرة والسلوك ومخططات المنشأة</td></tr>
+<tr><th scope="row">3. التقييم النهائي</th><td>السجل التجاري والرخصة التجارية، وشهادة الدفاع المدني، وشهادة الأنظمة الأمنية، وعقد النفايات، وتراخيص العاملين، واعتماد الأجهزة والأسعار، وأوراق الإشعاع عند الحاجة</td></tr>
+</tbody></table></div>
+<p class="small">المصدر: <a href="https://www.sharek.gov.qa/en/articles/ministry-of-public-health/issuance-of-a-healthcare-facility-license/679b21c322938a05a01e557d" target="_blank" rel="noopener">خدمة ترخيص المنشآت الصحية</a>. ومنذ أبريل 2026 يمكن تقديم المخططات <a href="https://qna.org.qa/en/news/news-details?id=ministry-of-public-health-integrates-health-facility-licensing-with-ministry-of-municipality&amp;date=14/04/2026" target="_blank" rel="noopener">عبر نظام رخص البناء</a> (بالإنجليزية).</p>
+
+<h2>لماذا تفحص المكان قبل توقيع عقد الإيجار؟</h2>
+<p>تطلب الوزارة عقد الإيجار في المرحلة الأولى، أي قبل أن توافق على المكان. وإذا رفضته البلدية أو الوزارة أو الدفاع المدني لاحقاً، فسيبقى الإيجار عليك ما لم يسمح لك العقد بإنهائه. إذا كان الإيجار 25,000 ريال شهرياً، فإن انتظار ستة أشهر يكلفك 150,000 ريال.</p>
+<p>أما الصيدلية فتختلف. تطلب مرحلتها الأولى نموذج التسجيل وبطاقة المالك فقط، لذلك يمكنك الحصول على الموافقة المبدئية قبل الالتزام بالمحل.</p>
+<p>للقائمة الكاملة عند زيارة المكان، اقرأ <a href="https://meembusiness.com/ar/clinic-premises-before-lease-qatar/">ما الذي تفحصه قبل استئجار عيادة</a>.</p>
+
+<h2>كم يستغرق ترخيص العيادة في قطر؟</h2>
+<p>تذكر الوزارة نحو 39 يوماً لترخيص المنشأة الصحية. ويشمل ذلك عمل الوزارة على الملف المكتمل فقط. أما معظم الوقت فيذهب إلى التجهيز والأجهزة والعاملين، لذلك خطط بالأشهر لا بالأسابيع. والمدة المذكورة لترخيص الصيدلية نحو 6 أيام.</p>
+
+<h2>كم تكلفة فتح عيادة في قطر؟</h2>
+<p>لا يوجد سعر واحد. تعتمد رسوم الترخيص على نوع المنشأة، وعادةً ما يكون التجهيز والأجهزة أكبر تكلفة.</p>
+<div class="scroll"><table><thead><tr><th scope="col">التكلفة</th><th scope="col">ما تتوقعه</th></tr></thead><tbody>
+<tr><td>ترخيص المنشأة الصحية</td><td>بحسب نوع المنشأة</td></tr>
+<tr><td>ترخيص الصيدلية</td><td>2,000 ريال</td></tr>
+<tr><td>رخصة DHP للطبيب لمدة سنتين</td><td>من 1,000 إلى 1,200 ريال</td></tr>
+<tr><td>رخصة DHP للتمريض والصيدلة والمهن الصحية المساندة لمدة سنتين</td><td>600 ريال</td></tr>
+<tr><td>الإيجار والتأمين والتجهيز</td><td>اطلب عروض أسعار على المخطط المعتمد</td></tr>
+<tr><td>الأجهزة الطبية</td><td>بحسب خدماتك. راجع <a href="https://meembusiness.com/ar/medical-equipment-approval-qatar/">اعتماد الأجهزة الطبية</a> قبل الطلب.</td></tr>
+</tbody></table></div>
+
+<h2>من يمكنه أن يكون المدير الطبي؟</h2>
+<p>الشرط المنشور لتعيين مدير طبي جديد هو ترخيص أخصائي وشهادة في الطب. وقد لا يُقبل الطبيب العام. وإذا كنت تنوي تعيين طبيب أسنان أو أخصائي علاج طبيعي، فاسأل الوزارة عمّن تقبله لنوع منشأتك. اقرأ المزيد عن <a href="https://meembusiness.com/ar/change-medical-director-healthcare-facility-qatar/">شروط المدير الطبي</a>.</p>
+
+<h2>ما الذي يؤخر ترخيص العيادة؟</h2>
+<ul>
+<li>توقيع عقد الإيجار قبل التحقق من الاستخدام المعتمد للمبنى.</li>
+<li>اختلاف الاسم في سند الملكية عن اسم المؤجر في العقد.</li>
+<li>بدء التجهيز قبل اعتماد المخططات.</li>
+<li>عدم جاهزية المدير الطبي أو تراخيص العاملين للمرحلة الأخيرة.</li>
+<li>طلب الأجهزة من دون الشهادات التي تطلبها الوزارة.</li>
+</ul>
+
+<h2>أسئلة عن فتح عيادة في قطر</h2>
+<details><summary>هل يمكنني فتح عيادة في فيلا في قطر؟</summary><p>ربما. يجب أن تسمح البلدية بالاستخدام الصحي لتلك الفيلا، وأن يجتاز المخطط متطلبات وزارة الصحة العامة والدفاع المدني.</p></details>
+<details><summary>هل يمكنني امتلاك عيادة إذا لم أكن طبيباً؟</summary><p>لا تشترط القواعد المنشورة أن يكون المالك طبيباً. لكن يجب أن يكون للعيادة مدير طبي مؤهل وعاملون مرخّصون.</p></details>
+<details><summary>هل ينتقل إليّ ترخيص العيادة السابقة؟</summary><p>لا. تحتاج إلى موافقة خاصة بك حتى لو كانت الغرف جاهزة. اقرأ <a href="https://meembusiness.com/ar/buying-a-clinic-in-qatar/">ما الذي يتغير عند شراء عيادة</a>.</p></details>
+<details><summary>هل يمكنني بدء التجهيز أثناء الانتظار؟</summary><p>في ذلك مخاطرة. تُراجع المخططات بعد خطاب الموافقة المبدئية، وستتحمل أنت تكلفة أي تعديل.</p></details>
+<details><summary>هل يمكنني استقبال المرضى بعد الموافقة المبدئية؟</summary><p>لا. انتظر التقييم النهائي وصدور ترخيص المنشأة.</p></details>
+<details><summary>ما الفرق بين المركز الطبي والمستشفى؟</summary><p>من ناحية الملكية، الفرق هو الأسرّة. المركز الطبي من دون أسرّة تنويم لا يحتاج إلى شريك قطري، أما المستشفى بأسرّة تنويم فيحتاج إليه.</p></details>
+<p>إذا كنت تريد فتح صيدلية، فاقرأ <a href="https://meembusiness.com/ar/how-to-open-a-pharmacy-in-qatar/">كيف تفتح صيدلية في قطر</a>.</p>
+
+<div class="end"><h3>افتح عيادتك مع فريق واحد</h3><p>نفحص المكان ونسجّل الشركة ونجهّز مراحل الوزارة ونرخّص العاملين. أرسل لنا خدماتك والمنطقة لنبدأ.</p><a class="cta" target="_blank" rel="noopener" href="https://wa.me/97472121944?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D9%8A%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D9%81%D8%AA%D8%AD%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D9%81%D9%8A%20%D9%82%D8%B7%D8%B1.">ابدأ خطة عيادتك</a></div>
   </div></div>
 </div>
 <script>
@@ -153,7 +223,7 @@
     out.hidden=true; form.hidden=false;
     form.innerHTML='<div class="small" style="margin:0">'+T.step+' '+(at+1)+'</div><div class="prog"><i style="width:'+Math.max(4,pct)+'%"></i></div>'+
       '<h2 class="q" tabindex="-1">'+Q.t+'</h2>'+(Q.h?'<p class="hint">'+Q.h+'</p>':'')+
-      '<div class="opts">'+Q.o.map(function(o){return '<button type="button" data-v="'+o[0]+'" aria-pressed="'+(a[k]===o[0])+'">'+o[1]+'</button>'}).join('')+'</div>'+
+      '<div class="opts'+(Q.o.length>4?' many':'')+'">'+Q.o.map(function(o){return '<button type="button" data-v="'+o[0]+'" aria-pressed="'+(a[k]===o[0])+'">'+o[1]+'</button>'}).join('')+'</div>'+
       (at?'<button type="button" class="txt" data-back="1">'+T.back+'</button>':'');
     if(focus){form.querySelector('.q').focus({preventScroll:true}); if(form.getBoundingClientRect().top<0)form.scrollIntoView({block:'start'})}
   }

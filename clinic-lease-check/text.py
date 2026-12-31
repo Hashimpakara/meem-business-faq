@@ -128,30 +128,6 @@ M=dict(en=dict(signed='Hello, I need your help with the property I rented for a 
  ar=dict(signed='السلام عليكم، أحتاج إلى مساعدتكم بخصوص العقار الذي استأجرته لافتتاح {t}. أحتاج إلى هذه النقاط لملف الترخيص:',open='السلام عليكم، أنا مهتم بعقاركم لافتتاح {t}. قبل أن نكمل، أرجو مساعدتي في النقاط التالية:',types=dict(clinic='عيادة تخصصية',center='مركز طبي عام',hosp='مستشفى',dental='عيادة أسنان',physio='مركز علاج طبيعي',lab='مختبر أو مركز أشعة',pharm='صيدلية'),
   use='أرجو إرسال نسخة من موافقة البلدية التي تسمح باستخدام هذا المبنى للرعاية الصحية.',deed='أرجو إرسال سند الملكية وأوراق ملكية الأرض.',old='هل كانت هنا عيادة من قبل؟ وإن كانت، فلماذا أُغلقت؟',door='هل للوحدة باب مستقل على الشارع، من دون اتصال بمنزل أو محل آخر؟',
   change='أرجو تأكيد التعديلات المسموح بها في الجدران والسباكة والكهرباء كتابةً.',exit='أرجو إضافة هذا الشرط إلى العقد: «إذا رفضت وزارة الصحة العامة أو البلدية أو الدفاع المدني استخدام العقار بصفته {t}، يحق للمستأجر إنهاء العقد من دون غرامة، ويعيد المؤجر التأمين وأي إيجار مدفوع عن المدة غير المستخدمة».',close='شكراً لكم.'))
-FAC='https://www.sharek.gov.qa/en/articles/ministry-of-public-health/issuance-of-a-healthcare-facility-license/679b21c322938a05a01e557d'
-PH='https://www.sharek.gov.qa/en/articles/ministry-of-public-health/issuance-of-license-for-a-pharmaceutical-establishment/679b43736798e422f45ac679'
-QNA='https://qna.org.qa/en/news/news-details?id=ministry-of-public-health-integrates-health-facility-licensing-with-ministry-of-municipality&amp;date=14/04/2026'
-H=dict(en=('Can You Open a Clinic Here?','Check the space before you sign the lease or pay a deposit. It takes about 2 minutes.',f'''<h2>When Does MOPH Ask for Your Lease?</h2>
-    <table><thead><tr><th scope="col">Step</th><th scope="col">Clinic</th><th scope="col">Pharmacy</th></tr></thead><tbody>
-      <tr><th scope="row">First</th><td>Lease, title deed, land ownership papers and municipality approval</td><td>Application form and the owner’s ID</td></tr>
-      <tr><th scope="row">Second</th><td>Floor plans and good conduct certificate</td><td>Lease, site plan and good conduct certificate</td></tr>
-      <tr><th scope="row">Last</th><td>Civil Defence, security system, staff licenses, equipment and price approvals</td><td>Pharmacist’s license, Civil Defence and waste contract</td></tr>
-    </tbody></table>
-    <p class="small">Sources: <a href="{FAC}" target="_blank" rel="noopener">clinic license service</a>, <a href="{PH}" target="_blank" rel="noopener">pharmacy license service</a> and <a href="{QNA}" target="_blank" rel="noopener">the April 2026 change to clinic drawings</a>.</p>
-    <h2>Common Questions</h2>
-    <details><summary>Do I need a Qatari partner to open a clinic?</summary><p>Not for outpatient care, such as a dermatology, dental or orthopedic clinic, or a general medical center without beds. A hospital with inpatient beds needs a Qatari partner with at least 51%. A pharmacy also needs a Qatari partner.</p></details>
-    <details><summary>Can I open a clinic in a villa in Qatar?</summary><p>Possibly. The municipality must allow healthcare use for that villa, and the plan has to pass MOPH and Civil Defence.</p></details>
-    <details><summary>Does the last clinic’s license pass to me?</summary><p>No. You need your own approval, even if the rooms are ready. Read <a href="https://meembusiness.com/buying-a-clinic-in-qatar/">what changes when you buy a clinic</a>.</p></details>
-    <details><summary>Can I start the fit-out while I wait?</summary><p>It is a risk. Clinic drawings are reviewed after MOPH’s first approval letter, and changes would be at your cost.</p></details>'''),
- ar=('هل يمكنك فتح عيادة هنا؟','افحص المكان قبل توقيع العقد أو دفع التأمين. يستغرق ذلك نحو دقيقتين.',f'''<h2>متى تطلب وزارة الصحة العامة عقد الإيجار؟</h2>
-    <table><thead><tr><th scope="col">المرحلة</th><th scope="col">العيادة</th><th scope="col">الصيدلية</th></tr></thead><tbody>
-      <tr><th scope="row">الأولى</th><td>عقد الإيجار وسند الملكية وأوراق الأرض وموافقة البلدية</td><td>نموذج التسجيل وبطاقة المالك</td></tr>
-      <tr><th scope="row">الثانية</th><td>المخططات وشهادة حسن السيرة والسلوك</td><td>عقد الإيجار ومخطط الموقع وشهادة حسن السيرة والسلوك</td></tr>
-      <tr><th scope="row">الأخيرة</th><td>الدفاع المدني والنظام الأمني وتراخيص العاملين واعتماد الأجهزة والأسعار</td><td>ترخيص الصيدلي والدفاع المدني وعقد النفايات</td></tr>
-    </tbody></table>
-    <p class="small">المصادر: <a href="{FAC}" target="_blank" rel="noopener">خدمة ترخيص المنشآت الصحية</a>، و<a href="{PH}" target="_blank" rel="noopener">خدمة ترخيص الصيدليات</a>، و<a href="{QNA}" target="_blank" rel="noopener">تغيير تقديم المخططات في أبريل 2026</a> (بالإنجليزية).</p>
-    <h2>أسئلة شائعة</h2>
-    <details><summary>هل أحتاج إلى شريك قطري لفتح عيادة؟</summary><p>لا تحتاج إليه في العيادات الخارجية، مثل عيادات الجلدية والأسنان والعظام، أو المركز الطبي العام من دون أسرّة. أما المستشفى بأسرّة تنويم فيحتاج إلى شريك قطري بحصة لا تقل عن 51%، وتحتاج الصيدلية أيضاً إلى شريك قطري.</p></details>
-    <details><summary>هل يمكنني فتح عيادة في فيلا في قطر؟</summary><p>ربما. يجب أن تسمح البلدية بالاستخدام الصحي لتلك الفيلا، وأن يجتاز المخطط متطلبات وزارة الصحة العامة والدفاع المدني.</p></details>
-    <details><summary>هل ينتقل إليّ ترخيص العيادة السابقة؟</summary><p>لا. تحتاج إلى موافقة خاصة بك حتى لو كانت الغرف جاهزة. اقرأ <a href="https://meembusiness.com/ar/buying-a-clinic-in-qatar/">ما الذي يتغير عند شراء عيادة</a>.</p></details>
-    <details><summary>هل يمكنني بدء التجهيز أثناء الانتظار؟</summary><p>في ذلك مخاطرة. تُراجع المخططات بعد خطاب الموافقة المبدئية من الوزارة، وستتحمل أنت تكلفة أي تعديل.</p></details>'''))
+# Page heading and intro. The article below the tool is in content-en.html and content-ar.html.
+H=dict(en=('Open a Clinic in Qatar: Check Your Space First','Answer up to 9 questions before you sign the lease or pay a deposit.'),
+ ar=('فتح عيادة في قطر: افحص المكان قبل التوقيع','أجب عن 9 أسئلة أو أقل قبل توقيع عقد الإيجار أو دفع التأمين.'))

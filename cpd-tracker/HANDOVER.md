@@ -1,4 +1,4 @@
-# Handover prompt: publish the CPD Points Tracker on meembusiness.com
+# Handover prompt: publish the CPD Points Calculator on meembusiness.com
 
 Copy everything below this line into the session that has the WordPress connection.
 
@@ -17,9 +17,9 @@ Use the attached files, or read them from the public GitHub repository:
 | | English | Arabic |
 |---|---|---|
 | File | embed-en.html | embed-ar.html |
-| URL | /cpd-points-tracker-qatar/ | /ar/cpd-points-tracker-qatar/ |
-| SEO title | CPD Points Tracker for Qatar: DHP Renewal Check | حاسبة نقاط CPD في قطر لتجديد رخصة DHP |
-| Meta description | Check how many CPD points you still need for your DHP license renewal in Qatar, by category, and when your renewal opens. | اعرف كم نقطة CPD تحتاج لتجديد رخصة DHP في قطر حسب الفئة، ومتى يبدأ موعد التجديد. |
+| URL | /cpd-points-calculator-qatar/ | /ar/cpd-points-calculator-qatar/ |
+| SEO title | CPD Points Calculator Qatar: 2026 DHP Requirements | حاسبة نقاط CPD في قطر: متطلبات DHP لعام 2026 |
+| Meta description | Doctors need 80 CPD points and nurses need 40 every 2 years in Qatar. Enter yours to see what is missing by category before your DHP renewal. | اعرف كم نقطة CPD تحتاج لتجديد رخصة DHP في قطر حسب الفئة، ومتى يبدأ موعد التجديد. |
 
 ## Steps
 1. Look at how `/dhp-license-eligibility-checker-qatar/` and its `/ar/` version are built (template, page settings, how the two languages are linked). Follow the same setup.
@@ -30,6 +30,13 @@ Use the attached files, or read them from the public GitHub repository:
 6. Fill in the SEO title and meta description. Set each page's canonical to itself.
 7. Read the saved page back and confirm the code was not altered. WordPress can remove `<script>` or turn `&&` into `&#038;&#038;`. If that happens, the button will do nothing. Fix how it is stored, not the code itself.
 8. If the script does not run after caching, exclude it from LiteSpeed JS combine, defer and delay for these two pages only.
+
+## SEO setup
+- The embed file already holds the tool at the top and the full article below it, with one H1 and all H2s. Do not add another heading, intro or banner above it, or the tool will drop below the fold.
+- The article must stay as normal HTML in the page source, so Google can read it. Confirm it appears in "View source".
+- Do not add FAQ schema or review stars. Let Rank Math add its normal page and breadcrumb schema.
+- If a draft from an earlier version of this prompt exists, update that draft and its URL. Do not create a second page.
+- After publishing, check both pages are in the sitemap and request indexing in Search Console.
 
 ## Checks on each draft, desktop and mobile
 - Choose Nurse, Private, an expiry date about 5 months from today, Category 1 = 12, Category 2 and 3 = 6. Expected: "You are behind on your points", 12 of 20 and 6 of 20, 14 to go in Category 2 and 3.
@@ -52,8 +59,9 @@ Source: DHP CPD Cycle Policy, version 6.0, revised September 2026: https://dhp.m
 
 ## After I approve publishing
 1. Publish both pages and clear the cache for them.
-2. Add one link to the tool from each of these pages, in English and Arabic: `/qchp-license-renewal-in-qatar/`, `/free-category-1-cpd-points-qatar/`, `/record-category-1-cpd-points-outside-qatar/`. Show me the exact sentence and position before saving.
-3. In Google Tag Manager, the tool sends two events: `cpd_result` (with `cpd_status`, `cpd_profession`, `cpd_sector`, `cpd_lang`) and `cpd_contact` (with `cpd_button`). Use `cpd_contact` as the lead event, but do not count `cpd_button` = `group` as a lead, because that is the free group link. Tell me if you cannot access Tag Manager.
+2. In `/free-category-1-cpd-points-qatar/`, the comparison table says Category 2 has "Limited acceptance" and that a certificate is often not issued. DHP requires half of the points from Category 2 or 3, with proof. Show me a correction in both languages before saving.
+3. Add one link to the tool, with link text such as "CPD points calculator", from each of these pages, in English and Arabic: `/qchp-license-renewal-in-qatar/`, `/free-category-1-cpd-points-qatar/`, `/record-category-1-cpd-points-outside-qatar/`. Show me the exact sentence and position before saving.
+4. In Google Tag Manager, the tool sends two events: `cpd_result` (with `cpd_status`, `cpd_profession`, `cpd_sector`, `cpd_lang`) and `cpd_contact` (with `cpd_button`). Use `cpd_contact` as the lead event, but do not count `cpd_button` = `group` as a lead, because that is the free group link. Tell me if you cannot access Tag Manager.
 
 ## Report back
 Give me both draft links, the result of each check, and anything you changed or could not do.

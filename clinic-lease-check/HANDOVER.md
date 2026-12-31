@@ -1,4 +1,4 @@
-# Handover prompt: publish the Clinic Lease Check on meembusiness.com
+# Handover prompt: publish the Open a Clinic page and space check on meembusiness.com
 
 Copy everything below this line into the session that has the WordPress connection.
 
@@ -17,9 +17,9 @@ Use the attached files, or read them from the public GitHub repository:
 | | English | Arabic |
 |---|---|---|
 | File | embed-en.html | embed-ar.html |
-| URL | /clinic-lease-check-qatar/ | /ar/clinic-lease-check-qatar/ |
-| SEO title | Clinic Lease Check Qatar: Can You Open a Clinic Here? | فحص إيجار العيادة في قطر: هل يمكنك فتح عيادة هنا؟ |
-| Meta description | Check a space before you sign a clinic or pharmacy lease in Qatar. See what could stop your MOPH license and what to ask the landlord. | افحص المكان قبل توقيع إيجار عيادة أو صيدلية في قطر. اعرف ما قد يوقف ترخيص وزارة الصحة العامة وما تطلبه من المالك. |
+| URL | /open-a-clinic-in-qatar/ | /ar/open-a-clinic-in-qatar/ |
+| SEO title | How to Open a Clinic in Qatar: License, Cost, Steps | كيف تفتح عيادة في قطر: الترخيص والتكلفة والخطوات |
+| Meta description | See the steps, documents and ownership rules to open a clinic in Qatar. Check your space in 9 questions before you sign the lease. | خطوات فتح عيادة في قطر والمستندات وشروط الملكية. افحص مكانك في 9 أسئلة قبل توقيع عقد الإيجار. |
 
 ## Steps
 1. Follow the setup of `/dhp-license-eligibility-checker-qatar/` and its `/ar/` version (template, page settings, language link).
@@ -29,6 +29,14 @@ Use the attached files, or read them from the public GitHub repository:
 5. Link the two pages as translations of each other. Set each canonical to itself. Fill in the SEO title and meta description.
 6. Read the saved page back and confirm the code was not altered. WordPress can remove `<script>` or turn `&&` into `&#038;&#038;`. If that happens, no question will appear. Fix how it is stored, not the code.
 7. If the script does not run after caching, exclude it from LiteSpeed JS combine, defer and delay for these two pages only.
+
+## SEO setup
+- The embed file already holds the tool at the top and the full article below it, with one H1 and all H2s. Do not add another heading, intro or banner above it, or the tool will drop below the fold.
+- The article must stay as normal HTML in the page source, so Google can read it. Confirm it appears in "View source".
+- Do not add FAQ schema or review stars. Let Rank Math add its normal page and breadcrumb schema.
+- If a draft from an earlier version of this prompt exists, update that draft and its URL. Do not create a second page.
+- After publishing, check both pages are in the sitemap and request indexing in Search Console.
+- `/clinic-premises-before-lease-qatar/` stays the page about renting a clinic. This page is about opening one. Keep their titles different.
 
 ## Checks on each draft, desktop and mobile
 - Pharmacy, Foreign owners only. Expected: "A pharmacy needs a Qatari partner" after two questions.
@@ -53,7 +61,7 @@ Use the attached files, or read them from the public GitHub repository:
 ## After I approve publishing
 1. Publish both pages and clear their cache.
 2. On `/clinic-premises-before-lease-qatar/` and its Arabic version, replace the small six-box "Clinic Lease Check" with a link to the new tool. Show me the change before saving.
-3. Add one link to the tool from `/how-to-open-a-pharmacy-in-qatar/`, `/buying-a-clinic-in-qatar/` and `/dental-clinic-setup-planner-qatar/`, in both languages where the page exists. Show me each sentence before saving.
+3. Add one link to the tool, with link text such as "open a clinic in Qatar", from `/how-to-open-a-pharmacy-in-qatar/`, `/buying-a-clinic-in-qatar/` and `/dental-clinic-setup-planner-qatar/`, in both languages where the page exists. Show me each sentence before saving.
 4. In Google Tag Manager, use `lease_contact` as the lead event. The tool also sends `lease_result` with `lease_status`, `lease_type`, `lease_owner`, `lease_stage`, `lease_stops`, `lease_fixes` and `lease_lang`.
 
 ## Report back
