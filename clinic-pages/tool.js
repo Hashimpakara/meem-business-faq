@@ -70,7 +70,7 @@
     var k=s[at], Q=T.q[k], pct=Math.round(at/s.length*100);
     out.hidden=true; form.hidden=false;
     form.innerHTML='<div class="small" style="margin:0">'+T.step+' '+(at+1)+'</div><div class="prog"><i style="width:'+Math.max(4,pct)+'%"></i></div>'+
-      '<h2 class="q" tabindex="-1">'+Q.t+'</h2>'+(Q.h?'<p class="hint">'+Q.h+'</p>':'')+
+      '<div class="q hd" role="heading" aria-level="2" tabindex="-1">'+Q.t+'</div>'+(Q.h?'<p class="hint">'+Q.h+'</p>':'')+
       '<div class="opts'+(Q.o.length>4?' many':'')+'">'+Q.o.map(function(o){return '<button type="button" data-v="'+o[0]+'" aria-pressed="'+(a[k]===o[0])+'">'+o[1]+'</button>'}).join('')+'</div>'+
       (at?'<button type="button" class="txt" data-back="1">'+T.back+'</button>':'');
     if(focus){form.querySelector('.q').focus({preventScroll:true}); if(form.getBoundingClientRect().top<0)form.scrollIntoView({block:'start'})}
@@ -81,7 +81,7 @@
     var bad=f.filter(function(x){return x[0]===3}).length, fix=f.filter(function(x){return x[0]===2}).length;
     var text=T.wa.hi+' '+T.wa[v]+'\n'+steps().map(function(k){return T.short[k]+': '+label(k)}).join('\n')+(own?'':'\n'+T.wa.area+' ');
     form.hidden=true;
-    out.innerHTML='<h2 class="st-'+V[0]+'">'+V[1]+'</h2><p>'+V[2]+'</p>'+
+    out.innerHTML='<div class="hd st-'+V[0]+'" role="heading" aria-level="2">'+V[1]+'</div><p>'+V[2]+'</p>'+
       (f.length?'<ul class="find">'+f.map(function(x){var F=T.f[x[1]];return '<li><b class="tag st-'+(x[0]===3?'bad':x[0]===2?'ask':'go')+'">'+T.tag[x[0]]+'</b><h3>'+F[0]+'</h3><p>'+F[1]+'</p></li>'}).join('')+'</ul>':'')+
       '<div class="end"><h3>'+T.end[v][0]+'</h3><p>'+T.end[v][1]+'</p><a class="cta" data-c="'+v+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(text)+'">'+T.end[v][2]+'</a></div>'+
       (own?'':'<div class="card"><h3>'+(a.stage==='signed'?T.msg.tSigned:T.msg.t)+'</h3><p>'+T.msg.p+'</p><textarea id="mclc-m" readonly aria-label="'+T.msg.t+'"></textarea><div class="bar"><button type="button" class="copy" data-copy="1">'+T.msg.copy+'</button><button type="button" class="txt" data-lang="1"></button><span role="status" id="mclc-s"></span></div><p class="small">'+T.msg.law+'</p></div>'+

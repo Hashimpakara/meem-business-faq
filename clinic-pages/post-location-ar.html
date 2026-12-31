@@ -1,18 +1,18 @@
+<!-- wp:html -->
 <style>
-#mclc{--ink:#241038;--brand:#632B9F;--tint:#FAF8FD;--line:#E3D8EE;--mute:#574A63;--go:#0B7A3B;--ask:#A33F00;--bad:#A31515;--act:#C74A05;font-family:"Tajawal","DM Sans","Segoe UI",Arial,sans-serif;color:var(--ink);font-size:17px;line-height:1.6;background:#fff}
+/* This page only: hide the large banner picture so the tool is on the first screen. */
+body.single-post .elementor-widget-theme-post-featured-image{display:none}
+#mclc{--ink:#241038;--brand:#632B9F;--tint:#FAF8FD;--line:#E3D8EE;--mute:#574A63;--go:#0B7A3B;--ask:#A33F00;--bad:#A31515;--act:#C74A05;font-family:"Tajawal","DM Sans","Segoe UI",Arial,sans-serif;color:var(--ink);font-size:17px;line-height:1.6;background:none;margin:0 0 30px}
 #mclc *{box-sizing:border-box;font-family:inherit}
 #mclc [hidden]{display:none!important}
-#mclc .in{max-width:820px;margin:0 auto;padding:0 20px}
-#mclc h1,#mclc h2,#mclc h3{font-weight:800;margin:0;color:var(--ink);text-wrap:balance;letter-spacing:0}
-#mclc h1{color:#fff;font-size:clamp(26px,3.6vw,40px);line-height:1.45;margin-bottom:8px}
-#mclc h2{font-size:clamp(23px,3vw,30px);line-height:1.35}
+#mclc .hd,#mclc h3{font-weight:800;margin:0;color:var(--ink);text-wrap:balance;letter-spacing:0}
+#mclc .hd{font-size:clamp(23px,3vw,30px);line-height:1.35}
 #mclc h3{font-size:19px;line-height:1.45}
 #mclc p{margin:0 0 10px}
 #mclc a{color:var(--brand)}
 #mclc :focus-visible{outline:3px solid #F6BB06;outline-offset:2px}
-#mclc .hero{background:radial-gradient(800px 520px at 74% 42%,rgba(99,43,159,.38),rgba(99,43,159,0)),#241038;text-align:center;padding:30px 0 88px}
-#mclc .hero p{color:#EFE7F8;font-size:18px;max-width:34em;margin:0 auto}
-#mclc .form{background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(44,18,72,.16);padding:26px 34px;margin-top:-62px;position:relative;min-height:330px;scroll-margin-top:90px}
+#mclc .lead{font-weight:700;font-size:19px;margin:0 0 12px}
+#mclc .form{background:#fff;border-radius:18px;box-shadow:0 8px 28px rgba(44,18,72,.10);padding:26px 34px;border:1px solid var(--line);position:relative;scroll-margin-top:90px}
 #mclc .prog{height:6px;border-radius:9px;background:#EDE5F5;overflow:hidden;margin:8px 0 24px}
 #mclc .prog i{display:block;height:100%;background:var(--brand);border-radius:9px}
 #mclc .q:focus,#mclc .res:focus{outline:none}
@@ -46,106 +46,13 @@
 #mclc a.cta{display:inline-block;background:var(--act);color:#fff;font-size:17px;line-height:1.3;font-weight:700;border-radius:999px;padding:16px 28px;text-align:center;text-decoration:none}
 #mclc a.cta:hover{background:#A33C03;color:#fff}
 #mclc .small{font-size:15px;color:var(--mute);margin-top:14px}
-#mclc .guide{padding:52px 0 56px}
-#mclc .guide h2{margin:34px 0 14px}
-#mclc .guide h2:first-child{margin-top:0}
-#mclc table{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:16px}
-#mclc th,#mclc td{text-align:start;padding:12px 10px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);vertical-align:top}
-#mclc details{border:1px solid var(--line);border-radius:12px;margin:0 0 10px}
-#mclc summary{cursor:pointer;padding:16px 20px;font-weight:700}
-#mclc details p{padding:0 20px 14px;margin:0}
-#mclc .guide p{max-width:44em}
-#mclc .guide ol,#mclc .guide ul{margin:0 0 16px;padding:0;padding-inline-start:24px}
-#mclc .guide ul{list-style:disc}#mclc .guide ol{list-style:decimal}
-#mclc .guide li{margin:0 0 9px}
-#mclc .guide b{font-weight:700}
-#mclc .guide .end{margin-top:36px}
-#mclc .scroll{overflow-x:auto}
 @media(min-width:700px){#mclc .opts.many{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){#mclc .form{padding:24px 18px}#mclc .end{padding:24px 20px}#mclc .find li,#mclc .card{padding:18px}#mclc a.cta{width:100%}}
 </style>
 <div id="mclc" lang="ar" dir="rtl">
-  <div class="hero"><div class="in"><h1>فتح عيادة في قطر: افحص المكان قبل التوقيع</h1><p>أجب عن 9 أسئلة أو أقل قبل توقيع عقد الإيجار أو دفع التأمين.</p></div></div>
-  <div class="in">
-    <div class="form" id="mclc-f"></div>
-    <section class="res" id="mclc-r" tabindex="-1" hidden></section>
-  </div>
-  <div class="guide"><div class="in">
-    <h2>كيف تفتح عيادة في قطر؟</h2>
-<p>لفتح عيادة في قطر تحتاج إلى شركة بنشاط صحي، ومكان معتمد، ومدير طبي، وعاملين مرخّصين، وترخيص منشأة صحية من وزارة الصحة العامة. تراجع الوزارة الملف في ثلاث مراحل، ولا يمكنك استقبال المرضى إلا بعد المرحلة الأخيرة.</p>
-<ol>
-<li><b>حدد خدماتك.</b> فهي تحدد نوع المنشأة والغرف والأجهزة والعاملين.</li>
-<li><b>احسم الملكية.</b> اعرف هل تحتاج إلى شريك قطري قبل أن تبحث عن مكان.</li>
-<li><b>افحص المكان.</b> اطلب موافقة البلدية وسند الملكية، وأضف شرط الخروج إلى عقد الإيجار.</li>
-<li><b>سجّل الشركة.</b> تطلب الوزارة الرخصة التجارية في المرحلة الأولى والسجل التجاري في المرحلة الأخيرة.</li>
-<li><b>قدّم طلب التسجيل لدى الوزارة.</b> أرفق أوراق العقار وقائمة الخدمات.</li>
-<li><b>احصل على اعتماد المخططات.</b> قدّمها بعد خطاب الموافقة المبدئية وقبل أي أعمال بناء.</li>
-<li><b>جهّز المكان ووظّف الفريق.</b> أنجز تراخيص العاملين واعتماد الأجهزة والأسعار أثناء التجهيز.</li>
-<li><b>اجتز التقييم النهائي.</b> بعد ذلك تصدر الوزارة ترخيص المنشأة.</li>
-</ol>
-
-<h2>هل يمكن للأجنبي امتلاك عيادة في قطر؟</h2>
-<p>نعم، إذا كانت العيادة تستقبل مرضى العيادات الخارجية فقط. أما المنشأة التي فيها أسرّة تنويم فتحتاج إلى شريك قطري بحصة لا تقل عن 51%.</p>
-<div class="scroll"><table><thead><tr><th scope="col">نوع المنشأة</th><th scope="col">الشريك القطري</th></tr></thead><tbody>
-<tr><td>عيادة تخصصية، مثل الجلدية أو العظام</td><td>غير مطلوب</td></tr>
-<tr><td>عيادة أسنان</td><td>غير مطلوب</td></tr>
-<tr><td>مركز طبي عام من دون أسرّة</td><td>غير مطلوب</td></tr>
-<tr><td>مركز علاج طبيعي أو مختبر أو مركز أشعة</td><td>غير مطلوب</td></tr>
-<tr><td>مستشفى بأسرّة تنويم</td><td>51% على الأقل</td></tr>
-<tr><td>صيدلية</td><td>مطلوب. ويجب أن يكون مقدّم الطلب قطرياً وألا يقل عمره عن 21 سنة.</td></tr>
-</tbody></table></div>
-<p>تأكد من النشاط التجاري المحدد قبل التسجيل، لأن النشاط المذكور في السجل التجاري هو الذي يحدد الشرط.</p>
-
-<h2>ما المستندات المطلوبة لترخيص عيادة؟</h2>
-<div class="scroll"><table><thead><tr><th scope="col">المرحلة</th><th scope="col">المستندات</th></tr></thead><tbody>
-<tr><th scope="row">1. التسجيل</th><td>بطاقة المالك القطرية، والرخصة التجارية، وقائمة الخدمات الطبية، وأوراق ملكية الأرض، وعقد الإيجار إن وُجد، وسند الملكية أو عقد البيع، وموافقة البلدية على المبنى</td></tr>
-<tr><th scope="row">2. التقييم المبدئي</th><td>شهادة حسن السيرة والسلوك ومخططات المنشأة</td></tr>
-<tr><th scope="row">3. التقييم النهائي</th><td>السجل التجاري والرخصة التجارية، وشهادة الدفاع المدني، وشهادة الأنظمة الأمنية، وعقد النفايات، وتراخيص العاملين، واعتماد الأجهزة والأسعار، وأوراق الإشعاع عند الحاجة</td></tr>
-</tbody></table></div>
-<p class="small">المصدر: <a href="https://www.sharek.gov.qa/en/articles/ministry-of-public-health/issuance-of-a-healthcare-facility-license/679b21c322938a05a01e557d" target="_blank" rel="noopener">خدمة ترخيص المنشآت الصحية</a>. ومنذ أبريل 2026 يمكن تقديم المخططات <a href="https://qna.org.qa/en/news/news-details?id=ministry-of-public-health-integrates-health-facility-licensing-with-ministry-of-municipality&amp;date=14/04/2026" target="_blank" rel="noopener">عبر نظام رخص البناء</a> (بالإنجليزية).</p>
-
-<h2>لماذا تفحص المكان قبل توقيع عقد الإيجار؟</h2>
-<p>تطلب الوزارة عقد الإيجار في المرحلة الأولى، أي قبل أن توافق على المكان. وإذا رفضته البلدية أو الوزارة أو الدفاع المدني لاحقاً، فسيبقى الإيجار عليك ما لم يسمح لك العقد بإنهائه. إذا كان الإيجار 25,000 ريال شهرياً، فإن انتظار ستة أشهر يكلفك 150,000 ريال.</p>
-<p>أما الصيدلية فتختلف. تطلب مرحلتها الأولى نموذج التسجيل وبطاقة المالك فقط، لذلك يمكنك الحصول على الموافقة المبدئية قبل الالتزام بالمحل.</p>
-<p>للقائمة الكاملة عند زيارة المكان، اقرأ <a href="https://meembusiness.com/ar/clinic-premises-before-lease-qatar/">ما الذي تفحصه قبل استئجار عيادة</a>.</p>
-
-<h2>كم يستغرق ترخيص العيادة في قطر؟</h2>
-<p>تذكر الوزارة نحو 39 يوماً لترخيص المنشأة الصحية. ويشمل ذلك عمل الوزارة على الملف المكتمل فقط. أما معظم الوقت فيذهب إلى التجهيز والأجهزة والعاملين، لذلك خطط بالأشهر لا بالأسابيع. والمدة المذكورة لترخيص الصيدلية نحو 6 أيام.</p>
-
-<h2>كم تكلفة فتح عيادة في قطر؟</h2>
-<p>لا يوجد سعر واحد. تعتمد رسوم الترخيص على نوع المنشأة، وعادةً ما يكون التجهيز والأجهزة أكبر تكلفة.</p>
-<div class="scroll"><table><thead><tr><th scope="col">التكلفة</th><th scope="col">ما تتوقعه</th></tr></thead><tbody>
-<tr><td>ترخيص المنشأة الصحية</td><td>بحسب نوع المنشأة</td></tr>
-<tr><td>ترخيص الصيدلية</td><td>2,000 ريال</td></tr>
-<tr><td>رخصة DHP للطبيب لمدة سنتين</td><td>من 1,000 إلى 1,200 ريال</td></tr>
-<tr><td>رخصة DHP للتمريض والصيدلة والمهن الصحية المساندة لمدة سنتين</td><td>600 ريال</td></tr>
-<tr><td>الإيجار والتأمين والتجهيز</td><td>اطلب عروض أسعار على المخطط المعتمد</td></tr>
-<tr><td>الأجهزة الطبية</td><td>بحسب خدماتك. راجع <a href="https://meembusiness.com/ar/medical-equipment-approval-qatar/">اعتماد الأجهزة الطبية</a> قبل الطلب.</td></tr>
-</tbody></table></div>
-
-<h2>من يمكنه أن يكون المدير الطبي؟</h2>
-<p>الشرط المنشور لتعيين مدير طبي جديد هو ترخيص أخصائي وشهادة في الطب. وقد لا يُقبل الطبيب العام. وإذا كنت تنوي تعيين طبيب أسنان أو أخصائي علاج طبيعي، فاسأل الوزارة عمّن تقبله لنوع منشأتك. اقرأ المزيد عن <a href="https://meembusiness.com/ar/change-medical-director-healthcare-facility-qatar/">شروط المدير الطبي</a>.</p>
-
-<h2>ما الذي يؤخر ترخيص العيادة؟</h2>
-<ul>
-<li>توقيع عقد الإيجار قبل التحقق من الاستخدام المعتمد للمبنى.</li>
-<li>اختلاف الاسم في سند الملكية عن اسم المؤجر في العقد.</li>
-<li>بدء التجهيز قبل اعتماد المخططات.</li>
-<li>عدم جاهزية المدير الطبي أو تراخيص العاملين للمرحلة الأخيرة.</li>
-<li>طلب الأجهزة من دون الشهادات التي تطلبها الوزارة.</li>
-</ul>
-
-<h2>أسئلة عن فتح عيادة في قطر</h2>
-<details><summary>هل يمكنني فتح عيادة في فيلا في قطر؟</summary><p>ربما. يجب أن تسمح البلدية بالاستخدام الصحي لتلك الفيلا، وأن يجتاز المخطط متطلبات وزارة الصحة العامة والدفاع المدني.</p></details>
-<details><summary>هل يمكنني امتلاك عيادة إذا لم أكن طبيباً؟</summary><p>لا تشترط القواعد المنشورة أن يكون المالك طبيباً. لكن يجب أن يكون للعيادة مدير طبي مؤهل وعاملون مرخّصون.</p></details>
-<details><summary>هل ينتقل إليّ ترخيص العيادة السابقة؟</summary><p>لا. تحتاج إلى موافقة خاصة بك حتى لو كانت الغرف جاهزة. اقرأ <a href="https://meembusiness.com/ar/buying-a-clinic-in-qatar/">ما الذي يتغير عند شراء عيادة</a>.</p></details>
-<details><summary>هل يمكنني بدء التجهيز أثناء الانتظار؟</summary><p>في ذلك مخاطرة. تُراجع المخططات بعد خطاب الموافقة المبدئية، وستتحمل أنت تكلفة أي تعديل.</p></details>
-<details><summary>هل يمكنني استقبال المرضى بعد الموافقة المبدئية؟</summary><p>لا. انتظر التقييم النهائي وصدور ترخيص المنشأة.</p></details>
-<details><summary>ما الفرق بين المركز الطبي والمستشفى؟</summary><p>من ناحية الملكية، الفرق هو الأسرّة. المركز الطبي من دون أسرّة تنويم لا يحتاج إلى شريك قطري، أما المستشفى بأسرّة تنويم فيحتاج إليه.</p></details>
-<p>إذا كنت تريد فتح صيدلية، فاقرأ <a href="https://meembusiness.com/ar/how-to-open-a-pharmacy-in-qatar/">كيف تفتح صيدلية في قطر</a>.</p>
-
-<div class="end"><h3>افتح عيادتك مع فريق واحد</h3><p>نفحص المكان ونسجّل الشركة ونجهّز مراحل الوزارة ونرخّص العاملين. أرسل لنا خدماتك والمنطقة لنبدأ.</p><a class="cta" target="_blank" rel="noopener" href="https://wa.me/97472121944?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D9%8A%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D9%81%D8%AA%D8%AD%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D9%81%D9%8A%20%D9%82%D8%B7%D8%B1.">ابدأ خطة عيادتك</a></div>
-  </div></div>
+  <p class="lead">هل يمكن افتتاح عيادتك هنا؟ أجب عن 9 أسئلة أو أقل قبل التوقيع.</p>
+  <div class="form" id="mclc-f"></div>
+  <section class="res" id="mclc-r" tabindex="-1" hidden></section>
 </div>
 <script>
 (function(){
@@ -220,7 +127,7 @@
     var k=s[at], Q=T.q[k], pct=Math.round(at/s.length*100);
     out.hidden=true; form.hidden=false;
     form.innerHTML='<div class="small" style="margin:0">'+T.step+' '+(at+1)+'</div><div class="prog"><i style="width:'+Math.max(4,pct)+'%"></i></div>'+
-      '<h2 class="q" tabindex="-1">'+Q.t+'</h2>'+(Q.h?'<p class="hint">'+Q.h+'</p>':'')+
+      '<div class="q hd" role="heading" aria-level="2" tabindex="-1">'+Q.t+'</div>'+(Q.h?'<p class="hint">'+Q.h+'</p>':'')+
       '<div class="opts'+(Q.o.length>4?' many':'')+'">'+Q.o.map(function(o){return '<button type="button" data-v="'+o[0]+'" aria-pressed="'+(a[k]===o[0])+'">'+o[1]+'</button>'}).join('')+'</div>'+
       (at?'<button type="button" class="txt" data-back="1">'+T.back+'</button>':'');
     if(focus){form.querySelector('.q').focus({preventScroll:true}); if(form.getBoundingClientRect().top<0)form.scrollIntoView({block:'start'})}
@@ -231,7 +138,7 @@
     var bad=f.filter(function(x){return x[0]===3}).length, fix=f.filter(function(x){return x[0]===2}).length;
     var text=T.wa.hi+' '+T.wa[v]+'\n'+steps().map(function(k){return T.short[k]+': '+label(k)}).join('\n')+(own?'':'\n'+T.wa.area+' ');
     form.hidden=true;
-    out.innerHTML='<h2 class="st-'+V[0]+'">'+V[1]+'</h2><p>'+V[2]+'</p>'+
+    out.innerHTML='<div class="hd st-'+V[0]+'" role="heading" aria-level="2">'+V[1]+'</div><p>'+V[2]+'</p>'+
       (f.length?'<ul class="find">'+f.map(function(x){var F=T.f[x[1]];return '<li><b class="tag st-'+(x[0]===3?'bad':x[0]===2?'ask':'go')+'">'+T.tag[x[0]]+'</b><h3>'+F[0]+'</h3><p>'+F[1]+'</p></li>'}).join('')+'</ul>':'')+
       '<div class="end"><h3>'+T.end[v][0]+'</h3><p>'+T.end[v][1]+'</p><a class="cta" data-c="'+v+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(text)+'">'+T.end[v][2]+'</a></div>'+
       (own?'':'<div class="card"><h3>'+(a.stage==='signed'?T.msg.tSigned:T.msg.t)+'</h3><p>'+T.msg.p+'</p><textarea id="mclc-m" readonly aria-label="'+T.msg.t+'"></textarea><div class="bar"><button type="button" class="copy" data-copy="1">'+T.msg.copy+'</button><button type="button" class="txt" data-lang="1"></button><span role="status" id="mclc-s"></span></div><p class="small">'+T.msg.law+'</p></div>'+
@@ -268,3 +175,207 @@
   draw(false);
 })();
 </script>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>قبل توقيع عقد إيجار لعيادة في قطر، تأكد أن البلدية تسمح بالاستخدام الصحي، وأن المالك يستطيع تسليمك مستندات العقار، وأن المخطط يمكن أن توافق عليه وزارة الصحة العامة. فإذا لم يتحقق أحدها، فقد تدفع إيجار مكان لا يمكنك افتتاحه.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>والعقار المناسب لمكتب أو محل قد يُرفض كعيادة.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">ما الذي تتأكد منه قبل اختيار موقع العيادة في قطر؟</h2>
+<!-- /wp:heading -->
+
+<!-- wp:table {"hasFixedLayout":false} -->
+<figure class="wp-block-table"><table><thead><tr><th>البند</th><th>لماذا يهم</th><th>من يؤكده</th></tr></thead><tbody><tr><td>الاستخدام المعتمد للمبنى</td><td>تطلب الوزارة موافقة البلدية في المرحلة الأولى</td><td>البلدية</td></tr><tr><td>سند الملكية وملكية الأرض</td><td>تطلب الوزارة نسخاً منها، ويجب أن يطابق اسم المالك عقد الإيجار</td><td>المالك</td></tr><tr><td>المخطط</td><td>تراجعه الوزارة قبل التجهيز</td><td>مصمم منشآت صحية</td></tr><tr><td>المخارج والإنذار وأنظمة الحريق</td><td>تحتاج إلى شهادة الدفاع المدني لإكمال الترخيص</td><td>الدفاع المدني أو مقاول أنظمة السلامة</td></tr><tr><td>كاميرات المراقبة</td><td>تحتاج إلى موافقة وزارة الداخلية</td><td>شركة أنظمة أمنية معتمدة</td></tr><tr><td>المداخل والمواقف</td><td>يجب أن يصل إليها مستخدمو الكراسي المتحركة</td><td>زيارتك للمكان</td></tr><tr><td>غرفة الأشعة</td><td>تحتاج إلى حماية ومستندات إضافية</td><td>مختص في السلامة الإشعاعية</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">لماذا يُعد توقيع العقد أولاً مخاطرة؟</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>إذا كنت مستأجراً، فإن الوزارة تطلب عقد الإيجار في المرحلة الأولى، أي قبل أن توافق على المكان. لذلك قد تلتزم بالإيجار قبل أن تعرف هل ستُقبل العيادة.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>إذا كان الإيجار 25,000 ريال شهرياً، فإن انتظار ستة أشهر يكلفك 150,000 ريال. والحل الأكثر أماناً هو شرط يسمح لك بإنهاء العقد واسترداد التأمين إذا رُفض المكان.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">أيهما أفضل للعيادة: فيلا أم وحدة في مبنى تجاري؟</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>تكون الوحدة التجارية أبسط غالباً إذا كانت في المبنى عيادات أخرى. أما الفيلا فتمنحك غرفاً أكثر ومدخلاً مستقلاً، لكن تأكد جيداً من السماح بالاستخدام الصحي فيها.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table {"hasFixedLayout":false} -->
+<figure class="wp-block-table"><table><thead><tr><th></th><th>فيلا</th><th>وحدة في مبنى تجاري</th></tr></thead><tbody><tr><td>المساحة</td><td>غرف أكثر ومدخل مستقل</td><td>مساحة أقل ومرافق مشتركة أحياناً</td></tr><tr><td>المواقف</td><td>أسهل غالباً</td><td>حسب المبنى</td></tr><tr><td>الموافقة</td><td>تأكد جيداً من السماح بالاستخدام الصحي</td><td>أبسط غالباً إذا كانت فيه عيادات أخرى</td></tr><tr><td>التعديلات</td><td>حرية أكبر</td><td>تخضع لقواعد المبنى</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">كيف يغيّر نوع العيادة الموقع الذي تحتاج إليه؟</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>خدماتك تحدد الغرف والأجهزة والعاملين الذين تتوقعهم الوزارة. فعيادة الأسنان ومركز جراحة اليوم الواحد ومركز العلاج الطبيعي تحتاج إلى تصاميم مختلفة تماماً.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>اكتب قائمة خدماتك قبل زيارة أي عقار، ثم اطلب معايير هذا النوع من العيادات وقارنها بالمخطط. ولا توجد مساحة دنيا واحدة لكل العيادات.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">ما الذي تنظر إليه عند زيارة المكان؟</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>هل يستطيع مستخدم الكرسي المتحرك الوصول من السيارة إلى الاستقبال؟</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>هل توجد مواقف للمرضى في الساعات التي تنوي العمل فيها؟</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>أين نقاط الماء والصرف؟ تحتاج إليها كراسي الأسنان وغرف العلاج.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>هل تكفي الكهرباء لأجهزتك؟</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>هل يوجد مخرجان عند حدوث حريق؟</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>هل تظهر لافتتك من الشارع؟</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>ما العيادات القريبة التي تقدم الخدمات نفسها؟</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">ما الأسئلة التي تطرحها على المالك؟</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>هل يمكنك تسليمي سند الملكية ومستندات الأرض هذا الأسبوع؟</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>ما الاستخدام الذي وافقت عليه البلدية لهذه الوحدة؟</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>هل كانت هنا عيادة من قبل؟ وإن كانت، فلماذا أُغلقت؟</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>هل يمكنني تعديل الجدران والسباكة والكهرباء؟</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>هل ستوقّع النماذج التي تطلبها الوزارات؟</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>كم شهراً مجانياً أثناء التجهيز؟</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>إذا تهرّب المالك من السؤالين الأولين، فابحث عن مكان آخر أو اطلب منا فحص المستندات أولاً.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">ماذا يجب أن يتضمن عقد إيجار العيادة؟</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>حق الإلغاء واسترداد التأمين إذا رفضت الوزارة أو البلدية أو الدفاع المدني المكان</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>فترة مجانية تناسب مدة الموافقات والتجهيز</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>إذن مكتوب بالتعديلات اللازمة للعيادة</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>التزام المالك بتقديم المستندات في وقتها</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>مدة تكفي لاسترداد تكلفة التجهيز</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">كيف تقارن بين موقعين للعيادة؟</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>قارن تكلفة السنة الأولى وليس الإيجار الشهري فقط. في هذا المثال، الوحدة ذات الإيجار الأعلى أقل تكلفة في السنة الأولى بسبب الأشهر المجانية.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table {"hasFixedLayout":false} -->
+<figure class="wp-block-table"><table><thead><tr><th>مثال</th><th>الوحدة أ</th><th>الوحدة ب</th></tr></thead><tbody><tr><td>الإيجار الشهري</td><td>22,000 ريال</td><td>26,000 ريال</td></tr><tr><td>الأشهر المجانية</td><td>0</td><td>4</td></tr><tr><td>إيجار السنة الأولى</td><td>264,000 ريال</td><td>208,000 ريال</td></tr><tr><td>الموافقة على الاستخدام الصحي</td><td>غير مؤكدة</td><td>نعم، كتابةً</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>ابتداءً من السنة الثانية، تزيد تكلفة الوحدة ب بمقدار 48,000 ريال سنوياً، لذلك قارن مدة العقد كاملة أيضاً. وإذا لم يتأكد السماح بالاستخدام الصحي، فلا توقّع مهما كان السعر.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">نفحص المكان قبل أن توقّع</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>أرسل إلينا الموقع والمخطط والخدمات التي تريد تقديمها. نخبرك بما قد يوقف الموافقة، وما الذي يحتاج إلى تغيير، وماذا تطلب من المالك. <a href="https://wa.me/97472121944?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D9%8A%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D9%81%D8%AD%D8%B5%20%D9%85%D9%83%D8%A7%D9%86%20%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D9%82%D8%A8%D9%84%20%D8%A7%D9%84%D8%AA%D9%88%D9%82%D9%8A%D8%B9.">اطلب فحص مكانك عبر واتساب</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>لمعرفة خطوات الشركة والمستندات والتكلفة ومراحل الوزارة، اقرأ <a href="https://meembusiness.com/ar/how-to-open-a-clinic-in-qatar/">كيف تفتح عيادة في قطر</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">أسئلة عن موقع العيادة</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">هل يمكن فتح عيادة في فيلا في قطر؟</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>ربما. يجب أن تسمح البلدية بالاستخدام الصحي لهذه الفيلا، وأن يجتاز المخطط متطلبات وزارة الصحة العامة والدفاع المدني. تأكد قبل التوقيع.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">هل أحتاج إلى عقد إيجار قبل التقديم؟</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>إذا كنت مستأجراً، فالعقد جزء من المرحلة الأولى. أضف شرطاً يسمح لك بالخروج إذا رُفضت الموافقة.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">ما المساحة المطلوبة للعيادة؟</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>تعتمد على نوع العيادة وعدد الغرف. حدد خدماتك أولاً ثم اختبرها على المخطط.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">هل يمكنني استخدام مكان كان عيادة من قبل؟</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>نعم، وقد يوفر ذلك وقت التجهيز. لكن الترخيص القديم لا ينتقل إليك، وتحتاج إلى موافقتك الخاصة. اقرأ <a href="https://meembusiness.com/ar/buying-a-clinic-in-qatar/">ما الذي يتغير عند شراء عيادة</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">هل يمكنني بدء التجهيز قبل اعتماد المخططات؟</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>في ذلك مخاطرة. إذا طلبت الوزارة تعديلات، فستدفع تكلفة إعادة العمل.</p>
+<!-- /wp:paragraph -->

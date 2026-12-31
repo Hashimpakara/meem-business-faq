@@ -128,6 +128,7 @@ M=dict(en=dict(signed='Hello, I need your help with the property I rented for a 
  ar=dict(signed='السلام عليكم، أحتاج إلى مساعدتكم بخصوص العقار الذي استأجرته لافتتاح {t}. أحتاج إلى هذه النقاط لملف الترخيص:',open='السلام عليكم، أنا مهتم بعقاركم لافتتاح {t}. قبل أن نكمل، أرجو مساعدتي في النقاط التالية:',types=dict(clinic='عيادة تخصصية',center='مركز طبي عام',hosp='مستشفى',dental='عيادة أسنان',physio='مركز علاج طبيعي',lab='مختبر أو مركز أشعة',pharm='صيدلية'),
   use='أرجو إرسال نسخة من موافقة البلدية التي تسمح باستخدام هذا المبنى للرعاية الصحية.',deed='أرجو إرسال سند الملكية وأوراق ملكية الأرض.',old='هل كانت هنا عيادة من قبل؟ وإن كانت، فلماذا أُغلقت؟',door='هل للوحدة باب مستقل على الشارع، من دون اتصال بمنزل أو محل آخر؟',
   change='أرجو تأكيد التعديلات المسموح بها في الجدران والسباكة والكهرباء كتابةً.',exit='أرجو إضافة هذا الشرط إلى العقد: «إذا رفضت وزارة الصحة العامة أو البلدية أو الدفاع المدني استخدام العقار بصفته {t}، يحق للمستأجر إنهاء العقد من دون غرامة، ويعيد المؤجر التأمين وأي إيجار مدفوع عن المدة غير المستخدمة».',close='شكراً لكم.'))
-# Page heading and intro. The article below the tool is in content-en.html and content-ar.html.
-H=dict(en=('Open a Clinic in Qatar: Check Your Space First','Answer up to 9 questions before you sign the lease or pay a deposit.'),
- ar=('فتح عيادة في قطر: افحص المكان قبل التوقيع','أجب عن 9 أسئلة أو أقل قبل توقيع عقد الإيجار أو دفع التأمين.'))
+# Post titles (WordPress prints them as the only H1) and the line above the tool.
+TITLES=dict(location=dict(en='Choosing a Clinic Location in Qatar: What to Check Before You Sign',ar='اختيار موقع عيادة في قطر: ما تتأكد منه قبل التوقيع'),
+ opening=dict(en='How to Open a Clinic in Qatar: Steps, License, Ownership and Cost',ar='كيف تفتح عيادة في قطر: الخطوات والترخيص والملكية والتكلفة'))
+LEAD=dict(en='Can your clinic open here? Answer up to 9 questions before you sign.',ar='هل يمكن افتتاح عيادتك هنا؟ أجب عن 9 أسئلة أو أقل قبل التوقيع.')

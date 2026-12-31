@@ -1,18 +1,18 @@
+<!-- wp:html -->
 <style>
-#mclc{--ink:#241038;--brand:#632B9F;--tint:#FAF8FD;--line:#E3D8EE;--mute:#574A63;--go:#0B7A3B;--ask:#A33F00;--bad:#A31515;--act:#C74A05;font-family:"DM Sans","Segoe UI",Arial,sans-serif;color:var(--ink);font-size:17px;line-height:1.6;background:#fff}
+/* This page only: hide the large banner picture so the tool is on the first screen. */
+body.single-post .elementor-widget-theme-post-featured-image{display:none}
+#mclc{--ink:#241038;--brand:#632B9F;--tint:#FAF8FD;--line:#E3D8EE;--mute:#574A63;--go:#0B7A3B;--ask:#A33F00;--bad:#A31515;--act:#C74A05;font-family:"DM Sans","Segoe UI",Arial,sans-serif;color:var(--ink);font-size:17px;line-height:1.6;background:none;margin:0 0 30px}
 #mclc *{box-sizing:border-box;font-family:inherit}
 #mclc [hidden]{display:none!important}
-#mclc .in{max-width:820px;margin:0 auto;padding:0 20px}
-#mclc h1,#mclc h2,#mclc h3{font-weight:800;margin:0;color:var(--ink);text-wrap:balance;letter-spacing:0}
-#mclc h1{color:#fff;font-size:clamp(26px,3.6vw,40px);line-height:1.15;margin-bottom:8px}
-#mclc h2{font-size:clamp(23px,3vw,30px);line-height:1.35}
+#mclc .hd,#mclc h3{font-weight:800;margin:0;color:var(--ink);text-wrap:balance;letter-spacing:0}
+#mclc .hd{font-size:clamp(23px,3vw,30px);line-height:1.35}
 #mclc h3{font-size:19px;line-height:1.45}
 #mclc p{margin:0 0 10px}
 #mclc a{color:var(--brand)}
 #mclc :focus-visible{outline:3px solid #F6BB06;outline-offset:2px}
-#mclc .hero{background:radial-gradient(800px 520px at 74% 42%,rgba(99,43,159,.38),rgba(99,43,159,0)),#241038;text-align:center;padding:30px 0 88px}
-#mclc .hero p{color:#EFE7F8;font-size:18px;max-width:34em;margin:0 auto}
-#mclc .form{background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(44,18,72,.16);padding:26px 34px;margin-top:-62px;position:relative;min-height:330px;scroll-margin-top:90px}
+#mclc .lead{font-weight:700;font-size:19px;margin:0 0 12px}
+#mclc .form{background:#fff;border-radius:18px;box-shadow:0 8px 28px rgba(44,18,72,.10);padding:26px 34px;border:1px solid var(--line);position:relative;scroll-margin-top:90px}
 #mclc .prog{height:6px;border-radius:9px;background:#EDE5F5;overflow:hidden;margin:8px 0 24px}
 #mclc .prog i{display:block;height:100%;background:var(--brand);border-radius:9px}
 #mclc .q:focus,#mclc .res:focus{outline:none}
@@ -46,106 +46,13 @@
 #mclc a.cta{display:inline-block;background:var(--act);color:#fff;font-size:17px;line-height:1.3;font-weight:700;border-radius:999px;padding:16px 28px;text-align:center;text-decoration:none}
 #mclc a.cta:hover{background:#A33C03;color:#fff}
 #mclc .small{font-size:15px;color:var(--mute);margin-top:14px}
-#mclc .guide{padding:52px 0 56px}
-#mclc .guide h2{margin:34px 0 14px}
-#mclc .guide h2:first-child{margin-top:0}
-#mclc table{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:16px}
-#mclc th,#mclc td{text-align:start;padding:12px 10px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);vertical-align:top}
-#mclc details{border:1px solid var(--line);border-radius:12px;margin:0 0 10px}
-#mclc summary{cursor:pointer;padding:16px 20px;font-weight:700}
-#mclc details p{padding:0 20px 14px;margin:0}
-#mclc .guide p{max-width:44em}
-#mclc .guide ol,#mclc .guide ul{margin:0 0 16px;padding:0;padding-inline-start:24px}
-#mclc .guide ul{list-style:disc}#mclc .guide ol{list-style:decimal}
-#mclc .guide li{margin:0 0 9px}
-#mclc .guide b{font-weight:700}
-#mclc .guide .end{margin-top:36px}
-#mclc .scroll{overflow-x:auto}
 @media(min-width:700px){#mclc .opts.many{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){#mclc .form{padding:24px 18px}#mclc .end{padding:24px 20px}#mclc .find li,#mclc .card{padding:18px}#mclc a.cta{width:100%}}
 </style>
 <div id="mclc" lang="en" dir="ltr">
-  <div class="hero"><div class="in"><h1>Open a Clinic in Qatar: Check Your Space First</h1><p>Answer up to 9 questions before you sign the lease or pay a deposit.</p></div></div>
-  <div class="in">
-    <div class="form" id="mclc-f"></div>
-    <section class="res" id="mclc-r" tabindex="-1" hidden></section>
-  </div>
-  <div class="guide"><div class="in">
-    <h2>How to Open a Clinic in Qatar</h2>
-<p>To open a clinic in Qatar, you need a company with a healthcare activity, an approved space, a medical director, licensed staff and a facility license from the Ministry of Public Health (MOPH). MOPH reviews the file in three stages. You can see patients only after the last one.</p>
-<ol>
-<li><b>List your services.</b> They decide your facility type, rooms, equipment and staff.</li>
-<li><b>Settle the ownership.</b> Check whether you need a Qatari partner before you look for a space.</li>
-<li><b>Check the space.</b> Ask for the municipality approval and the title deed, and get an exit clause in the lease.</li>
-<li><b>Register the company.</b> MOPH asks for the commercial license in the first stage and the Commercial Registration in the last.</li>
-<li><b>Apply for MOPH registration.</b> Submit the property papers and your list of services.</li>
-<li><b>Get the drawings approved.</b> Submit the floor plans after the first approval letter, and before any building work.</li>
-<li><b>Fit out, equip and hire.</b> License your staff and get your equipment and prices approved while the work goes on.</li>
-<li><b>Pass the final evaluation.</b> MOPH then issues the facility license.</li>
-</ol>
-
-<h2>Can a Foreigner Own a Clinic in Qatar?</h2>
-<p>Yes, if the clinic treats outpatients only. A facility with inpatient beds needs a Qatari partner with at least 51%.</p>
-<div class="scroll"><table><thead><tr><th scope="col">What you open</th><th scope="col">Qatari partner</th></tr></thead><tbody>
-<tr><td>Specialist clinic, such as dermatology or orthopedics</td><td>Not needed</td></tr>
-<tr><td>Dental clinic</td><td>Not needed</td></tr>
-<tr><td>General medical center without beds</td><td>Not needed</td></tr>
-<tr><td>Physiotherapy center, laboratory or imaging center</td><td>Not needed</td></tr>
-<tr><td>Hospital with inpatient beds</td><td>At least 51%</td></tr>
-<tr><td>Pharmacy</td><td>Needed. The applicant must be a Qatari national aged 21 or over.</td></tr>
-</tbody></table></div>
-<p>Have your exact business activity confirmed before you register, because the activity on your Commercial Registration decides the rule.</p>
-
-<h2>What Documents Does MOPH Need for a Clinic License?</h2>
-<div class="scroll"><table><thead><tr><th scope="col">Stage</th><th scope="col">Documents</th></tr></thead><tbody>
-<tr><th scope="row">1. Registration</th><td>Owner’s Qatar ID, commercial license, list of medical services, land ownership papers, lease if you rent, title deed or sales contract, municipality approval for the building</td></tr>
-<tr><th scope="row">2. Initial evaluation</th><td>Good conduct certificate and the facility’s floor plans</td></tr>
-<tr><th scope="row">3. Final evaluation</th><td>Commercial Registration and license, Civil Defence certificate, security systems certificate, waste contract, staff licenses, equipment approval, price approval, and radiation papers if they apply</td></tr>
-</tbody></table></div>
-<p class="small">Source: <a href="https://www.sharek.gov.qa/en/articles/ministry-of-public-health/issuance-of-a-healthcare-facility-license/679b21c322938a05a01e557d" target="_blank" rel="noopener">MOPH healthcare facility license service</a>. Since April 2026, drawings can be submitted <a href="https://qna.org.qa/en/news/news-details?id=ministry-of-public-health-integrates-health-facility-licensing-with-ministry-of-municipality&amp;date=14/04/2026" target="_blank" rel="noopener">through the Building Permit System</a>.</p>
-
-<h2>Why Check the Space Before You Sign the Lease?</h2>
-<p>MOPH asks for your lease in the first stage, before it approves the place. If the municipality, MOPH or Civil Defence refuses it later, you may still owe the rent unless the lease lets you leave. At QAR 25,000 a month, six months of waiting costs QAR 150,000.</p>
-<p>A pharmacy works differently. Its first stage needs only the application form and the owner’s ID, so you can get the first approval before you commit to a shop.</p>
-<p>For the full list of points to check on a visit, read <a href="https://meembusiness.com/clinic-premises-before-lease-qatar/">what to check before renting a clinic</a>.</p>
-
-<h2>How Long Does a Clinic License Take in Qatar?</h2>
-<p>MOPH lists about 39 days for the facility license. That covers the ministry’s own work on a complete file. Most of your time goes on the fit-out, equipment and staff, so plan in months, not weeks. A pharmacy license is listed at about 6 days.</p>
-
-<h2>How Much Does It Cost to Open a Clinic in Qatar?</h2>
-<p>There is no single price. The MOPH facility license fee depends on the type of facility, and the fit-out and equipment are usually larger costs.</p>
-<div class="scroll"><table><thead><tr><th scope="col">Cost</th><th scope="col">What to expect</th></tr></thead><tbody>
-<tr><td>MOPH facility license</td><td>Depends on the facility type</td></tr>
-<tr><td>Pharmacy license</td><td>QAR 2,000</td></tr>
-<tr><td>DHP license for a doctor, 2 years</td><td>QAR 1,000 to 1,200</td></tr>
-<tr><td>DHP license for a nurse, pharmacist or allied health professional, 2 years</td><td>QAR 600</td></tr>
-<tr><td>Rent, deposit and fit-out</td><td>Get quotes on your approved plan</td></tr>
-<tr><td>Medical equipment</td><td>Depends on your services. Check <a href="https://meembusiness.com/medical-equipment-approval-qatar/">the MOPH equipment approval</a> before you order.</td></tr>
-</tbody></table></div>
-
-<h2>Who Can Be the Medical Director?</h2>
-<p>MOPH’s published condition for a new medical director is a specialist license and a degree in medicine. A general practitioner may not be accepted. If you plan to appoint a dentist or physiotherapist, ask MOPH what it accepts for your type of facility. Read more about <a href="https://meembusiness.com/change-medical-director-healthcare-facility-qatar/">medical director requirements</a>.</p>
-
-<h2>What Delays a Clinic License?</h2>
-<ul>
-<li>The lease was signed before anyone checked the building’s approved use.</li>
-<li>The name on the title deed does not match the landlord on the lease.</li>
-<li>The fit-out started before the drawings were approved.</li>
-<li>The medical director or staff licenses are not ready for the final stage.</li>
-<li>Equipment was ordered without the certificates MOPH asks for.</li>
-</ul>
-
-<h2>Questions About Opening a Clinic in Qatar</h2>
-<details><summary>Can I open a clinic in a villa in Qatar?</summary><p>Possibly. The municipality must allow healthcare use for that villa, and the plan has to pass MOPH and Civil Defence.</p></details>
-<details><summary>Can I own a clinic if I am not a doctor?</summary><p>The published conditions do not ask the owner to be a doctor. The clinic must have a qualified medical director and licensed staff.</p></details>
-<details><summary>Does the last clinic’s license pass to me?</summary><p>No. You need your own approval, even if the rooms are ready. Read <a href="https://meembusiness.com/buying-a-clinic-in-qatar/">what changes when you buy a clinic</a>.</p></details>
-<details><summary>Can I start the fit-out while I wait?</summary><p>It is a risk. Drawings are reviewed after MOPH’s first approval letter, and any changes would be at your cost.</p></details>
-<details><summary>Can I see patients after the first approval?</summary><p>No. Wait for the final evaluation and the facility license.</p></details>
-<details><summary>What is the difference between a medical center and a hospital?</summary><p>For ownership, the question is beds. A medical center without inpatient beds does not need a Qatari partner. A hospital with inpatient beds does.</p></details>
-<p>Opening a dental clinic? Use the <a href="https://meembusiness.com/dental-clinic-setup-planner-qatar/">dental clinic setup planner</a>. For a pharmacy, read <a href="https://meembusiness.com/how-to-open-a-pharmacy-in-qatar/">how to open a pharmacy</a>.</p>
-
-<div class="end"><h3>Open Your Clinic With One Team</h3><p>We check the space, register the company, prepare the MOPH stages and license your staff. Send us your services and area to start.</p><a class="cta" target="_blank" rel="noopener" href="https://wa.me/97472121944?text=Hi%20Meem%2C%20I%20want%20to%20open%20a%20clinic%20in%20Qatar.%0AType%3A%20%0AArea%3A%20">Start Your Clinic Plan</a></div>
-  </div></div>
+  <p class="lead">Can your clinic open here? Answer up to 9 questions before you sign.</p>
+  <div class="form" id="mclc-f"></div>
+  <section class="res" id="mclc-r" tabindex="-1" hidden></section>
 </div>
 <script>
 (function(){
@@ -220,7 +127,7 @@
     var k=s[at], Q=T.q[k], pct=Math.round(at/s.length*100);
     out.hidden=true; form.hidden=false;
     form.innerHTML='<div class="small" style="margin:0">'+T.step+' '+(at+1)+'</div><div class="prog"><i style="width:'+Math.max(4,pct)+'%"></i></div>'+
-      '<h2 class="q" tabindex="-1">'+Q.t+'</h2>'+(Q.h?'<p class="hint">'+Q.h+'</p>':'')+
+      '<div class="q hd" role="heading" aria-level="2" tabindex="-1">'+Q.t+'</div>'+(Q.h?'<p class="hint">'+Q.h+'</p>':'')+
       '<div class="opts'+(Q.o.length>4?' many':'')+'">'+Q.o.map(function(o){return '<button type="button" data-v="'+o[0]+'" aria-pressed="'+(a[k]===o[0])+'">'+o[1]+'</button>'}).join('')+'</div>'+
       (at?'<button type="button" class="txt" data-back="1">'+T.back+'</button>':'');
     if(focus){form.querySelector('.q').focus({preventScroll:true}); if(form.getBoundingClientRect().top<0)form.scrollIntoView({block:'start'})}
@@ -231,7 +138,7 @@
     var bad=f.filter(function(x){return x[0]===3}).length, fix=f.filter(function(x){return x[0]===2}).length;
     var text=T.wa.hi+' '+T.wa[v]+'\n'+steps().map(function(k){return T.short[k]+': '+label(k)}).join('\n')+(own?'':'\n'+T.wa.area+' ');
     form.hidden=true;
-    out.innerHTML='<h2 class="st-'+V[0]+'">'+V[1]+'</h2><p>'+V[2]+'</p>'+
+    out.innerHTML='<div class="hd st-'+V[0]+'" role="heading" aria-level="2">'+V[1]+'</div><p>'+V[2]+'</p>'+
       (f.length?'<ul class="find">'+f.map(function(x){var F=T.f[x[1]];return '<li><b class="tag st-'+(x[0]===3?'bad':x[0]===2?'ask':'go')+'">'+T.tag[x[0]]+'</b><h3>'+F[0]+'</h3><p>'+F[1]+'</p></li>'}).join('')+'</ul>':'')+
       '<div class="end"><h3>'+T.end[v][0]+'</h3><p>'+T.end[v][1]+'</p><a class="cta" data-c="'+v+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(text)+'">'+T.end[v][2]+'</a></div>'+
       (own?'':'<div class="card"><h3>'+(a.stage==='signed'?T.msg.tSigned:T.msg.t)+'</h3><p>'+T.msg.p+'</p><textarea id="mclc-m" readonly aria-label="'+T.msg.t+'"></textarea><div class="bar"><button type="button" class="copy" data-copy="1">'+T.msg.copy+'</button><button type="button" class="txt" data-lang="1"></button><span role="status" id="mclc-s"></span></div><p class="small">'+T.msg.law+'</p></div>'+
@@ -268,3 +175,207 @@
   draw(false);
 })();
 </script>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>Before you sign a lease for a clinic in Qatar, make sure the municipality allows healthcare use, the landlord can give you the property papers, and the floor plan can pass the Ministry of Public Health (MOPH). If one of these fails, you could pay rent for a place you can’t open.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>A property that works as an office or a shop may still be refused as a clinic.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What Should You Check Before Choosing a Clinic Location in Qatar?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:table {"hasFixedLayout":false} -->
+<figure class="wp-block-table"><table><thead><tr><th>Check</th><th>Why it matters</th><th>Who can confirm it</th></tr></thead><tbody><tr><td>Approved use of the building</td><td>MOPH asks for the municipality’s approval in the first stage</td><td>Municipality</td></tr><tr><td>Title deed and land ownership</td><td>MOPH asks for copies, and the owner’s name should match the lease</td><td>Landlord</td></tr><tr><td>Floor plan</td><td>MOPH reviews the drawings before the fit-out</td><td>Healthcare designer</td></tr><tr><td>Exits, alarms and fire systems</td><td>You need a Civil Defence certificate to finish</td><td>Civil Defence or a fire safety contractor</td></tr><tr><td>Security cameras</td><td>The Ministry of Interior has to approve the system</td><td>Approved security company</td></tr><tr><td>Access and parking</td><td>Patients in wheelchairs must be able to reach the clinic</td><td>Your own visit</td></tr><tr><td>Room for X-ray equipment</td><td>The room needs protection and extra papers</td><td>Radiation safety specialist</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Why Is It Risky to Sign the Lease First?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>If you rent, MOPH asks for the lease in the first stage, before it approves the place. So you may have to commit to the rent without knowing whether the clinic will be accepted.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>At QAR 25,000 a month, six months of waiting costs QAR 150,000. The safest answer is a clause that lets you leave and get your deposit back if the place is refused.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Is a Villa or a Commercial Unit Better for a Clinic?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A commercial unit is often simpler if other clinics already work in the building. A villa gives you more rooms and your own entrance, but check carefully that healthcare use is allowed there.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table {"hasFixedLayout":false} -->
+<figure class="wp-block-table"><table><thead><tr><th></th><th>Villa</th><th>Unit in a commercial building</th></tr></thead><tbody><tr><td>Space</td><td>More rooms and your own entrance</td><td>Less space, sometimes shared areas</td></tr><tr><td>Parking</td><td>Often easier</td><td>Depends on the building</td></tr><tr><td>Approval</td><td>Check carefully that healthcare use is allowed</td><td>Often simpler if other clinics are there</td></tr><tr><td>Changes</td><td>More freedom</td><td>The building’s rules apply</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">How Does Your Clinic Type Change the Location You Need?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Your services decide the rooms, equipment and staff MOPH expects. A dental clinic, a day surgery center and a physiotherapy center need very different layouts.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Write your list of services before you visit any property. Then ask for the standards for that type of clinic and compare them with the floor plan. There is no single minimum size for every clinic.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What Should You Look at When You Visit?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Can a patient in a wheelchair get from the car to the reception?</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Is there parking for patients at the hours you plan to open?</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Where are the water and drainage points? Dental chairs and treatment rooms need them.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Is there enough power for your equipment?</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Are there two ways out in a fire?</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Can people see your sign from the road?</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Which clinics nearby offer the same services?</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What Should You Ask the Landlord?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Can you give me the title deed and ownership papers this week?</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>What use has the municipality approved for this unit?</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Was there a clinic here before? If so, why did it close?</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Can I change walls, plumbing and electricity?</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Will you sign the forms the ministries ask for?</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>How many months are free of rent during the fit-out?</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>If the landlord avoids the first two questions, look at another place or ask us to check the papers first.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What Should a Clinic Lease Include?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>A way to cancel and get your deposit back if MOPH, the municipality or Civil Defence refuses the space</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>A rent-free period that matches the approval and fit-out time</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Written permission for the changes a clinic needs</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>The landlord’s duty to provide documents on time</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>A lease long enough to earn back the fit-out</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">How Do You Compare Two Clinic Locations?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Compare the first-year cost, not only the monthly rent. In this example, the unit with the higher rent costs less in the first year because of the rent-free months.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table {"hasFixedLayout":false} -->
+<figure class="wp-block-table"><table><thead><tr><th>Example</th><th>Unit A</th><th>Unit B</th></tr></thead><tbody><tr><td>Monthly rent</td><td>QAR 22,000</td><td>QAR 26,000</td></tr><tr><td>Rent-free months</td><td>0</td><td>4</td></tr><tr><td>First-year rent</td><td>QAR 264,000</td><td>QAR 208,000</td></tr><tr><td>Healthcare use approved</td><td>Not confirmed</td><td>Yes, in writing</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>From the second year, Unit B costs QAR 48,000 a year more, so compare the full lease too. If healthcare use is not confirmed, don’t sign for either price.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Let Us Check the Space Before You Sign</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Send us the location, the floor plan and the services you want to offer. We tell you what could stop the approval, what must change and what to ask the landlord. <a href="https://wa.me/97472121944?text=Hi%20Meem%2C%20I%20want%20a%20clinic%20space%20checked%20before%20I%20sign.%0AType%3A%20%0AArea%3A%20">Get Your Space Checked on WhatsApp</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>For the company, documents, costs and MOPH stages, read <a href="https://meembusiness.com/how-to-open-a-clinic-in-qatar/">how to open a clinic in Qatar</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Clinic Location Questions</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Can I open a clinic in a villa in Qatar?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Possibly. The municipality must allow healthcare use for that villa, and the plan has to pass MOPH and Civil Defence. Check before you sign.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Do I need a lease before I apply to MOPH?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>If you rent the property, the lease is part of the first stage. Add a clause that lets you leave if the approval is refused.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">What size should a clinic be?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>It depends on the type of clinic and the number of rooms. Fix your services first, then test them on the floor plan.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Can I use a place that was already a clinic?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Yes, and it can save time on the fit-out. The old license does not pass to you, so you still need your own approval. Read <a href="https://meembusiness.com/buying-a-clinic-in-qatar/">what changes when you buy a clinic</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Can I start the fit-out before MOPH approves the drawings?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>It is a risk. If MOPH asks for changes, you pay to redo the work.</p>
+<!-- /wp:paragraph -->
