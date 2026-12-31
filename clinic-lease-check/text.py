@@ -14,7 +14,7 @@ S['en']=dict(step='Question',back='Back',edit='Change Your Answers',again='Check
   pharmacist=dict(t='Do you have a pharmacist with a valid DHP license to run it?',o=[['yes','Yes'],['no','Not yet']])),
  short=dict(type='Type',owner='Owners',stage='Lease',space='Space now',use='Municipality approval',deed='Title deed',door='Own street door',exit='Exit if refused',plan='Floor plan checked',director='Medical director',pharmacist='Licensed pharmacist'),
  tag={3:'Stop',2:'Fix first',1:'Good to know'},
- v=dict(owner=['bad','You can’t own this pharmacy','The space is not the problem. The license is only for Qatari owners, so don’t sign a lease for it.'],
+ v=dict(owner=['bad','A pharmacy needs a Qatari partner','Foreign owners can’t open a pharmacy on their own. Settle the partnership before you sign any lease.'],
   hosp=['bad','A hospital needs a Qatari partner','Foreign owners can’t open a facility with inpatient beds on their own. Settle the ownership before you sign any lease.'],
   stop=['bad','Don’t sign this lease yet','Your answers show a problem that could leave you paying rent on a place you can’t open.'],
   fix=['ask','Fix these before you sign','Nothing here rules the space out, but you would be signing with open questions.'],
@@ -22,7 +22,8 @@ S['en']=dict(step='Question',back='Back',edit='Change Your Answers',again='Check
   look=['ask','Check these before you choose a space','Use the message below for every landlord, so you can drop a bad space early.'],
   clear=['go','Your answers show no problem','That is a good sign, not an approval. Have the papers and the floor plan checked against each other before you commit.']),
  f=dict(
-  pharmOwner=['A pharmacy needs a Qatari owner','The official pharmacy license service says the applicant must be a Qatari national aged 21 or over. Don’t put it in someone else’s name to get around this. Hiding the real owner is against the law.'],
+  pharmOwner=['A pharmacy needs a Qatari partner','The official pharmacy license service says the applicant must be a Qatari national aged 21 or over. Bring in a real partner before you look at shops. Putting the business in someone’s name to hide the real owner is against the law.'],
+  pharmMixed=['Your Qatari partner must make the application','The official pharmacy license service says the applicant must be a Qatari national aged 21 or over. Agree each partner’s share and have it confirmed before you sign the lease.'],
   doorNo=['The shop needs its own street door','A pharmacy can’t open into a home or another shop. Look for a different unit, or ask us whether this one can be changed.'],
   doorAsk=['Check the shop’s entrance','Visit the unit and confirm it has its own door to the street and no opening into a home or another shop.'],
   pharmFirst=['Get the first approval before you sign','The first step asks for the application form and the owner’s ID. The lease is only asked for at the second step, so apply first and commit after.'],
@@ -36,8 +37,8 @@ S['en']=dict(step='Question',back='Back',edit='Change Your Answers',again='Check
   exitSigned=['Your lease has no way out','Ask the landlord for a signed addition to the lease that lets you leave if the space is refused. It is easier to agree now than after a refusal.'],
   exitAsk=['Get an exit clause in writing','You can sign and still be refused. The lease should let you leave and get your deposit back if the space is not approved.'],
   owner=['You don’t need a Qatari partner for outpatient care','This applies while you have no inpatient beds. Adding beds later changes the rule. Have your exact business activity checked before you register. MOPH also asks for a copy of the owner’s Qatar ID at the first step, so plan for this if you live abroad.'],
-  hospForeign=['Inpatient beds need a Qatari partner','You have two choices: bring in a Qatari partner, or open an outpatient clinic or medical center without beds, which foreigners can own.'],
-  hospMixed=['Confirm the Qatari partner’s share','A facility with inpatient beds needs a Qatari partner. Confirm the share each partner can hold before you sign the lease or the partnership agreement.'],
+  hospForeign=['Inpatient beds need a Qatari partner','You have two choices: bring in a Qatari partner with at least 51%, or open an outpatient clinic or medical center without beds, which foreigners can own.'],
+  hospMixed=['Your Qatari partner needs at least 51%','This applies to any facility with inpatient beds. Check that the shares in your partnership agreement match before you sign the lease.'],
   gp=['A general practitioner may not be accepted','MOPH’s published condition for a new medical director is a specialist license and a degree in medicine. Find a specialist, or get MOPH’s answer in writing.'],
   other=['Check the medical director with MOPH','The published condition is a specialist license and a degree in medicine. Ask MOPH what it accepts for your type of clinic before you name this person.'],
   none=['Start looking for your medical director','You need a doctor with a specialist license and a degree in medicine. If you hire from abroad, licensing can take months while you pay rent.'],
@@ -47,7 +48,7 @@ S['en']=dict(step='Question',back='Back',edit='Change Your Answers',again='Check
   xray=['X-ray needs its own papers','If you plan to use radiation equipment, MOPH asks for a radiation license. The room also needs protection, so include it in the floor plan.'],
   drawings=['Wait for the drawings approval before you build','Since April 2026, clinic drawings can be submitted through the Ministry of Municipality’s Building Permit System, once you have MOPH’s first approval letter. Don’t start the fit-out before that.']),
  end=dict(
-  owner=['Look at What You Can Own','Tell us your budget and background. We will tell you which healthcare businesses are worth checking for you.','Ask About Your Options'],
+  owner=['Choose the Right Ownership First','Tell us whether you already have a Qatari partner. We will explain the pharmacy route and what you can own without a partner.','Ask About Your Options'],
   hosp=['Choose the Right Ownership First','Tell us what you want to treat and whether you really need beds. We will explain the two routes.','Ask About Your Options'],
   stop=['Get Your Space Checked Before You Sign','Send us the location, the floor plan and the landlord’s papers. We will tell you whether to fix it or walk away.','Get Your Space Checked'],
   fix=['Get Your Space Checked Before You Sign','Send us the location, the floor plan and the landlord’s papers. We will check them together and tell you what is missing.','Get Your Space Checked'],
@@ -57,7 +58,7 @@ S['en']=dict(step='Question',back='Back',edit='Change Your Answers',again='Check
  msg=dict(t='Send This to Your Landlord',tSigned='Send This to Your Landlord Today',p='It asks only for what is still missing in your answers.',copy='Copy the Message',ar='Show it in Arabic',en='Show it in English',done='Copied',fail='Select the text and copy it',law='The exit clause is a starting point. Have a lawyer check the final lease.'),
  rent=dict(t='What Waiting Could Cost You',p='MOPH’s own work takes about 39 days for a complete file. Fit-out, equipment and staff licenses usually add months.',l='Monthly rent in QAR',r='3 months of rent is QAR {a}. 6 months is QAR {b}. That is before your first patient.'),
  note='This check uses your answers and published rules. It is not an approval. MOPH, the municipality and Civil Defence make the final decision.',
- wa=dict(hi='Hi Meem, I used the clinic lease check.',owner='I want to know which healthcare business I can own.',hosp='I want to open a hospital and need advice on ownership.',stop='It says I should not sign yet.',fix='I have points to fix before I sign.',signed='I have already signed and need help.',look='I am looking for a space.',clear='I want my papers checked.',area='Area or location:'))
+ wa=dict(hi='Hi Meem, I used the clinic lease check.',owner='I want to open a pharmacy and need advice on ownership.',hosp='I want to open a hospital and need advice on ownership.',stop='It says I should not sign yet.',fix='I have points to fix before I sign.',signed='I have already signed and need help.',look='I am looking for a space.',clear='I want my papers checked.',area='Area or location:'))
 S['ar']=dict(step='السؤال',back='رجوع',edit='عدّل إجاباتك',again='افحص مكاناً آخر',
  q=dict(
   type=dict(t='ماذا تريد أن تفتح؟',o=[['clinic','عيادة تخصصية، مثل الجلدية أو العظام'],['dental','عيادة أسنان'],['center','مركز طبي عام بأكثر من تخصص، من دون أسرّة تنويم'],['physio','مركز علاج طبيعي'],['lab','مختبر أو مركز أشعة'],['hosp','مستشفى بأسرّة تنويم'],['pharm','صيدلية مفتوحة للجمهور']]),
@@ -73,7 +74,7 @@ S['ar']=dict(step='السؤال',back='رجوع',edit='عدّل إجاباتك',
   pharmacist=dict(t='هل لديك صيدلي بترخيص DHP ساري لإدارة الصيدلية؟',o=[['yes','نعم'],['no','ليس بعد']])),
  short=dict(type='النوع',owner='الملاك',stage='الإيجار',space='وضع المكان',use='موافقة البلدية',deed='سند الملكية',door='باب مستقل على الشارع',exit='الخروج عند الرفض',plan='مراجعة المخطط',director='المدير الطبي',pharmacist='صيدلي مرخّص'),
  tag={3:'توقف',2:'عالج هذا أولاً',1:'معلومة مهمة'},
- v=dict(owner=['bad','لا يمكنك امتلاك هذه الصيدلية','المشكلة ليست في المكان. هذا الترخيص للمالك القطري فقط، فلا توقّع عقد إيجار من أجله.'],
+ v=dict(owner=['bad','الصيدلية تحتاج إلى شريك قطري','لا يمكن للملاك الأجانب وحدهم فتح صيدلية. احسم الشراكة قبل توقيع أي عقد إيجار.'],
   hosp=['bad','المستشفى يحتاج إلى شريك قطري','لا يمكن للملاك الأجانب وحدهم فتح منشأة بأسرّة تنويم. احسم الملكية قبل توقيع أي عقد إيجار.'],
   stop=['bad','لا توقّع هذا العقد الآن','تُظهر إجاباتك مشكلة قد تجعلك تدفع إيجار مكان لا تستطيع افتتاحه.'],
   fix=['ask','عالج هذه النقاط قبل التوقيع','لا يوجد ما يستبعد المكان، لكنك ستوقّع وهناك أسئلة بلا إجابة.'],
@@ -81,7 +82,8 @@ S['ar']=dict(step='السؤال',back='رجوع',edit='عدّل إجاباتك',
   look=['ask','تحقق من هذه النقاط قبل اختيار المكان','أرسل الرسالة أدناه إلى كل مالك لتستبعد المكان غير المناسب مبكراً.'],
   clear=['go','لا تُظهر إجاباتك أي مشكلة','هذه علامة جيدة وليست موافقة. اطلب مراجعة الأوراق مع المخطط قبل أن تلتزم.']),
  f=dict(
-  pharmOwner=['الصيدلية تحتاج إلى مالك قطري','تشترط خدمة ترخيص الصيدليات الرسمية أن يكون مقدّم الطلب قطرياً وألا يقل عمره عن 21 سنة. لا تسجّلها باسم شخص آخر لتجاوز هذا الشرط، فإخفاء المالك الحقيقي مخالف للقانون.'],
+  pharmOwner=['الصيدلية تحتاج إلى شريك قطري','تشترط خدمة ترخيص الصيدليات الرسمية أن يكون مقدّم الطلب قطرياً وألا يقل عمره عن 21 سنة. أدخل شريكاً حقيقياً قبل أن تبحث عن محل. وتسجيل النشاط باسم شخص آخر لإخفاء المالك الحقيقي مخالف للقانون.'],
+  pharmMixed=['يجب أن يقدّم الشريك القطري الطلب','تشترط خدمة ترخيص الصيدليات الرسمية أن يكون مقدّم الطلب قطرياً وألا يقل عمره عن 21 سنة. اتفقوا على حصة كل شريك وتأكدوا منها قبل توقيع عقد الإيجار.'],
   doorNo=['يحتاج المحل إلى باب مستقل على الشارع','لا يجوز أن تُفتح الصيدلية على منزل أو محل آخر. ابحث عن وحدة أخرى، أو اسألنا هل يمكن تعديل هذه الوحدة.'],
   doorAsk=['تأكد من مدخل المحل','زر الوحدة وتأكد من أن لها باباً مستقلاً على الشارع ولا تتصل بمنزل أو محل آخر.'],
   pharmFirst=['احصل على الموافقة المبدئية قبل التوقيع','تطلب المرحلة الأولى نموذج التسجيل وبطاقة المالك. أما عقد الإيجار فيُطلب في المرحلة الثانية، لذلك قدّم الطلب أولاً ثم التزم بالمكان.'],
@@ -95,8 +97,8 @@ S['ar']=dict(step='السؤال',back='رجوع',edit='عدّل إجاباتك',
   exitSigned=['لا يوجد مخرج في عقدك','اطلب من المالك ملحقاً موقّعاً يسمح لك بإنهاء العقد إذا رُفض المكان. الاتفاق على ذلك الآن أسهل من الاتفاق عليه بعد الرفض.'],
   exitAsk=['اطلب شرط الخروج كتابةً','قد توقّع العقد ثم يُرفض المكان. يجب أن يسمح لك العقد بإنهائه واسترداد التأمين إذا لم تتم الموافقة.'],
   owner=['لا تحتاج إلى شريك قطري للعيادات الخارجية','ينطبق ذلك ما دامت المنشأة من دون أسرّة تنويم، وإضافة الأسرّة لاحقاً تغيّر الشرط. تحقق من النشاط التجاري المحدد قبل التسجيل. وتطلب وزارة الصحة العامة نسخة من بطاقة المالك القطرية في المرحلة الأولى، فخطط لذلك إذا كنت تقيم خارج قطر.'],
-  hospForeign=['أسرّة التنويم تتطلب شريكاً قطرياً','أمامك خياران: إدخال شريك قطري، أو فتح عيادة أو مركز طبي من دون أسرّة، ويمكن للأجانب امتلاكه.'],
-  hospMixed=['تأكد من حصة الشريك القطري','تحتاج المنشأة التي فيها أسرّة تنويم إلى شريك قطري. تأكد من الحصة المسموح بها لكل شريك قبل توقيع عقد الإيجار أو عقد الشراكة.'],
+  hospForeign=['أسرّة التنويم تتطلب شريكاً قطرياً','أمامك خياران: إدخال شريك قطري بحصة لا تقل عن 51%، أو فتح عيادة أو مركز طبي من دون أسرّة، ويمكن للأجانب امتلاكه.'],
+  hospMixed=['يجب ألا تقل حصة الشريك القطري عن 51%','ينطبق ذلك على أي منشأة فيها أسرّة تنويم. تأكد من أن الحصص في عقد الشراكة تطابق ذلك قبل توقيع عقد الإيجار.'],
   gp=['قد لا يُقبل الطبيب العام','الشرط المنشور لتعيين مدير طبي جديد هو ترخيص أخصائي وشهادة في الطب. ابحث عن أخصائي، أو احصل على رد الوزارة كتابةً.'],
   other=['تحقق من المدير الطبي مع الوزارة','الشرط المنشور هو ترخيص أخصائي وشهادة في الطب. اسأل الوزارة عمّن تقبله لنوع منشأتك قبل أن تحدد هذا الشخص.'],
   none=['ابدأ البحث عن المدير الطبي','تحتاج إلى طبيب لديه ترخيص أخصائي وشهادة في الطب. وإذا وظفته من الخارج، فقد يستغرق الترخيص أشهراً وأنت تدفع الإيجار.'],
@@ -106,7 +108,7 @@ S['ar']=dict(step='السؤال',back='رجوع',edit='عدّل إجاباتك',
   xray=['الأشعة لها أوراق خاصة','إذا كنت ستستخدم أجهزة إشعاعية، فستطلب الوزارة ترخيصاً إشعاعياً. وتحتاج الغرفة إلى حماية، فأدرجها في المخطط.'],
   drawings=['انتظر اعتماد المخططات قبل التجهيز','منذ أبريل 2026 يمكن تقديم مخططات المنشآت الصحية عبر نظام رخص البناء في وزارة البلدية، بعد صدور خطاب الموافقة المبدئية من وزارة الصحة العامة. لا تبدأ التجهيز قبل ذلك.']),
  end=dict(
-  owner=['اعرف ما يمكنك امتلاكه','أخبرنا بميزانيتك وخلفيتك، وسنخبرك بالأنشطة الصحية التي تستحق أن تدرسها.','اسأل عن خياراتك'],
+  owner=['اختر شكل الملكية المناسب أولاً','أخبرنا هل لديك شريك قطري، وسنشرح لك مسار الصيدلية وما يمكنك امتلاكه من دون شريك.','اسأل عن خياراتك'],
   hosp=['اختر شكل الملكية المناسب أولاً','أخبرنا بالخدمات التي تريد تقديمها وهل تحتاج فعلاً إلى أسرّة، وسنشرح لك المسارين.','اسأل عن خياراتك'],
   stop=['اطلب فحص المكان قبل التوقيع','أرسل لنا الموقع والمخطط وأوراق المالك، وسنخبرك هل تعالج المشكلة أم تبحث عن مكان آخر.','اطلب فحص مكانك'],
   fix=['اطلب فحص المكان قبل التوقيع','أرسل لنا الموقع والمخطط وأوراق المالك، وسنراجعها معاً ونخبرك بما ينقصك.','اطلب فحص مكانك'],
@@ -116,7 +118,7 @@ S['ar']=dict(step='السؤال',back='رجوع',edit='عدّل إجاباتك',
  msg=dict(t='أرسل هذه الرسالة إلى المالك',tSigned='أرسل هذه الرسالة إلى المالك اليوم',p='تطلب الرسالة ما ينقصك فقط بحسب إجاباتك.',copy='انسخ الرسالة',ar='اعرضها بالعربية',en='اعرضها بالإنجليزية',done='تم النسخ',fail='حدد النص وانسخه',law='شرط الخروج نقطة بداية. اطلب من محامٍ مراجعة العقد النهائي.'),
  rent=dict(t='كم قد يكلفك الانتظار؟',p='يستغرق عمل الوزارة نفسه نحو 39 يوماً للملف المكتمل. ويضيف التجهيز والأجهزة وتراخيص العاملين عادةً عدة أشهر.',l='الإيجار الشهري بالريال القطري',r='إيجار 3 أشهر هو {a} ريال، وإيجار 6 أشهر هو {b} ريال، قبل أن تستقبل أول مريض.'),
  note='يعتمد هذا الفحص على إجاباتك وعلى القواعد المنشورة، وليس موافقة. القرار النهائي لدى وزارة الصحة العامة والبلدية والدفاع المدني.',
- wa=dict(hi='مرحباً ميم، استخدمت فحص إيجار العيادة.',owner='أريد أن أعرف النشاط الصحي الذي يمكنني امتلاكه.',hosp='أريد فتح مستشفى وأحتاج إلى استشارة بشأن الملكية.',stop='تقول النتيجة ألا أوقّع الآن.',fix='لدي نقاط يجب معالجتها قبل التوقيع.',signed='وقّعت العقد وأحتاج إلى مساعدة.',look='أبحث عن مكان.',clear='أريد مراجعة أوراقي.',area='المنطقة أو الموقع:'))
+ wa=dict(hi='مرحباً ميم، استخدمت فحص إيجار العيادة.',owner='أريد فتح صيدلية وأحتاج إلى استشارة بشأن الملكية.',hosp='أريد فتح مستشفى وأحتاج إلى استشارة بشأن الملكية.',stop='تقول النتيجة ألا أوقّع الآن.',fix='لدي نقاط يجب معالجتها قبل التوقيع.',signed='وقّعت العقد وأحتاج إلى مساعدة.',look='أبحث عن مكان.',clear='أريد مراجعة أوراقي.',area='المنطقة أو الموقع:'))
 for l in S:  # pharmacies have a different official time, so keep the clinic figure out of their text
     S[l]['rent']['pp']={'en':'MOPH’s own work takes about 6 days for a pharmacy file. Fit-out, stock and the pharmacist’s license usually add months.','ar':'يستغرق عمل الوزارة نفسه نحو 6 أيام لملف الصيدلية. ويضيف التجهيز والمخزون وترخيص الصيدلي عادةً عدة أشهر.'}[l]
     S[l]['rent']['rp']={'en':'3 months of rent is QAR {a}. 6 months is QAR {b}. That is before your first sale.','ar':'إيجار 3 أشهر هو {a} ريال، وإيجار 6 أشهر هو {b} ريال، قبل أول عملية بيع.'}[l]
@@ -137,7 +139,7 @@ H=dict(en=('Can You Open a Clinic Here?','Check the space before you sign the le
     </tbody></table>
     <p class="small">Sources: <a href="{FAC}" target="_blank" rel="noopener">clinic license service</a>, <a href="{PH}" target="_blank" rel="noopener">pharmacy license service</a> and <a href="{QNA}" target="_blank" rel="noopener">the April 2026 change to clinic drawings</a>.</p>
     <h2>Common Questions</h2>
-    <details><summary>Do I need a Qatari partner to open a clinic?</summary><p>Not for outpatient care, such as a dermatology, dental or orthopedic clinic, or a general medical center without beds. A hospital with inpatient beds needs a Qatari partner, and a pharmacy needs Qatari owners.</p></details>
+    <details><summary>Do I need a Qatari partner to open a clinic?</summary><p>Not for outpatient care, such as a dermatology, dental or orthopedic clinic, or a general medical center without beds. A hospital with inpatient beds needs a Qatari partner with at least 51%. A pharmacy also needs a Qatari partner.</p></details>
     <details><summary>Can I open a clinic in a villa in Qatar?</summary><p>Possibly. The municipality must allow healthcare use for that villa, and the plan has to pass MOPH and Civil Defence.</p></details>
     <details><summary>Does the last clinic’s license pass to me?</summary><p>No. You need your own approval, even if the rooms are ready. Read <a href="https://meembusiness.com/buying-a-clinic-in-qatar/">what changes when you buy a clinic</a>.</p></details>
     <details><summary>Can I start the fit-out while I wait?</summary><p>It is a risk. Clinic drawings are reviewed after MOPH’s first approval letter, and changes would be at your cost.</p></details>'''),
@@ -149,7 +151,7 @@ H=dict(en=('Can You Open a Clinic Here?','Check the space before you sign the le
     </tbody></table>
     <p class="small">المصادر: <a href="{FAC}" target="_blank" rel="noopener">خدمة ترخيص المنشآت الصحية</a>، و<a href="{PH}" target="_blank" rel="noopener">خدمة ترخيص الصيدليات</a>، و<a href="{QNA}" target="_blank" rel="noopener">تغيير تقديم المخططات في أبريل 2026</a> (بالإنجليزية).</p>
     <h2>أسئلة شائعة</h2>
-    <details><summary>هل أحتاج إلى شريك قطري لفتح عيادة؟</summary><p>لا تحتاج إليه في العيادات الخارجية، مثل عيادات الجلدية والأسنان والعظام، أو المركز الطبي العام من دون أسرّة. أما المستشفى بأسرّة تنويم فيحتاج إلى شريك قطري، وتحتاج الصيدلية إلى ملاك قطريين.</p></details>
+    <details><summary>هل أحتاج إلى شريك قطري لفتح عيادة؟</summary><p>لا تحتاج إليه في العيادات الخارجية، مثل عيادات الجلدية والأسنان والعظام، أو المركز الطبي العام من دون أسرّة. أما المستشفى بأسرّة تنويم فيحتاج إلى شريك قطري بحصة لا تقل عن 51%، وتحتاج الصيدلية أيضاً إلى شريك قطري.</p></details>
     <details><summary>هل يمكنني فتح عيادة في فيلا في قطر؟</summary><p>ربما. يجب أن تسمح البلدية بالاستخدام الصحي لتلك الفيلا، وأن يجتاز المخطط متطلبات وزارة الصحة العامة والدفاع المدني.</p></details>
     <details><summary>هل ينتقل إليّ ترخيص العيادة السابقة؟</summary><p>لا. تحتاج إلى موافقة خاصة بك حتى لو كانت الغرف جاهزة. اقرأ <a href="https://meembusiness.com/ar/buying-a-clinic-in-qatar/">ما الذي يتغير عند شراء عيادة</a>.</p></details>
     <details><summary>هل يمكنني بدء التجهيز أثناء الانتظار؟</summary><p>في ذلك مخاطرة. تُراجع المخططات بعد خطاب الموافقة المبدئية من الوزارة، وستتحمل أنت تكلفة أي تعديل.</p></details>'''))

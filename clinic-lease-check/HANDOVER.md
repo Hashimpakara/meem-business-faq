@@ -31,7 +31,7 @@ Use the attached files, or read them from the public GitHub repository:
 7. If the script does not run after caching, exclude it from LiteSpeed JS combine, defer and delay for these two pages only.
 
 ## Checks on each draft, desktop and mobile
-- Pharmacy, Foreign owners only. Expected: "You can't own this pharmacy" after two questions.
+- Pharmacy, Foreign owners only. Expected: "A pharmacy needs a Qatari partner" after two questions.
 - Hospital with inpatient beds, Foreign owners only. Expected: "A hospital needs a Qatari partner" after two questions.
 - Specialist clinic, Foreign owners only, Found a space, A shop or office, municipality approval No, title deed Yes, exit Yes, floor plan Yes, specialist doctor. Expected: "Don't sign this lease yet", with "The building is not approved for healthcare".
 - The same answers with municipality approval Yes. Expected: "Your answers show no problem".
@@ -41,10 +41,11 @@ Use the attached files, or read them from the public GitHub repository:
 
 ## Ownership rule in the tool (from our healthcare team, do not change)
 - Outpatient (specialist clinic, dental, physiotherapy, laboratory, general medical center without beds): no Qatari partner needed.
-- Inpatient (hospital with beds): Qatari partner needed.
-- Pharmacy: Qatari owners only.
+- Inpatient (hospital with beds): Qatari partner with at least 51%.
+- Pharmacy: Qatari partner needed, and the applicant must be a Qatari national aged 21 or over.
 
 ## Ask me before publishing
+0. `/how-to-open-a-pharmacy-in-qatar/` says all partners in a pharmacy must be Qatari, but this tool says a Qatari partner is enough. Ask me which is right. Both must match before the tool goes live. Also check `/buying-a-clinic-in-qatar/`, `/qatar-100-ownership-activities/` and the Arabic versions.
 1. Has our healthcare team approved every warning, especially the ones on medical directors and the pharmacy street door?
 2. Has an Arabic speaker read the Arabic page?
 3. Is the space check free or paid? If it is paid, put the price next to the button in both languages.

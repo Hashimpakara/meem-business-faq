@@ -6,10 +6,10 @@
   function track(o){(window.dataLayer=window.dataLayer||[]).push(o)}
   function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
   // Which questions apply. Stop early where the owner cannot get the licence:
-  // pharmacy = Qatari owners only, hospital with inpatient beds = Qatari partner needed.
+  // pharmacies and hospitals with inpatient beds need a Qatari partner.
   function steps(){
     var ph=a.type==='pharm';
-    if(ph&&a.owner&&a.owner!=='qatari')return ['type','owner'];
+    if(ph&&a.owner==='foreign')return ['type','owner'];
     if(a.type==='hosp'&&a.owner==='foreign')return ['type','owner'];
     var s=['type','owner','stage'], look=a.stage==='look';
     if(ph){if(!look)s.push('door','exit');s.push('pharmacist')}
@@ -19,9 +19,10 @@
   // All rules. Each finding is [level, key]: 3 stops the lease, 2 needs fixing, 1 is good to know.
   function rules(){
     var f=[], ph=a.type==='pharm', look=a.stage==='look', add=function(l,k){f.push([l,k])};
-    if(ph&&a.owner!=='qatari'){add(3,'pharmOwner');return f}
+    if(ph&&a.owner==='foreign'){add(3,'pharmOwner');return f}
     if(a.type==='hosp'&&a.owner==='foreign'){add(3,'hospForeign');return f}
     if(ph){
+      if(a.owner==='mixed')add(2,'pharmMixed');
       if(!look){
         if(a.door==='no')add(3,'doorNo'); if(a.door==='unsure')add(2,'doorAsk');
       }
